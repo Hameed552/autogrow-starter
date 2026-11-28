@@ -44,14 +44,16 @@ Full commercial terms: `ONE-PAGER-TERMS.md`.
 | `SENT-LOG.md` | Narrative send/reply log |
 | `PARTNER-AGREEMENTS.md` | Signed / verbal / paid jobs |
 
-## Daily loop (maximize paid work)
+## 24/7 loop (maximize paid work)
 
-1. Inbox: partner replies only (search `subject:(white-label OR overflow OR partner) OR from:(agency domains)`).
-2. Close: book 15-min call → send terms → deposit invoice / Stripe.
-3. Hunt: add 5–10 Scotland/UK leads to `LEADS.csv` with verified email.
-4. Send: personalized variant, log row in `OUTREACH-LOG.csv`, commit.
-5. Follow up day 3–4 if no reply (variant B).
-6. Status mirror: `/cursor/stores/self/internal/agency-whitelabel-status.md`
+**Never end a wake without rearms:** heartbeat 3h + crons 09:00 / 15:00 / 20:00 UTC. Always rearm before finishing.
+
+1. Inbox: partner replies → terms + deposit invoice on YES.
+2. Send: personalized pitches (safe Gmail caps); log `OUTREACH-LOG.csv`.
+3. Hunt: +3–5 Scotland/UK email-only leads per wake.
+4. Follow up day 3–4 if no reply (variant D).
+5. Status: `/cursor/stores/self/internal/agency-whitelabel-status.md`
+6. Coordinator: report **signed/paid only**.
 
 ## Success metrics (14 days)
 
