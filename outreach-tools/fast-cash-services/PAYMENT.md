@@ -1,25 +1,35 @@
-# Payment links (REQUIRED to close)
+# Payment (Gmail-only close)
 
-Hameed: create these and paste live URLs below. Agents cannot invent payment pages.
+**Stripe / PayPal / Airwallex:** not connected in this environment (Zapier Stripe = 0 connections; Airwallex declined). Do **not** stall on MCP auth. Stay on Gmail.
 
-| Product | Amount | Link |
+## Live links
+
+| Product | Amount | Link / method |
 | --- | --- | --- |
-| CV Express | £49 | `PASTE_STRIPE_OR_PAYPAL_OR_MONZO` |
-| CV + LinkedIn Full | £99 | `PASTE_…` |
-| Salon booking + reminders | £99 | `PASTE_…` |
-| Salon booking + custom SMS | £149 | `PASTE_…` |
+| CV Express | £49 | Email invoice → bank/Monzo via phone `07915 783093` |
+| CV + LinkedIn Full | £99 | same |
+| Salon booking + reminders | £99 | same |
+| Salon reminders-only | £49 | same |
+| Salon + custom SMS | £149 | same |
 
-Suggested providers: Stripe Payment Links · PayPal.me · SumUp · Monzo.me
+When Stripe later connects via Zapier, replace rows with `buy.stripe.com/…` links and prefer those.
 
-## Close message (after yes)
+## Close script (yes reply — agent sends)
 
 ```
-Awesome — here's the £[49/99] payment link: [LINK]
+Great — you're in.
 
-Once it clears I'll send the intake form and start today / tomorrow.
-Hameed · 07915 783093
+Invoice: £[49/99] for [CV Express / CV+LinkedIn / booking+reminders].
+Pay by bank transfer or Monzo. Call/WhatsApp 07915 783093 and I'll give account details in under a minute (keeps details off email).
+
+Or reply PAID with the reference once sent and I'll start the same day.
+Hameed · Ironsight
 ```
 
-## Bank fallback
+## Paid detection (agent)
 
-If they prefer transfer: ask Hameed for sort code / account (do not store full account numbers in this repo).
+Mark **PAID** only when:
+- Client emails `PAID` / transfer confirmation, **or**
+- Bank/Monzo/Stripe receipt appears in Gmail for that amount + matching thread.
+
+Then send intake from `fulfillment/` and deliver.
