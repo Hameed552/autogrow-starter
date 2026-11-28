@@ -117,8 +117,11 @@ Makes sense. I build simple sites for local businesses like yours — live this 
 ### Close for deposit
 
 ```
-Christmas bookings pick up fast. If you put £199 today I start this week — card, bank transfer, or PayPal. Rest (£300) when it's live. What's easiest for you?
+Christmas bookings pick up fast. £199 deposit to start · £499 total · live this week.
+Reply YES and I’ll send the payment link as soon as you’re ready.
 ```
+
+(If a Stripe/PayPal link already exists, paste it immediately instead.)
 
 ### Objection handles
 
