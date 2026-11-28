@@ -27,4 +27,32 @@ Format per thread:
 - Deposit £: 0
 - Next: Need Hameed logged-in FB session or manual paste from `FB-QUEUE.md`. Evidence: `evidence-marketplace-login-wall.png`
 
-_No customer conversations yet — all Day-1 outbound blocked by login wall._
+## 2026-11-28 · Glasgow · Gyromania (email)
+
+- Channel: Gmail warm thread
+- Outbound: £199/£499 YES CTA (msg `1a2242bcbceb6e04`)
+- Inbound: none yet
+- Status: open
+- Deposit £: 0
+- Next: watch for YES → payment-link reply
+
+## 2026-11-28 · Glasgow · Élan (email)
+
+- Channel: Gmail warm thread · msg `1a2242fd2fb26de8`
+- Status: open · Deposit £: 0
+
+## 2026-11-28 · Edinburgh · Asian Hair Salon (email)
+
+- Channel: Gmail warm thread · msg `1a224334b7c9347c`
+- Status: open · Deposit £: 0
+
+## 2026-11-28 · Edinburgh · meh. coffee (email)
+
+- Channel: Gmail warm thread · msg `1a22436b40843ed9`
+- Status: open · Deposit £: 0
+
+## 2026-11-28 · Bruxelles · Hair Avenue 22 (email FR)
+
+- Channel: Gmail warm thread · msg `1a2243a22b8932a0` · CTA OUI
+- Status: open · Deposit £: 0
+

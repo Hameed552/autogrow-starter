@@ -2,3 +2,12 @@ timestamp_utc,date_toronto,channel,town,target_name,action,direction,copy_varian
 2026-11-28T21:39:54Z,2026-11-28,marketplace,n/a,Facebook Marketplace,session_check,outbound,n/a,blocked_login,0,"Logged-out wall: Email/phone + Password + Log In. Geo default Ashburn VA. Cannot create listing or DM.",fb-warm-worker
 2026-11-28T21:39:54Z,2026-11-28,facebook_groups,Bonnyrigg,Bonnyrigg buy and sell search,session_check,outbound,n/a,blocked_login,0,"groups search URL returned Not Found without auth",fb-warm-worker
 2026-11-28T21:39:54Z,2026-11-28,marketplace,n/a,Create listing,session_check,outbound,n/a,blocked_login,0,"/marketplace/create/ still shows login banner; no seller compose",fb-warm-worker
+2026-11-28T22:15:27Z,2026-11-28,gmail_warm,Glasgow,Gyromania,warm_deposit_close,outbound,yes_reply_cta,sent,0,"Threaded reply £199/£499 YES CTA; msg 1a2242bcbceb6e04",fb-warm-worker
+2026-11-28T22:15:27Z,2026-11-28,gmail_warm,Glasgow,Élan,warm_deposit_close,outbound,yes_reply_cta,sent,0,"Threaded reply; msg 1a2242fd2fb26de8",fb-warm-worker
+2026-11-28T22:15:27Z,2026-11-28,gmail_warm,Edinburgh,Asian Hair Salon,warm_deposit_close,outbound,yes_reply_cta,sent,0,"Threaded reply; msg 1a224334b7c9347c",fb-warm-worker
+2026-11-28T22:15:27Z,2026-11-28,gmail_warm,Edinburgh,meh. coffee,warm_deposit_close,outbound,yes_reply_cta,sent,0,"Threaded reply; msg 1a22436b40843ed9",fb-warm-worker
+2026-11-28T22:15:27Z,2026-11-28,gmail_warm,Bruxelles,Hair Avenue 22,warm_deposit_close,outbound,yes_reply_cta_fr,sent,0,"Threaded FR reply OUI; msg 1a2243a22b8932a0",fb-warm-worker
+2026-11-28T22:15:27Z,2026-11-28,marketplace,n/a,Facebook retry,session_check,outbound,n/a,blocked_login,0,"Still See more on Facebook modal",fb-warm-worker
+2026-11-28T22:15:27Z,2026-11-28,gumtree,Scotland,post ad,session_check,outbound,n/a,blocked_login,0,"Redirected to Gumtree login",fb-warm-worker
+2026-11-28T22:15:27Z,2026-11-28,nextdoor,UK,nextdoor.co.uk,session_check,outbound,n/a,blocked_login,0,"Log in / Sign up only",fb-warm-worker
+2026-11-28T22:15:27Z,2026-11-28,stripe_zapier,n/a,create_payment_link,auth_probe,outbound,n/a,needs_auth,0,"Stripe actions enabled; needs_auth=true cannot create £199 link",fb-warm-worker
