@@ -1,0 +1,11 @@
+# Retainer pitch send log
+
+| UTC | Business | Email | Plan £ | Message ID | Notes |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-28T21:41Z | Sinwaxing Edinburgh | sinwaxing@gmail.com | 79 | 1a2241b9eb53deee | Reply in HAS-SITE thread |
+| 2026-11-28T21:46Z | PCS Heating and Plumbing | info@pcsheatingandplumbing.co.uk | 49 | 1a2241fd3bfaf362 | Warm QuoteGenie thread |
+| 2026-11-28T21:51Z | Silver Birch Gardening | info@silver-birch.co.uk | 49 | 1a2242400070c060 | Warm QuoteGenie thread |
+| 2026-11-28T21:56Z | RLS Civils & Landscaping | enquiries@rlscivilslandscaping.co.uk | 79 | 1a224282a8e3279a | Warm QuoteGenie thread |
+| 2026-11-28T21:59Z | Nailed It By Louisa | ljtottie11@hotmail.com | 79 | 1a2242b2e340f8c8 | ReviewBoost thread |
+| 2026-11-28T22:03Z | Spala Beauty + Nails | spalabeauty@hotmail.co.uk | 79 | 1a2242f2ab0168dc | ReviewBoost thread |
+| 2026-11-28T22:08Z | meh. coffee | hello@mehcoffee.co.uk | 49 | 1a224332bac64247 | Website+care bundle |
