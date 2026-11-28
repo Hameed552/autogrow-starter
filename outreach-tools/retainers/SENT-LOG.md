@@ -9,3 +9,10 @@
 | 2026-11-28T21:59Z | Nailed It By Louisa | ljtottie11@hotmail.com | 79 | 1a2242b2e340f8c8 | ReviewBoost thread |
 | 2026-11-28T22:03Z | Spala Beauty + Nails | spalabeauty@hotmail.co.uk | 79 | 1a2242f2ab0168dc | ReviewBoost thread |
 | 2026-11-28T22:08Z | meh. coffee | hello@mehcoffee.co.uk | 49 | 1a224332bac64247 | Website+care bundle |
+| 2026-11-28T22:28Z | Shift It Fast | connect@shiftitfast.co.uk | 49 | 1a2244645493edfb | Warm QG + PayPal |
+| 2026-11-28T22:33Z | Smart Movers and Removers | smartmoversandremovers@gmail.com | 49 | 1a2244a2b8a60f39 | Warm QG + PayPal |
+| 2026-11-28T22:38Z | Killner Gardening | dean.killner@gmail.com | 49 | 1a2244e0e6569d42 | Warm QG + PayPal |
+| 2026-11-28T22:43Z | JH Plastering | plastering.jh@gmail.com | 49 | 1a2245200d51a507 | Warm QG + PayPal |
+| 2026-11-28T22:48Z | Northern Painters | northern.paintersps@gmail.com | 49 | 1a22455e86ba5879 | Warm QG + PayPal |
+| 2026-11-28T22:53Z | Enhance Hair & Beauty | enhancesouthampton@gmail.com | 79 | 1a22459d120596d0 | Warm RB + PayPal |
+| 2026-11-28T22:58Z | Hair Avenue 22 | avenue.22@hotmail.com | 49 | 1a2245db76f88d14 | French care + PayPal |
