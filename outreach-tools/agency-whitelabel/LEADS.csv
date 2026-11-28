@@ -1,0 +1,26 @@
+id,company,contact_name,email,phone,city,website,linkedin,type,fit_notes,priority,status,source,added_at
+L001,Crunchy Carrots,Scott / Edinburgh team,hello@crunchycarrots.co.uk,0131 235 2652,Edinburgh,https://crunchycarrots.co.uk/,https://www.linkedin.com/company/crunchycarrots/,agency,Sells web design + marketing; likely overflow when creative busy,P1,DRAFT_READY,web-scrape,2026-11-28
+L002,Crunchy Carrots Glasgow,,glasgow@crunchycarrots.co.uk,0141 737 3912,Glasgow,https://crunchycarrots.co.uk/digital-marketing-glasgow/,,agency,Same group Glasgow inbox — wave 2,P2,QUEUED,web-scrape,2026-11-28
+L003,IDcreate,Martin,martin@idcreate.co.uk,07595255352,Edinburgh,https://www.idcreate.co.uk/,,freelancer,Solo/small Edinburgh designer-developer,P1,DRAFT_READY,web-answers,2026-11-28
+L004,Noah Breen,Noah Breen,noah@noahsportfolio.com,07866437072,Edinburgh,https://www.noahsportfolio.com/,https://www.linkedin.com/in/noahbreendesigner/,freelancer,Designer; may need build overflow,P1,DRAFT_READY,web-answers,2026-11-28
+L005,Built By Damon,Damon McPate,hello@builtbydamon.uk,07762433845,Glasgow,https://www.builtbydamon.uk/,https://www.linkedin.com/in/damon-mcpate-full-stack-web-developer-glasgow/,freelancer,Full-stack solo; peer overflow when full,P1,DRAFT_READY,web-answers,2026-11-28
+L006,Wink Creative,,studio@winkcreative.co.uk,07812063285,Edinburgh,https://winkcreative.co.uk/,,agency,Studio covering Scotland cities,P1,DRAFT_READY,web-answers,2026-11-28
+L007,Piranha Designs,,info@piranhadesigns.com,01312910422,Edinburgh,https://www.piranhadesigns.com/,https://www.linkedin.com/company/piranha-designs,agency,Established Edinburgh design — wave 2,P2,QUEUED,web-answers,2026-11-28
+L008,Web Designers Glasgow,,design@webdesignersglasgow.co.uk,01414325001,Glasgow,https://www.webdesignersglasgow.co.uk/,,agency,Glasgow web design shop,P1,DRAFT_READY,web-answers,2026-11-28
+L009,BlueCoo Creative,,hello@bluecoo.co.uk,01382918525,Dundee,https://bluecoo.co.uk/,,agency,Dundee creative,P1,DRAFT_READY,web-answers,2026-11-28
+L010,DLR Media,,sales@dlrmedia.co.uk,01382699595,Dundee,https://dlrmedia.co.uk/,,agency,Lead-gen websites; may need build capacity,P1,DRAFT_READY,web-answers,2026-11-28
+L011,Web Design Dundee,,hello@webdesigndundee.co.uk,,Dundee,https://webdesigndundee.co.uk/,,agency,Local Dundee web design — wave 2,P2,QUEUED,web-answers,2026-11-28
+L012,Build A Website Scotland,,sales@buildawebsitescotland.co.uk,08002118669,Dundee,https://buildawebsitescotland.co.uk/,,agency,Volume SMB sites — overflow fit — wave 2,P2,QUEUED,web-answers,2026-11-28
+L013,Aberdeen Internet,,info@aberdeen-internet.com,01224878212,Aberdeen,https://aberdeen-internet.com/,,agency,Aberdeen web/hosting — wave 2,P2,QUEUED,web-answers,2026-11-28
+L014,WDA Design,,hello@websitedesignaberdeen.com,01224950065,Aberdeen,https://www.websitedesignaberdeen.com/,,agency,Aberdeen website design — wave 2,P2,QUEUED,web-answers,2026-11-28
+L015,Nexus24 Edinburgh,,edinburgh@nexus24.co.uk,01312081777,Edinburgh,https://www.nexus24.co.uk/,,agency,Multi-city; edinburgh inbox — wave 2,P2,QUEUED,web-answers,2026-11-28
+L016,Internet Business Marketing,,info@internetbusinessmarketing.co.uk,01592745992,Fife,https://www.internetbusinessmarketing.co.uk/,,agency,Fife/Edinburgh/Glasgow marketing+web — wave 2,P2,QUEUED,web-search,2026-11-28
+L017,Design Bloke,Peter,peter@designbloke.co.uk,,Edinburgh,https://www.designbloke.co.uk/,,freelancer,Freelance designer Edinburgh — build partner pitch,P1,DRAFT_READY,web-search,2026-11-28
+L018,Shahroz,,hello@shahroz.co.uk,07735447845,Glasgow,https://shahroz.co.uk/,,freelancer,Web design+SEO Glasgow,P1,DRAFT_READY,web-scrape,2026-11-28
+L019,Savvy Website,Michael,,07508750017,Glasgow,https://www.savvywebsite.co.uk/,,freelancer,£500 competitor — peer overflow only if open; prefer WhatsApp/call,P3,HOLD-COMPETITOR,web-scrape,2026-11-28
+L020,Fractal Studio,Dan Carpenter,dan@fractalstudio.co.uk,07942275326,Stirling,https://fractalstudio.co.uk/,https://www.linkedin.com/in/daniel-carpenter-a00940b3/,freelancer,Solo Stirling builder — peer overflow,P1,DRAFT_READY,web-scrape,2026-11-28
+L021,45b Web Design,Craig Smith,info@45b.co.uk,07786256003,Edinburgh,https://www.45b.co.uk/,https://www.linkedin.com/in/craig-smith-4a27522/,agency,Already sells outsourcing TO agencies — peer overflow only,P3,HOLD-COMPETITOR-WL,web-scrape,2026-11-28
+L022,Web Design Mattrs,Matt Rek,contact@mattrs.co.uk,07523606316,Edinburgh,https://mattrs.co.uk/,https://www.linkedin.com/in/mrek,agency,Already sells white-label to agencies — skip primary pitch,P3,HOLD-COMPETITOR-WL,web-scrape,2026-11-28
+L023,The Code Studio,Matthew,info@thecodestudio.co.uk,07479707581,Glasgow,https://thecodestudio.co.uk/,,agency,Offers white-label already — peer overflow only,P3,HOLD-COMPETITOR-WL,web-scrape,2026-11-28
+L024,Pixium,,hello@pixium.co.uk,,Glasgow,https://pixium.co.uk/,,freelancer,Freelance graphic+WP — verify email,P2,NEEDS-EMAIL-VERIFY,web-search,2026-11-28
+L025,Sunnyside Garage,DO-NOT-CONTACT,,,,,Edinburgh,,,BURNED — never contact,SKIP,DO-NOT-CONTACT,policy,2026-11-28

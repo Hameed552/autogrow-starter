@@ -1,0 +1,12 @@
+timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,message_id_or_draft_id,notes,logged_by
+2026-11-28 21:45,L001,Crunchy Carrots,gmail_draft,hello@crunchycarrots.co.uk,A,Overflow builds under your brand — Crunchy Carrots,DRAFT,r-2534633267210739212,Await cool-down end 29 Nov UK morning before send,agent
+2026-11-28 21:45,L003,IDcreate,gmail_draft,martin@idcreate.co.uk,C,Quick one — partner build capacity (Edinburgh),DRAFT,r-8416509454857979475,Await cool-down,agent
+2026-11-28 21:45,L004,Noah Breen,gmail_draft,noah@noahsportfolio.com,B,Noah — quiet build partner for client sites?,DRAFT,r-4943796278937945892,Await cool-down,agent
+2026-11-28 21:45,L005,Built By Damon,gmail_draft,hello@builtbydamon.uk,C,Backlog help for Built By Damon (no client poaching),DRAFT,r-4696933180812525760,Await cool-down,agent
+2026-11-28 21:45,L006,Wink Creative,gmail_draft,studio@winkcreative.co.uk,A,White-label websites when you're slammed,DRAFT,r-7721594188231447215,Await cool-down,agent
+2026-11-28 21:46,L008,Web Designers Glasgow,gmail_draft,design@webdesignersglasgow.co.uk,A,Overflow builds under your brand — Web Designers Glasgow,DRAFT,r4312675109960758970,Await cool-down,agent
+2026-11-28 21:46,L009,BlueCoo Creative,gmail_draft,hello@bluecoo.co.uk,B,Quick one — partner build capacity (Dundee),DRAFT,r-962956325489464858,Await cool-down,agent
+2026-11-28 21:46,L010,DLR Media,gmail_draft,sales@dlrmedia.co.uk,A,White-label websites when you're slammed,DRAFT,r438839341812597276,Await cool-down,agent
+2026-11-28 21:46,L017,Design Bloke,gmail_draft,peter@designbloke.co.uk,B,Peter — quiet build partner for client sites?,DRAFT,r-524048261974874761,Await cool-down,agent
+2026-11-28 21:46,L020,Fractal Studio,gmail_draft,dan@fractalstudio.co.uk,C,Backlog help for Fractal Studio (no client poaching),DRAFT,r7066940986433363356,Email verified dan@; await cool-down,agent
+2026-11-28 21:46,L018,Shahroz,gmail_draft,hello@shahroz.co.uk,A,Overflow builds under your brand — Shahroz,DRAFT,r3866318396246382656,Email verified; await cool-down,agent
