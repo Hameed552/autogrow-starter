@@ -8,10 +8,11 @@
 
 ## Hard rules
 
+- **Zero manual for Hameed:** agent sends email outreach, follow-ups, terms, and invoices. Do not wait for Send-as rename, PR merge, or LinkedIn. Skip LinkedIn if no API — expand email-only prospects instead.
 - **Never Sunnyside Garage** (or any name in sibling `same-day-cash/DO-NOT-CONTACT.md`).
 - **Do not edit** `outreach-tools/same-day-cash/EMAIL-SAFE-SENDING.md` or that worker’s cool-down / NEW-client send caps. Coordinate only via *this* folder.
-- Shared Gmail (`hameedabdulhameed42@gmail.com`) still needs care: personalize, plain text, rotate copy, ≥4 min between sends, no bursts. Prefer partner drafts during NEW-client cool-downs; send when the account is healthy.
-- Display name: **Hameed · Ironsight**. Signature: name, Ironsight, Edinburgh area, 07915 783093.
+- Shared Gmail (`hameedabdulhameed42@gmail.com`) still needs care: personalize, plain text, rotate copy, ≥4 min between sends, no bursts. Prefer partner drafts during NEW-client cool-downs; **agent sends** when cool-down lifts (do not wait for display-name fix).
+- Preferred display name: **Hameed · Ironsight** (nice-to-have, not a send blocker).
 
 ## Ideal partner
 

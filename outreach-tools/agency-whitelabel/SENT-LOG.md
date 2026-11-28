@@ -28,9 +28,16 @@ Separate from `same-day-cash` NEW-client cold email. Do not merge cool-down rule
 | 28 Nov 21:46 | L020 Fractal Studio | Gmail draft | Draft ready |
 | 28 Nov 21:46 | L018 Shahroz | Gmail draft | Draft ready |
 
-## Next (29 Nov UK morning+)
+## 28 Nov 2026 later (~22:05 UK) — zero-manual directive
 
-1. Send drafts in waves (2 then wait ≥4 min).
-2. LinkedIn connect notes for Noah, Damon, Dan Carpenter, Craig (peer only).
-3. Wave 2 email: Piranha, Aberdeen Internet, WDA, Nexus24, IBM Fife, Web Design Dundee, Build A Website Scotland.
-4. Inbox watch for partner replies → terms → deposit.
+- Hameed: zero manual; agent sends after cool-down; skip LinkedIn; don’t wait for PR/Send-as.
+- +11 wave-2 Gmail drafts (email-only expand): CALAD, Falkirk WD, SuppleWeb, Highland WD, G² Digital, Piranha, Aberdeen Internet, WDA, Web Design Dundee, Build A Website Scotland, Nexus24.
+- Invoice template + INVOICES.csv added. Stripe Zapier needs one-time OAuth (blocker for live payment links).
+- Timer `agency-wl-send-wave1-zeromanual` armed for ~29 Nov 09:00 UK to **send** drafts (not wait for Hameed).
+
+## Next (29 Nov UK morning — agent executes)
+
+1. Send all ready drafts in safe waves (2 / 30 min, ≥4 min gap).
+2. Log SENT; commit/push.
+3. On YES → terms + deposit invoice email (Stripe link if auth’d).
+4. Keep hunting daily for 14 days.
