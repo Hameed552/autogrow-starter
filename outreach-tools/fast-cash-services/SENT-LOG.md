@@ -13,6 +13,7 @@
 | 2026-11-28T21:45:00Z | gmail-draft | Blush Beauty Bathgate | booking-99 | DRAFT | `r-8489207566401486667` | |
 | 2026-11-28T21:42:00Z | kit | — | — | Playbook + templates + 47 salon queue | — | repo |
 
-**Cool-down:** no `send_draft` until **29 Nov UK morning** unless Hameed lifts.
+**Cool-down:** no `send_draft` until **29 Nov 08:00 UK** (timer armed). Green light = send then, agent-owned.
+**Payment:** Gmail invoice + phone/Monzo — Stripe/Airwallex skipped.
 **Paid closes:** 0
 **Cash:** £0
