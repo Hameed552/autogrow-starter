@@ -16,14 +16,27 @@
 **Express (£49):** 1× UK CV (Word + PDF), ATS-friendly, 24–48h.  
 **Full (£99):** CV + LinkedIn headline + About + Featured bullets + 1 revision.
 
+## 24/7 cadence (Hameed: zero idle)
+
+Timers must always be armed. Every agent wake **ends** by verifying/recreating:
+
+| Timer | Schedule |
+| --- | --- |
+| `fast-cash-cooldown-send` / send follow-ups | once / 240s batches while drafts remain |
+| `fast-cash-daily` | `0 8 * * *` UTC |
+| `fast-cash-afternoon` | `0 14 * * *` UTC |
+| `fast-cash-watch` | every 10800s |
+
+If `expiresAt` < 48h → unsubscribe + recreate. Never Sunnyside.
+
 ## Daily motion
 
 | Slot | Action |
 | --- | --- |
-| Morning | Inbox watch → close yes with payment link → fulfill paid |
-| Midday | Send ≤10 salon booking cold (if cool-down clear) |
-| Afternoon | Send ≤10 resume cold / LinkedIn DMs / FB group posts |
-| Evening | Log CSV + `SENT-LOG.md` + update status file |
+| ~08:00 UTC | Inbox → fulfill PAID → morning cold (≤10) |
+| Watch every ~3h | Inbox chase + ≤2 cold if under daily 20 |
+| ~14:00 UTC | Afternoon cold to fill daily cap |
+| Any wake | Rearm timers; log; push |
 
 ## Cool-down & Ironsight isolation
 
