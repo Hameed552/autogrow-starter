@@ -8,7 +8,7 @@ Hi — saw {Biz} on Facebook. Quick idea: a lot of locals search Google, not FB.
 
 I do a Day One package this week: simple website + Google Business Profile + 5 review messages for customers. £299 (£149 to start).
 
-Want the details?
+Reply YES and I’ll invoice (£149 to start / £299 all-in).
 
 ## DM B — trades / mobile
 
@@ -16,7 +16,7 @@ Hi {Name}, I help Scottish trades get found on Google Maps.
 
 Day One = one-pager site + tidy Google listing + 5 review asks. Live this week. £299.
 
-If useful I can text a payment link — 07915 783093.
+Reply YES and I’ll invoice, or no if not useful.
 
 ## DM C — referral
 

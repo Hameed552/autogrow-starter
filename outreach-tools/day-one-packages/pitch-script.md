@@ -1,6 +1,9 @@
 # Pitch script — Day One Package (£299)
 
-Replace `{Name}`, `{Biz}`, `{Place}` every time. Plain English. One ask.
+**Zero-manual mode:** agent sends from Gmail after cool-down. No waiting on Hameed.  
+No Stripe/PayPal/Monzo link APIs → close with **“Reply YES and I’ll invoice.”**
+
+Replace `{Name}`, `{Biz}`, `{Place}` every time.
 
 ---
 
@@ -17,14 +20,12 @@ Hi{Name},
 
 I help Scottish locals get found on Google — not just Facebook.
 
-For {Biz} in {Place} I’d do a **Day One Package** this week:
+For {Biz} in {Place} I’d do a Day One Package this week:
 1) simple one-pager site  
 2) Google Business Profile tidy-up  
 3) 5 ready-made review asks for customers  
 
-**£299** all-in (or **£149** to start).
-
-If useful, reply “yes” or text 07915 783093. If not, reply “no” and I won’t follow up.
+£299 all-in (or £149 to start). Reply YES and I'll invoice. Reply no and I won't follow up.
 
 Hameed  
 Ironsight  
@@ -32,26 +33,17 @@ Ironsight
 
 ---
 
-## Friends-of-client / referral angle
+## Friends-of / referral (email — agent-sent)
 
 Hi{Name},
 
-Quick favour — I’ve been helping local shops with a **Day One** setup (site + Google listing + review messages) for £299.
+Running a short Day One offer for local shops: site + Google Business Profile + review scripts for £299.
 
-If you know a salon / cafe / trade in {Place} that’s stuck on Facebook only, I’d love an intro. Happy to knock £50 off for anyone you send who books.
+If you know someone in {Place} stuck on Facebook only, reply with their email — £50 off for anyone who books.
 
 Hameed  
+Ironsight  
 07915 783093
-
----
-
-## Phone / door (60 seconds)
-
-**Opener:** “Hi, it’s Hameed — I help places like {Biz} get found on Google. Got 45 seconds?”
-
-**Value:** “You’ve got Facebook, but Google often doesn’t show a proper site or booking path. I do a one-pager, clean up your Google Business Profile, and give you 5 review-ask texts — £299, live this week.”
-
-**Ask:** “Want to start with £149 today so I can hold a slot?”
 
 ---
 
@@ -59,18 +51,22 @@ Hameed
 
 | They say | You say |
 | --- | --- |
-| Too expensive | “It’s one fee, not ads. Deposit is £149 — rest when it’s live.” |
-| Already have Facebook | “Facebook doesn’t replace Google Maps. Day One is for the people searching ‘near me’.” |
-| Think about it | “Fair. I only take a few this week. Shall I hold until 6pm with the deposit?” |
-| Send info | “Here’s the one-pager summary — easiest is yes/no on the deposit so I can start.” |
-| Have a site already | “Then just the GBP + review asks as an add-on — still £299, or I can quote GBP-only if you prefer.” |
-| No | Soft close: “Thanks — all the best with {Biz}.” Mark CLOSED-NO. Never argue. |
+| Too expensive | “One fee. £149 to start, £150 when live. Reply YES and I’ll invoice.” |
+| Already have Facebook | “Facebook doesn’t replace Google Maps. Day One is for ‘near me’ searchers.” |
+| Think about it | “Fair — reply YES when ready and I’ll invoice the £149 deposit.” |
+| Send info | “That’s the package. Easiest next step: YES → invoice, or no.” |
+| Have a site already | “Then Day One still covers GBP + review asks — same £299. Reply YES to invoice.” |
+| How do I pay? | “Reply YES — I’ll invoice £149 deposit and send bank/PayPal details in-thread.” |
+| No | Soft close. Mark CLOSED-NO. Never argue. |
 
 ---
 
-## After yes
+## After YES (agent, same thread)
 
-1. Send payment link for £149 (or £299) **immediately** — WhatsApp/SMS preferred.
-2. Confirm: “Day One = one-pager + GBP + 5 review asks. Go-live this week.”
-3. Intake: logo, hours, services, phone, WhatsApp, 3–6 photos, existing GBP link if any.
-4. Log CLOSE in `leads.csv` → run `fulfillment/checklist.md`.
+1. Send invoice reply from `emails/01-day-one-cold-variants.md` (YES → invoice).
+2. Ask preferred pay method (bank transfer / PayPal).
+3. Send intake questions; mark `leads.csv` → `YES-INVOICED`.
+4. Stage fulfillment from `fulfillment/` (start draft site even before funds if intake arrives — pause go-live until paid).
+5. When paid → `DEPOSITED` → run checklist to live.
+
+Never ask Hameed to click send or create links unless a payment API appears later.

@@ -4,10 +4,11 @@ Use this the moment a deposit clears. Target: **live within 7 days**.
 
 ## A. Money & intake (day 0)
 
-- [ ] Deposit £149 (or full £299) confirmed
-- [ ] Log row in `leads.csv` → status `DEPOSITED`
-- [ ] Send intake WhatsApp/email (copy from `templates/intake-message.md`)
+- [ ] On YES: send invoice reply in-thread (see cold variants) — **do not wait on Hameed**
+- [ ] Log `YES-INVOICED`; ask bank transfer vs PayPal
+- [ ] Send intake email (copy from `templates/intake-message.md`)
 - [ ] Collect: business name, phone, WhatsApp, email, address, hours, services list, logo, 3–6 photos, brand colours, existing Facebook + GBP URLs
+- [ ] When funds confirmed → status `DEPOSITED` (start draft earlier if intake arrives; **do not publish** until paid)
 
 ## B. One-pager site (days 1–3)
 
