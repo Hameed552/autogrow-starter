@@ -21,3 +21,7 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-28 22:06,L011,Web Design Dundee,gmail_draft,hello@webdesigndundee.co.uk,A,Overflow builds under your brand — Web Design Dundee,DRAFT,r5502638515337331360,Wave2; await cool-down,agent
 2026-11-28 22:06,L012,Build A Website Scotland,gmail_draft,sales@buildawebsitescotland.co.uk,C,Backlog help for Build A Website Scotland,DRAFT,r779478859333036553,Wave2; await cool-down,agent
 2026-11-28 22:06,L015,Nexus24 Edinburgh,gmail_draft,edinburgh@nexus24.co.uk,B,Partner build capacity for Nexus24 Edinburgh,DRAFT,r-3870597874632609773,Wave2; await cool-down,agent
+2026-11-28 22:30,L032,Forthview Digital,gmail_draft,hi@forthview.digital,A,Overflow builds under your brand — Forthview Digital,DRAFT,,Wave3; await cool-down send,agent
+2026-11-28 22:30,L033,Foxnose Web Design,gmail_draft,stuart@foxnose.co.uk,C,Backlog help for Foxnose,DRAFT,,Wave3; await cool-down send,agent
+2026-11-28 22:30,L034,Niki Paterson Design,gmail_draft,niki@nikipatersondesign.com,B,Niki — quiet build partner,DRAFT,,Wave3; await cool-down send,agent
+2026-11-28 22:30,L016,Internet Business Marketing,gmail_draft,info@internetbusinessmarketing.co.uk,A,White-label websites when you're slammed,DRAFT,,Wave3; await cool-down send,agent
