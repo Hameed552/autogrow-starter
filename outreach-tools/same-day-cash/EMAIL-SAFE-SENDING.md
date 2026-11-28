@@ -15,6 +15,10 @@ Personal Gmail is **not** a bulk cold-email tool. Google watches bounce rate, co
 | If ≥3 bounces in 24h | **pause all new cold until next calendar day** |
 | Same body text | never reuse verbatim — rotate variants |
 | Sunnyside / DO-NOT-CONTACT | never |
+| Same prospect same calendar day | **no second cold/warm email** if another lane already contacted them today |
+| Buyer yes / deposit | report immediately; send £199/£499 close + payment-link ask |
+
+**14-day max-cash (from 28 Nov):** keep NEW-client cold paced; when cool-down lifts **drain `LEADS-QUEUE.csv` first** (≤20/day, ≥4 min, ≤2/cycle, rotate variants). Other workers may warm-close existing threads — check `NEW-CLIENTS-SENT.csv` + same-day sent logs before any new touch. Never Sunnyside.
 
 **Today (28 Nov):** volume was already high + multiple hard bounces.  
 → **Cool-down: no new cold sends until 29 Nov UK morning** unless Hameed explicitly lifts it.  
