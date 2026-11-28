@@ -1,42 +1,29 @@
-# Payment close (no link yet)
+# Payment close — LIVE
 
-Stripe Zapier actions are enabled on this MCP server but **Stripe account is not connected** (`needs_auth`). Until a Stripe/PayPal/Monzo link exists, use this close:
+## Website deposit £199 (use this)
+
+https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=hameedabdulhameed42%40gmail.com&item_name=Ironsight+Website+deposit&amount=199.00&currency_code=GBP&no_shipping=1&no_note=0
+
+Source: retainer-lane `outreach-tools/retainers/PAYMENT-LINKS.md` (copied to this folder).  
+Ask buyer to put **business name** in the PayPal note.
 
 ## Soft close (outbound)
 
 ```
 £199 deposit to start · £499 total · live this week.
 
-Reply YES and I’ll send the payment link straight away and start.
-If not, reply no and I won’t chase.
+Pay here to lock your slot (put your business name in the PayPal note):
+{£199 PayPal link above}
+
+Or reply YES and I’ll resend the link. Reply no to stop.
 ```
 
-## On YES (log immediately)
+## On YES / paid
 
-1. Log `outcome=yes_awaiting_payment` + timestamp in `FB-TRACKING.csv` / email log.
-2. Reply:
+1. If YES unpaid → resend PayPal link immediately.
+2. If PayPal receipt in inbox → log `deposit_gbp=199`, status `DEPOSITED`, start intake (logo, colours, phone, WhatsApp, hours, 3 services).
+3. Update status report money table.
 
-```
-Brilliant — thanks. I’ll send the £199 payment link as soon as it’s ready (same day).
-Meanwhile reply with:
-• logo (or say none)
-• brand colours
-• phone / WhatsApp
-• opening hours
-• 3 main services
+## Other retainer PayPal (not primary for this experiment)
 
-Hameed · Ironsight · 07915 783093
-```
-
-3. Status report: increment pipeline yes; deposit £ still 0 until paid.
-
-## Creating the £199 link (when Stripe auth exists)
-
-Zapier action: `create_payment_link` (or product+price+payment link).
-- Amount: **19900** minor units GBP
-- Product name: Ironsight website deposit
-- Save URL to `payment-links.md` and status file
-- Then send link to every `yes_awaiting_payment` lead within minutes
-
-Auth URL (Hameed only — cannot complete without his Stripe login):  
-https://mcp.zapier.com/api/v1/connect-auth/StripeCLIAPI?accountId=28862078
+- Host & Edit £49 / Care + Posts £79 / Growth Care £99 — see `PAYMENT-LINKS.md`
