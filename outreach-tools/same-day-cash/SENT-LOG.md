@@ -454,3 +454,5 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | Eskquire Barbers | eskquirebarbers@gmail.com | BOUNCED |
 | Boss Barbers | bossbarbers84@gmail.com | BOUNCED |
 | john.selcraig@btinternet.com | blocked by recipient | BOUNCED |
+
+| 2026-11-28T17:41Z | luciasbeautyroom@gmail.com | DELAY (temp) | Gmail retrying 47h — not BOUNCED yet |
