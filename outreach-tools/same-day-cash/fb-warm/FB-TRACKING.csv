@@ -1,0 +1,4 @@
+timestamp_utc,date_toronto,channel,town,target_name,action,direction,copy_variant,outcome,deposit_gbp,notes,logged_by
+2026-11-28T21:39:54Z,2026-11-28,marketplace,n/a,Facebook Marketplace,session_check,outbound,n/a,blocked_login,0,"Logged-out wall: Email/phone + Password + Log In. Geo default Ashburn VA. Cannot create listing or DM.",fb-warm-worker
+2026-11-28T21:39:54Z,2026-11-28,facebook_groups,Bonnyrigg,Bonnyrigg buy and sell search,session_check,outbound,n/a,blocked_login,0,"groups search URL returned Not Found without auth",fb-warm-worker
+2026-11-28T21:39:54Z,2026-11-28,marketplace,n/a,Create listing,session_check,outbound,n/a,blocked_login,0,"/marketplace/create/ still shows login banner; no seller compose",fb-warm-worker
