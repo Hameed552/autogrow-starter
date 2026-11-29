@@ -88,3 +88,12 @@ Day total **8 / 20**. Next wave ~11:00 UK.
 | 29 Nov 11:06 | L020 Fractal Studio | dan@fractalstudio.co.uk | SENT |
 
 Day total **10 / 20**. Next wave ~11:30 UK.
+
+## 29 Nov 2026 ~11:32–11:37 UK — send wave 6
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 29 Nov 11:32 | L018 Shahroz | hello@shahroz.co.uk | SENT |
+| 29 Nov 11:37 | L026 CALAD Media | info@calad-media.co.uk | SENT |
+
+Day total **12 / 20**. Next wave ~12:00 UK.
