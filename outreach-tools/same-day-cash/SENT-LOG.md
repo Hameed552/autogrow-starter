@@ -482,3 +482,6 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | Balneario Cafe Helensburgh | contactbalneario@gmail.com | — | SKIPPED has-site balneario.co.uk |
 | AI Beauty Dingwall | rachael.prasher46@gmail.com | 1a2272d947bc13b6 | SENT |
 | Hollywood Nails Bonnyrigg | hollywoodnailsbonnyrigg@gmail.com | 1a227317810df036 | SENT |
+| Royal Nails Dalkeith | royalnails6@gmail.com | — | SKIPPED has-site royalnailsdalkeith.co.uk |
+| Luxury Nails Spa Dalkeith | thienluc0207@gmail.com | 1a22749328e3bbe0 | SENT |
+| BE4UTYBYN4T Livingston | natalietait1999@gmail.com | 1a2274d117c9edf5 | SENT |
