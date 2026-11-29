@@ -485,3 +485,5 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | Royal Nails Dalkeith | royalnails6@gmail.com | — | SKIPPED has-site royalnailsdalkeith.co.uk |
 | Luxury Nails Spa Dalkeith | thienluc0207@gmail.com | 1a22749328e3bbe0 | SENT |
 | BE4UTYBYN4T Livingston | natalietait1999@gmail.com | 1a2274d117c9edf5 | SENT |
+| Hollywood Nails Shawlands | hollywoodnailsshawland@gmail.com / eyebrownailsshawland@gmail.com | BOUNCED | hard bounce 2026-11-29T19:39Z |
+| 2026-11-29T19:53Z | luciasbeautyroom@gmail.com | DELAY (temp) | Gmail retrying 21h — not BOUNCED yet |
