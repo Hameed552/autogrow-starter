@@ -73,3 +73,6 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-29 15:10,L060,Creative Badger,gmail_draft,badger@creativebadger.co.uk,A,Overflow builds under your brand — Creative Badger,DRAFT,,Heartbeat +3; day cap 20/20 queue tomorrow,agent
 2026-11-29 15:10,L061,The Lane Agency,gmail_draft,create@thelaneagency.com,B,Quick one — partner build capacity (The Lane Agency),DRAFT,,Heartbeat +3; queue tomorrow,agent
 2026-11-29 15:10,L062,Muster Studio,gmail_draft,hello@musterstudio.com,C,Backlog help for Muster Studio,DRAFT,,Heartbeat +3; queue tomorrow,agent
+2026-11-29 18:05,L063,Zap,gmail_draft,hello@zap.co.uk,A,Overflow builds under your brand — Zap,DRAFT,,Heartbeat +3; day cap 20/20 queue for 30 Nov,agent
+2026-11-29 18:05,L064,The Union,gmail_draft,hello@union.co.uk,B,Quick one — partner build capacity (The Union),DRAFT,,Heartbeat +3; queue for 30 Nov,agent
+2026-11-29 18:05,L065,Civic,gmail_draft,hello@civicuk.com,C,Backlog help for Civic,DRAFT,,Heartbeat +3; queue for 30 Nov,agent
