@@ -48,3 +48,5 @@ timestamp_utc,date_toronto,channel,town,target_name,action,direction,copy_varian
 2026-11-29T07:30:44Z,2026-11-29,system,n/a,inbox_sweep,uk_morning_cooldown,inbound,n/a,none,0,"0 YES 0 deposits parent-silent; cool-down lifted; no LEADS-QUEUE",fb-warm-worker
 2026-11-29T07:42:00Z,2026-11-29,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"HappyNails QueenNails SkyNails",fb-warm-worker
 2026-11-29T07:42:00Z,2026-11-29,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T08:09:45Z,2026-11-29,gmail_warm,multi,3x_paypal_2h_watch,warm_deposit_close,outbound,paypal_199,sent,0,"AngelNailSpa MorrisPark JJNailSpa",fb-warm-worker
+2026-11-29T08:09:45Z,2026-11-29,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"0 YES 0 deposits parent-silent; timers rearmed",fb-warm-worker
