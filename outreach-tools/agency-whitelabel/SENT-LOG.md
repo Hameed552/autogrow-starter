@@ -41,3 +41,14 @@ Separate from `same-day-cash` NEW-client cold email. Do not merge cool-down rule
 2. Log SENT; commit/push.
 3. On YES → terms + deposit invoice email (Stripe link if auth’d).
 4. Keep hunting daily for 14 days.
+
+## 29 Nov 2026 ~09:00–09:05 UK — GREEN LIGHT send wave 1
+
+Cool-down lifted. Live sends started (max 2/30min, ≥4min gap).
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 29 Nov 09:00 | L001 Crunchy Carrots | hello@crunchycarrots.co.uk | SENT |
+| 29 Nov 09:05 | L003 IDcreate | martin@idcreate.co.uk | SENT |
+
+Next send wave via `agency-wl-send-continue` ~30 min. Day cap ≤20. Never Sunnyside. Skip L044 Built By Damon dup of L005.

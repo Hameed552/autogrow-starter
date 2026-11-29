@@ -1,7 +1,7 @@
 id,company,contact_name,email,phone,city,website,linkedin,type,fit_notes,priority,status,source,added_at
-L001,Crunchy Carrots,Scott / Edinburgh team,hello@crunchycarrots.co.uk,0131 235 2652,Edinburgh,https://crunchycarrots.co.uk/,https://www.linkedin.com/company/crunchycarrots/,agency,Sells web design + marketing; likely overflow when creative busy,P1,DRAFT_READY,web-scrape,2026-11-28
+L001,Crunchy Carrots,Scott / Edinburgh team,hello@crunchycarrots.co.uk,0131 235 2652,Edinburgh,https://crunchycarrots.co.uk/,https://www.linkedin.com/company/crunchycarrots/,agency,Sells web design + marketing; likely overflow when creative busy,P1,SENT,web-scrape,2026-11-28
 L002,Crunchy Carrots Glasgow,,glasgow@crunchycarrots.co.uk,0141 737 3912,Glasgow,https://crunchycarrots.co.uk/digital-marketing-glasgow/,,agency,Same group Glasgow inbox — wave 2,P2,QUEUED,web-scrape,2026-11-28
-L003,IDcreate,Martin,martin@idcreate.co.uk,07595255352,Edinburgh,https://www.idcreate.co.uk/,,freelancer,Solo/small Edinburgh designer-developer,P1,DRAFT_READY,web-answers,2026-11-28
+L003,IDcreate,Martin,martin@idcreate.co.uk,07595255352,Edinburgh,https://www.idcreate.co.uk/,,freelancer,Solo/small Edinburgh designer-developer,P1,SENT,web-answers,2026-11-28
 L004,Noah Breen,Noah Breen,noah@noahsportfolio.com,07866437072,Edinburgh,https://www.noahsportfolio.com/,https://www.linkedin.com/in/noahbreendesigner/,freelancer,Designer; may need build overflow,P1,DRAFT_READY,web-answers,2026-11-28
 L005,Built By Damon,Damon McPate,hello@builtbydamon.uk,07762433845,Glasgow,https://www.builtbydamon.uk/,https://www.linkedin.com/in/damon-mcpate-full-stack-web-developer-glasgow/,freelancer,Full-stack solo; peer overflow when full,P1,DRAFT_READY,web-answers,2026-11-28
 L006,Wink Creative,,studio@winkcreative.co.uk,07812063285,Edinburgh,https://winkcreative.co.uk/,,agency,Studio covering Scotland cities,P1,DRAFT_READY,web-answers,2026-11-28

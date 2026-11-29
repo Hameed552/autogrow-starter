@@ -34,3 +34,5 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-29 06:05,L043,Jonathon Mills Web Design,gmail_draft,hello@jonathonmills.com,A,Overflow builds under your brand — Jonathon Mills,DRAFT,,Heartbeat expand; await cool-down,agent
 2026-11-29 06:05,L044,Built By Damon,gmail_draft,hello@builtbydamon.uk,C,Backlog help for Built By Damon,DRAFT,,Heartbeat expand; await cool-down,agent
 2026-11-29 06:05,L045,Inspire Digital,gmail_draft,sales@inspire.scot,B,Quick one — partner build capacity (Inspire Digital),DRAFT,,Heartbeat expand; await cool-down,agent
+2026-11-29 09:00,L001,Crunchy Carrots,gmail_send,hello@crunchycarrots.co.uk,A,Overflow builds under your brand — Crunchy Carrots,SENT,1a226887ea86187b,Post cool-down wave1 send 1/2,agent
+2026-11-29 09:05,L003,IDcreate,gmail_send,martin@idcreate.co.uk,C,Quick one — partner build capacity (Edinburgh),SENT,1a2268c74084ac99,Post cool-down wave1 send 2/2; next wave ~30min,agent
