@@ -14,7 +14,9 @@
 | 2026-11-29T10:16:30Z | gmail | His Grooming Ayrshire | booking-99 | SENT | `1a226ceaff5a4eef` | |
 | 2026-11-29T10:47:00Z | gmail | The Barber Shop Banff | reminders-49 | SENT | `1a226ea935cc6bf5` | |
 | 2026-11-29T10:51:20Z | gmail | Inverurie Nails & Spa | booking-99 | SENT | `1a226ee8f1169d3d` | |
+| 2026-11-29T11:22:10Z | gmail | Marmaris Turkish Barber Montrose | booking-99 | SENT | `1a2270a7d7834c4c` | |
+| 2026-11-29T11:26:30Z | gmail | Montrose Nails Spa | booking-99 | SENT | `1a2270e7b33ec81a` | |
 
-**Today cold sent:** 12 / 20  
-**Next batch:** `fast-cash-send-batch` +1800s (next 2 QUEUED)  
+**Today cold sent:** 14 / 20  
+**Next batch:** `fast-cash-send-batch` +1800s (Arbroath pair)  
 **Paid closes:** 0 · **Cash:** £0  
