@@ -12,7 +12,9 @@
 | 2026-11-29T09:41:40Z | gmail | Angel Nails Coatbridge | booking-99 | SENT | `1a226aeb5c5df93b` | |
 | 2026-11-29T10:12:00Z | gmail | ColinsCuts Banchory | booking-99 | SENT | `1a226ca7889dff20` | |
 | 2026-11-29T10:16:30Z | gmail | His Grooming Ayrshire | booking-99 | SENT | `1a226ceaff5a4eef` | |
+| 2026-11-29T10:47:00Z | gmail | The Barber Shop Banff | reminders-49 | SENT | `1a226ea935cc6bf5` | |
+| 2026-11-29T10:51:20Z | gmail | Inverurie Nails & Spa | booking-99 | SENT | `1a226ee8f1169d3d` | |
 
-**Today cold sent:** 10 / 20  
+**Today cold sent:** 12 / 20  
 **Next batch:** `fast-cash-send-batch` +1800s (next 2 QUEUED)  
 **Paid closes:** 0 · **Cash:** £0  
