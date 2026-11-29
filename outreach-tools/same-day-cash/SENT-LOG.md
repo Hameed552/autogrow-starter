@@ -463,3 +463,5 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | His Grooming Ayrshire | hisgroominguk@gmail.com | — | SKIPPED has-site hisgrooming.co.uk |
 | Puddin' Bake Shop Girvan | kayleigh.robertson96@gmail.com | — | SKIPPED has-site puddinbakeshop.co.uk |
 | Milne & Pickles Peebles | milneandpickles@gmail.com | — | SKIPPED has-site milneandpickles.co.uk |
+| The Barber Shop Banff | thebarbershopbanff@gmail.com | 1a2266db6851b40b | SENT |
+| The Knowes Eatery Kelso | theknoweseateryandcoffeehouse@gmail.com | 1a22671af8bcb586 | SENT |
