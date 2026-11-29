@@ -106,3 +106,12 @@ Day total **12 / 20**. Next wave ~12:00 UK.
 | 29 Nov 12:07 | L028 SuppleWeb | enquiries@suppleweb.co.uk | SENT |
 
 Day total **14 / 20**. Next wave ~12:30 UK.
+
+## 29 Nov 2026 ~12:32–12:37 UK — send wave 8
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 29 Nov 12:32 | L029 Highland Web Design | hello@highlandwebdesign.co.uk | SENT |
+| 29 Nov 12:37 | L030 G Squared Digital | hello@gsquareddigital.co.uk | SENT |
+
+Day total **16 / 20**. Next wave ~13:00 UK (4 left to day cap).
