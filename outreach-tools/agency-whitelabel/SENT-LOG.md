@@ -97,3 +97,12 @@ Day total **10 / 20**. Next wave ~11:30 UK.
 | 29 Nov 11:37 | L026 CALAD Media | info@calad-media.co.uk | SENT |
 
 Day total **12 / 20**. Next wave ~12:00 UK.
+
+## 29 Nov 2026 ~12:02–12:07 UK — send wave 7
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 29 Nov 12:02 | L027 Website Design Falkirk | david@webdesignfalkirk.co.uk | SENT |
+| 29 Nov 12:07 | L028 SuppleWeb | enquiries@suppleweb.co.uk | SENT |
+
+Day total **14 / 20**. Next wave ~12:30 UK.
