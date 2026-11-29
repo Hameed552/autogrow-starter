@@ -46,3 +46,5 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-29 09:07,L053,Due North Creatives,gmail_draft,design@yourduenorth.com,C,Backlog help for Due North Creatives,DRAFT,,Heartbeat +3,agent
 2026-11-29 09:30,L004,Noah Breen,gmail_send,noah@noahsportfolio.com,B,Noah — quiet build partner for client sites?,SENT,1a226a476e1ada86,Wave2 send 1/2,agent
 2026-11-29 09:35,L005,Built By Damon,gmail_send,hello@builtbydamon.uk,C,Backlog help for Built By Damon (no client poaching),SENT,1a226a88a1ed98fc,Wave2 send 2/2; deleted dup L044 draft,agent
+2026-11-29 10:00,L006,Wink Creative,gmail_send,studio@winkcreative.co.uk,A,White-label websites when you're slammed,SENT,1a226c073eba340e,Wave3 send 1/2,agent
+2026-11-29 10:05,L008,Web Designers Glasgow,gmail_send,design@webdesignersglasgow.co.uk,A,Overflow builds under your brand — Web Designers Glasgow,SENT,1a226c45594a9a9f,Wave3 send 2/2; next ~10:30,agent

@@ -61,3 +61,12 @@ Next send wave via `agency-wl-send-continue` ~30 min. Day cap ≤20. Never Sunny
 | 29 Nov 09:35 | L005 Built By Damon | hello@builtbydamon.uk | SENT |
 
 Day total **4 / 20**. Next wave ~10:00 UK. Dup L044 draft deleted.
+
+## 29 Nov 2026 ~10:00–10:05 UK — send wave 3
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 29 Nov 10:00 | L006 Wink Creative | studio@winkcreative.co.uk | SENT |
+| 29 Nov 10:05 | L008 Web Designers Glasgow | design@webdesignersglasgow.co.uk | SENT |
+
+Day total **6 / 20**. Next wave ~10:30 UK.
