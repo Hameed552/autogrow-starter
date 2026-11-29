@@ -54,3 +54,6 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-29 11:06,L020,Fractal Studio,gmail_send,dan@fractalstudio.co.uk,C,Backlog help for Fractal Studio (no client poaching),SENT,1a226fbf782bf900,Wave5 send 2/2; next ~11:30,agent
 2026-11-29 11:32,L018,Shahroz,gmail_send,hello@shahroz.co.uk,A,Overflow builds under your brand — Shahroz,SENT,1a22713eb0502fdb,Wave6 send 1/2,agent
 2026-11-29 11:37,L026,CALAD Media,gmail_send,info@calad-media.co.uk,A,Overflow builds under your brand — CALAD Media,SENT,1a22717cad73ef6a,Wave6 send 2/2; next ~12:00,agent
+2026-11-29 12:00,L054,MIS Digital,gmail_draft,studio@madeinscot.co.uk,A,Overflow builds under your brand — MIS Digital,DRAFT,,Heartbeat +3; send-continue handles live sends,agent
+2026-11-29 12:00,L055,Arete Creative,gmail_draft,hello@arkencreative.co.uk,B,Quick one — partner build capacity (Stirling),DRAFT,,Heartbeat +3,agent
+2026-11-29 12:00,L056,Dark Flare Design,gmail_draft,iain@darkflaredesign.co.uk,C,Backlog help for Dark Flare Design,DRAFT,,Heartbeat +3,agent
