@@ -475,3 +475,5 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | Arbroath Nails & Spa | baoquocn95@gmail.com | 1a226db94ce1d2ee | SENT |
 | Elegant Modanero Beauty Carnoustie | elegantmodanerosvc@gmail.com | — | SKIPPED has-site elegantmodaneroservices.co.uk |
 | Diamond Nails Arbroath | diamondarbroath@gmail.com | 1a226dfc6ce7e63f | SENT |
+| Royal Nails Spa Carnoustie | thiep3010@gmail.com | 1a226f6f4f362dac | SENT |
+| Pete's Cafe Lerwick | petescafelerwick@gmail.com | 1a226fad2d408425 | SENT |
