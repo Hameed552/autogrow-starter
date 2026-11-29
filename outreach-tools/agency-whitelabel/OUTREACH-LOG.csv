@@ -41,3 +41,6 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-29 09:10,L048,Creative Impact,gmail_draft,info@creative-impact.co.uk,B,Quick one — partner build capacity (Aberdeen),DRAFT,,Morning hunt +5,agent
 2026-11-29 09:10,L049,Storm Scotland,gmail_draft,info@stormwebsitedesign.com,A,White-label websites when you're slammed,DRAFT,,Morning hunt +5,agent
 2026-11-29 09:10,L050,Aesthetic Web Design,gmail_draft,info@awdesigns.co.uk,A,Overflow builds under your brand — Aesthetic Web Design,DRAFT,,Morning hunt +5,agent
+2026-11-29 09:07,L051,Untangled Web,gmail_draft,support@untangledweb.scot,A,Overflow builds under your brand — Untangled Web,DRAFT,,Heartbeat +3; rate-capped pending send-continue,agent
+2026-11-29 09:07,L052,Border Webworks,gmail_draft,info@borderwebworks.co.uk,B,Quick one — partner build capacity (Borders),DRAFT,,Heartbeat +3,agent
+2026-11-29 09:07,L053,Due North Creatives,gmail_draft,design@yourduenorth.com,C,Backlog help for Due North Creatives,DRAFT,,Heartbeat +3,agent
