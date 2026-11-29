@@ -10,8 +10,9 @@
 | 2026-11-29T09:06:45Z | gmail | Bare Beauty Renfrew | reminders-49 | SENT | `1a2268eb58724e1f` | |
 | 2026-11-29T09:37:20Z | gmail | Olivia Peach Cosmetics | booking-99 | SENT | `1a226aab75549824` | |
 | 2026-11-29T09:41:40Z | gmail | Angel Nails Coatbridge | booking-99 | SENT | `1a226aeb5c5df93b` | |
-| — | gmail-draft | ColinsCuts Banchory | booking-99 | DRAFT pending | `r-8015794583181497977` | |
+| 2026-11-29T10:12:00Z | gmail | ColinsCuts Banchory | booking-99 | SENT | `1a226ca7889dff20` | |
+| 2026-11-29T10:16:30Z | gmail | His Grooming Ayrshire | booking-99 | SENT | `1a226ceaff5a4eef` | |
 
-**Today cold sent:** 8 / 20  
-**Next batch:** `fast-cash-send-batch` +1800s (ColinsCuts + optional 1 QUEUED)  
+**Today cold sent:** 10 / 20  
+**Next batch:** `fast-cash-send-batch` +1800s (next 2 QUEUED)  
 **Paid closes:** 0 · **Cash:** £0  
