@@ -45,3 +45,5 @@ timestamp_utc,business,email,thread_id,message_id,offer,cta,status,notes
 2026-11-29T06:10:00Z,More and Company,office@moreandcompany.com,1a17ca4bfb5b705f,1a225ec69ab307d4,website_199_499,paypal_link,sent,PayPal £199 6h stacked
 2026-11-29T06:15:00Z,City Road Garage,enquiries@cityroadgarage.co.uk,1a17ca32c0d1f3c0,1a225f174263bf3d,website_199_499,paypal_link,sent,PayPal £199 stacked cadence
 2026-11-29T06:20:00Z,Kruisweg 51,kruisweg51haarlem@gmail.com,1a13c0d872ddcae0,1a225f5d798e02b8,website_199_499,paypal_link,sent,PayPal £199 NL stacked cadence
+2026-11-29T06:22:00Z,Eskquire Barbers,eskquirebarbers@gmail.com,1a21e52620d71023,1a225f8e034472fd,website_199_499,paypal_link,sent,PayPal £199 2h stacked
+2026-11-29T06:27:00Z,Salon 36,onlysalon36@gmail.com,1a21e5259ce11083,1a225fd50aac684e,website_199_499,paypal_link,sent,PayPal £199 2h stacked

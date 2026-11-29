@@ -42,3 +42,5 @@ timestamp_utc,date_toronto,channel,town,target_name,action,direction,copy_varian
 2026-11-29T06:09:56Z,2026-11-29,system,n/a,inbox_sweep,6h_check,inbound,n/a,none,0,"0 YES 0 deposits parent-silent; cool-down still on",fb-warm-worker
 2026-11-29T06:20:21Z,2026-11-29,gmail_warm,multi,2x_paypal_cadence_stack,warm_deposit_close,outbound,paypal_199,sent,0,"CityRoadGarage Kruisweg51",fb-warm-worker
 2026-11-29T06:20:21Z,2026-11-29,system,n/a,inbox_sweep,cadence_stack,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T06:28:34Z,2026-11-29,gmail_warm,multi,2x_paypal_2h_stack,warm_deposit_close,outbound,paypal_199,sent,0,"Eskquire Salon36",fb-warm-worker
+2026-11-29T06:28:34Z,2026-11-29,system,n/a,inbox_sweep,2h_stack,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
