@@ -458,3 +458,6 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | 2026-11-28T17:41Z | luciasbeautyroom@gmail.com | DELAY (temp) | Gmail retrying 47h — not BOUNCED yet |
 | 2026-11-28T19:35Z | hello@brashbeauty.uk.app | DELAY (temp) | Gmail retrying 43h — not BOUNCED yet |
 | 2026-11-28T21:41Z | martihoward16@gmail.com | DELAY (temp) | Gmail retrying 47h — not BOUNCED yet |
+| Molly's Claws Stirling | mollysclawss@gmail.com | 1a226528c3aff7d7 | SENT |
+| Slicing & Icing Maybole | slicingandicing1@gmail.com | 1a22656c8413e974 | SENT |
+| His Grooming Ayrshire | hisgroominguk@gmail.com | — | SKIPPED has-site hisgrooming.co.uk |

@@ -24,9 +24,8 @@ Personal Gmail is **not** a bulk cold-email tool. Google watches bounce rate, co
 
 **Parent coordinator messaging (Hameed):** do **not** SendToAgent on routine 30-min £0 cycles. Keep working silently (queue / drain / rearm / status file). Message parent **only** on: (1) buyer YES or price ask, (2) deposit received, (3) cool-down lift → first drain cycle started (**one** milestone), (4) hard blocker that needs Hameed/coordinator.
 
-**Today (28 Nov):** volume was already high + multiple hard bounces.  
-→ **Cool-down: no new cold sends until 29 Nov UK morning** unless Hameed explicitly lifts it.  
-→ Agent **may still** watch inbox and reply to real humans (yes / price / no).
+**Cool-down (28→29 Nov):** lifted at **~08:00 UK 29 Nov**. Resume draining `LEADS-QUEUE.csv` at safe rate (≤20/day, ≥4 min, ≤2/cycle).  
+→ Still watch inbox and reply to real humans (yes / price / no) every cycle.
 
 ## Why mail was going to spam / failing
 
