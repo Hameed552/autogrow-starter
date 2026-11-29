@@ -31,3 +31,6 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-29 03:05,L040,Parachute,gmail_draft,hello@parachute.net,A,Overflow builds under your brand — Parachute,DRAFT,,Heartbeat expand; await cool-down,agent
 2026-11-29 03:05,L041,FortyTwo Studio,gmail_draft,info@fortytwo.studio,B,Quick one — partner build capacity (Aberdeen),DRAFT,,Heartbeat expand; await cool-down,agent
 2026-11-29 03:05,L042,Think Bambu,gmail_draft,hello@think-bambu.com,C,Backlog help for Think Bambu,DRAFT,,Heartbeat expand; await cool-down,agent
+2026-11-29 06:05,L043,Jonathon Mills Web Design,gmail_draft,hello@jonathonmills.com,A,Overflow builds under your brand — Jonathon Mills,DRAFT,,Heartbeat expand; await cool-down,agent
+2026-11-29 06:05,L044,Built By Damon,gmail_draft,hello@builtbydamon.uk,C,Backlog help for Built By Damon,DRAFT,,Heartbeat expand; await cool-down,agent
+2026-11-29 06:05,L045,Inspire Digital,gmail_draft,sales@inspire.scot,B,Quick one — partner build capacity (Inspire Digital),DRAFT,,Heartbeat expand; await cool-down,agent
