@@ -79,3 +79,6 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-29 20:05,L066,999 Design,gmail_draft,hello@999design.com,A,Overflow builds under your brand — 999 Design,DRAFT,,Evening hunt +3; queue for 30 Nov sends,agent
 2026-11-29 20:05,L067,Everyone,gmail_draft,hello@weareeveryone.com,B,Quick one — partner build capacity (Everyone),DRAFT,,Evening hunt +3; queue for 30 Nov,agent
 2026-11-29 20:05,L068,55 Degrees,gmail_draft,hello@55degrees.co.uk,C,Backlog help for 55 Degrees,DRAFT,,Evening hunt +3; queue for 30 Nov,agent
+2026-11-29 21:05,L069,Ayrshire Website Design,gmail_draft,contact@ayrshirewebsitedesign.com,A,Overflow builds under your brand — Ayrshire Website Design,DRAFT,,Heartbeat +3; queue for 30 Nov,agent
+2026-11-29 21:05,L070,Internet Creation,gmail_draft,info@internetcreation.net,B,Quick one — partner build capacity (Fife),DRAFT,,Heartbeat +3; queue for 30 Nov,agent
+2026-11-29 21:05,L071,Agency of None,gmail_draft,hello@agencyofnone.com,C,Backlog help for Agency of None,DRAFT,,Heartbeat +3; queue for 30 Nov,agent
