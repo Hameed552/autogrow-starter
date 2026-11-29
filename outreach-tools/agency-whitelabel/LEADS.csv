@@ -2,8 +2,8 @@ id,company,contact_name,email,phone,city,website,linkedin,type,fit_notes,priorit
 L001,Crunchy Carrots,Scott / Edinburgh team,hello@crunchycarrots.co.uk,0131 235 2652,Edinburgh,https://crunchycarrots.co.uk/,https://www.linkedin.com/company/crunchycarrots/,agency,Sells web design + marketing; likely overflow when creative busy,P1,SENT,web-scrape,2026-11-28
 L002,Crunchy Carrots Glasgow,,glasgow@crunchycarrots.co.uk,0141 737 3912,Glasgow,https://crunchycarrots.co.uk/digital-marketing-glasgow/,,agency,Same group Glasgow inbox — wave 2,P2,QUEUED,web-scrape,2026-11-28
 L003,IDcreate,Martin,martin@idcreate.co.uk,07595255352,Edinburgh,https://www.idcreate.co.uk/,,freelancer,Solo/small Edinburgh designer-developer,P1,SENT,web-answers,2026-11-28
-L004,Noah Breen,Noah Breen,noah@noahsportfolio.com,07866437072,Edinburgh,https://www.noahsportfolio.com/,https://www.linkedin.com/in/noahbreendesigner/,freelancer,Designer; may need build overflow,P1,DRAFT_READY,web-answers,2026-11-28
-L005,Built By Damon,Damon McPate,hello@builtbydamon.uk,07762433845,Glasgow,https://www.builtbydamon.uk/,https://www.linkedin.com/in/damon-mcpate-full-stack-web-developer-glasgow/,freelancer,Full-stack solo; peer overflow when full,P1,DRAFT_READY,web-answers,2026-11-28
+L004,Noah Breen,Noah Breen,noah@noahsportfolio.com,07866437072,Edinburgh,https://www.noahsportfolio.com/,https://www.linkedin.com/in/noahbreendesigner/,freelancer,Designer; may need build overflow,P1,SENT,web-answers,2026-11-28
+L005,Built By Damon,Damon McPate,hello@builtbydamon.uk,07762433845,Glasgow,https://www.builtbydamon.uk/,https://www.linkedin.com/in/damon-mcpate-full-stack-web-developer-glasgow/,freelancer,Full-stack solo; peer overflow when full,P1,SENT,web-answers,2026-11-28
 L006,Wink Creative,,studio@winkcreative.co.uk,07812063285,Edinburgh,https://winkcreative.co.uk/,,agency,Studio covering Scotland cities,P1,DRAFT_READY,web-answers,2026-11-28
 L007,Piranha Designs,,info@piranhadesigns.com,01312910422,Edinburgh,https://www.piranhadesigns.com/,https://www.linkedin.com/company/piranha-designs,agency,Established Edinburgh design — wave 2,P2,DRAFT_READY,web-answers,2026-11-28
 L008,Web Designers Glasgow,,design@webdesignersglasgow.co.uk,01414325001,Glasgow,https://www.webdesignersglasgow.co.uk/,,agency,Glasgow web design shop,P1,DRAFT_READY,web-answers,2026-11-28
@@ -42,7 +42,7 @@ L040,Parachute,,hello@parachute.net,,Glasgow,https://www.parachute.net/,,agency,
 L041,FortyTwo Studio,,info@fortytwo.studio,,Aberdeen,https://fortytwo.studio/,,agency,Aberdeen design/digital overflow,P1,DRAFT_READY,web-answers,2026-11-29
 L042,Think Bambu,,hello@think-bambu.com,,St Andrews,https://www.think-bambu.com/,,agency,Fife growth+web — build overflow,P1,DRAFT_READY,web-answers,2026-11-29
 L043,Jonathon Mills Web Design,Jon Mills,hello@jonathonmills.com,,Glasgow,https://jonathonmills.com/,,freelancer,Glasgow front-end — overflow fit,P1,DRAFT_READY,web-answers,2026-11-29
-L044,Built By Damon,Damon,hello@builtbydamon.uk,,Glasgow,https://www.builtbydamon.uk/,,freelancer,Glasgow freelance overflow,P1,DRAFT_READY,web-answers,2026-11-29
+L044,Built By Damon,Damon,hello@builtbydamon.uk,,Glasgow,https://www.builtbydamon.uk/,,freelancer,Glasgow freelance overflow,P1,SKIP-DUP,web-answers,2026-11-29
 L045,Inspire Digital,,sales@inspire.scot,,Scotland,https://inspire.scot/,,agency,Scotland web/marketing — build overflow,P1,DRAFT_READY,web-answers,2026-11-29
 L046,Carnoustie Creative,,hello@carnoustiecreative.co.uk,,Carnoustie,https://www.carnoustiecreative.co.uk/,,agency,Dundee/Scotland web — overflow,P1,DRAFT_READY,web-answers,2026-11-29
 L047,Barry Mitchell / BWD,Barry Mitchell,contact@barrymitchell.co.uk,,Dundee,https://bwd.scot/,,freelancer,Dundee web designers listing,P1,DRAFT_READY,web-answers,2026-11-29

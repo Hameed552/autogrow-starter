@@ -52,3 +52,12 @@ Cool-down lifted. Live sends started (max 2/30min, ≥4min gap).
 | 29 Nov 09:05 | L003 IDcreate | martin@idcreate.co.uk | SENT |
 
 Next send wave via `agency-wl-send-continue` ~30 min. Day cap ≤20. Never Sunnyside. Skip L044 Built By Damon dup of L005.
+
+## 29 Nov 2026 ~09:30–09:35 UK — send wave 2
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 29 Nov 09:30 | L004 Noah Breen | noah@noahsportfolio.com | SENT |
+| 29 Nov 09:35 | L005 Built By Damon | hello@builtbydamon.uk | SENT |
+
+Day total **4 / 20**. Next wave ~10:00 UK. Dup L044 draft deleted.
