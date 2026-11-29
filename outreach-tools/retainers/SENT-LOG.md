@@ -26,3 +26,5 @@
 | 2026-11-29T06:06Z | Celestial Nails Balloch | dawnmcphillips93@gmail.com | 79 | 1a225e8cc3b1302f | COLD Care post cool-down |
 | 2026-11-29T07:55Z | Uddingston Top Nails | hanhduongk6@gmail.com | 79 | 1a2264d7e2919524 | COLD Care cool-down lift |
 | 2026-11-29T08:00Z | Claremont Motors | info@edinburghhondaspecialists.co.uk | 49 | 1a2265206d487a8c | Warm Care bundle |
+| 2026-11-29T12:01Z | chance and tommy's | hello@chanceandtommys.com | 49 | 1a2272dd8bec7d7f | Warm Care bundle |
+| 2026-11-29T12:06Z | Bijou Hair | info@bijou-hair.co.uk | 49 | 1a227320fae1fec7 | Warm Care bundle |
