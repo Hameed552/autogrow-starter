@@ -468,3 +468,5 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | The Tweed Pantry / Wee Crook | thetweedpantry@gmail.com | 1a22689257f0978c | SENT |
 | ColinsCuts Barber Banchory | colinsbrown94@gmail.com | 1a2268d2078f521a | SENT |
 | Little Wren Bake Shed | littlewrenbakeshed@gmail.com | — | SKIPPED has-site littlewrenbakes.com |
+| Inverurie Nails & Spa | inverurie.nails8@gmail.com | 1a226a49bae290d3 | SENT |
+| Cakes by Sandra Fort William | customcakesbysandra@gmail.com | 1a226a8ccc9bff91 | SENT |
