@@ -20,7 +20,9 @@
 | 2026-11-29T12:01:10Z | gmail | Diamond Nails Arbroath | booking-99 | SENT | `1a2272e50b43f0d6` | |
 | 2026-11-29T12:31:50Z | gmail | Elegant Modanero Beauty Carnoustie | booking-99 | SENT | `1a2274a3a86ff232` | |
 | 2026-11-29T12:36:10Z | gmail | Royal Nails Spa Carnoustie | booking-99 | SENT | `1a2274e3bc21d9cc` | |
+| 2026-11-29T13:06:40Z | gmail | AI Beauty Dingwall | reminders-49 | SENT | `1a2276a1cb3ff60c` | |
+| 2026-11-29T13:11:00Z | gmail | Royal Nails Dalkeith | booking-99 | SENT | `1a2276e1e0d58a17` | |
 
-**Today cold sent:** 18 / 20  
-**Next batch:** `fast-cash-send-batch` +1800s (FINAL 2 then stop cold for UTC day)  
+**Today cold sent:** 20 / 20  
+**Next batch:** none (cold cap reached for UTC day)  
 **Paid closes:** 0 · **Cash:** £0  
