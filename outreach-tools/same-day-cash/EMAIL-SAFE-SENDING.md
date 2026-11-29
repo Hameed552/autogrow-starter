@@ -16,10 +16,9 @@ Personal Gmail is **not** a bulk cold-email tool. Google watches bounce rate, co
 | Same body text | never reuse verbatim — rotate variants |
 | Sunnyside / DO-NOT-CONTACT | never |
 
-**Today (28 Nov):** volume was already high + multiple hard bounces.  
-→ **Cool-down: no new cold sends until 29 Nov UK morning** unless Hameed explicitly lifts it.  
-→ Agent **may still** watch inbox and reply to real humans (yes / price / no).  
-→ **Retainer warm follow-ups** inside existing threads (Care / QuoteGenie / ReviewBoost) are allowed during cool-down; still ≥4 min gap, rotate copy, never Sunnyside. New Care cold (never-emailed has-site leads) waits for cool-down lift — see `../retainers/`.
+**28 Nov cool-down:** volume was high + hard bounces → paused new cold until **29 Nov UK morning**.  
+→ **Lifted 29 Nov ~06:00 UK** (retainer + same-day lanes). Resume normal caps: ≤20 cold/day, ≥4 min gap, ≤2 per 30 min.  
+→ Prefer inbox replies + Care retainers; rotate copy; never Sunnyside / DO-NOT-CONTACT. See `../retainers/`.
 
 ## Why mail was going to spam / failing
 

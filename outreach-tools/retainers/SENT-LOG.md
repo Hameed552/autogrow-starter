@@ -22,3 +22,5 @@
 | 2026-11-29T00:15Z | Asian Hair Salon | asianhairsalonedinburgh@gmail.com | 49 | 1a224a295f9efa70 | Warm hold + PayPal |
 | 2026-11-29T00:20Z | Aberdeen Emergency Plumbers | aberdeenep1@hotmail.com | 49 | 1a224a67797b64d4 | Warm hold + PayPal |
 | 2026-11-29T00:25Z | First Call Home Services | firstcallhs@gmail.com | 49 | 1a224aa600dc194a | Warm QG + PayPal |
+| 2026-11-29T06:01Z | The Murly Tuck Cafe Ellon | themurlytuck@gmail.com | 79 | 1a225e471a5a2390 | COLD Care post cool-down |
+| 2026-11-29T06:06Z | Celestial Nails Balloch | dawnmcphillips93@gmail.com | 79 | 1a225e8cc3b1302f | COLD Care post cool-down |
