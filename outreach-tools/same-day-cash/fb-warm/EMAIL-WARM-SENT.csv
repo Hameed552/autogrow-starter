@@ -25,3 +25,5 @@ timestamp_utc,business,email,thread_id,message_id,offer,cta,status,notes
 2026-11-29T00:15:00Z,Harrison Motors,Harrisonmotors1984@gmail.com,1a21d33f5e002548,1a224a7571605bfe,website_199_499,paypal_link,sent,PayPal £199 6h expand; not Sunnyside
 2026-11-29T00:20:00Z,Claremont Motors,info@edinburghhondaspecialists.co.uk,1a21d33ec84050de,1a224abb598646fb,website_199_499,paypal_link,sent,PayPal £199 2h watch
 2026-11-29T00:25:00Z,LMQ Hair and Beauty,info@lmqhairandbeauty.com,1a1777e525d7a2cf,1a224af94e15afe4,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-29T00:25:00Z,ColorDash Nails,colordashnails@gmail.com,1a14a433d888346b,1a224b083b30a002,website_199_499,paypal_link,sent,PayPal £199 parent-silent wake
+2026-11-29T00:29:00Z,Bayswater Nails,bayswaternails@gmail.com,1a14a4346c7521f0,1a224b491e9ae549,website_199_499,paypal_link,sent,PayPal £199 parent-silent wake

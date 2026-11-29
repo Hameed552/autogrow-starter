@@ -32,3 +32,12 @@ Timer: every **6 hours** while experiment active — inbox sweep + next walk-she
 ## If rate-limited
 
 Pause outbound 24h. Only reply. Keep drafting queue. Do not create new accounts.
+
+## Parent messaging (Hameed rule)
+
+Message parent coordinator ONLY on:
+1. Prospect YES
+2. Deposit / payment received
+3. A **new** hard blocker that stops all progress
+
+Do **not** message parent on routine £0 timer wakes. Keep working and rearming.
