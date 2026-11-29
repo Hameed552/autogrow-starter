@@ -43,3 +43,5 @@ timestamp_utc,business,email,thread_id,message_id,offer,cta,status,notes
 2026-11-29T06:00:00Z,Conifers Guest House,stay@conifersguesthouse.co.uk,1a10c9f04587e017,1a225e47290ee5d9,website_199_499,paypal_link,sent,PayPal £199 6h stacked
 2026-11-29T06:05:00Z,Eastern Spices,easternspices@hotmail.co.uk,1a1076973fd43d9f,1a225e861a78b413,website_199_499,paypal_link,sent,PayPal £199 6h stacked
 2026-11-29T06:10:00Z,More and Company,office@moreandcompany.com,1a17ca4bfb5b705f,1a225ec69ab307d4,website_199_499,paypal_link,sent,PayPal £199 6h stacked
+2026-11-29T06:15:00Z,City Road Garage,enquiries@cityroadgarage.co.uk,1a17ca32c0d1f3c0,1a225f174263bf3d,website_199_499,paypal_link,sent,PayPal £199 stacked cadence
+2026-11-29T06:20:00Z,Kruisweg 51,kruisweg51haarlem@gmail.com,1a13c0d872ddcae0,1a225f5d798e02b8,website_199_499,paypal_link,sent,PayPal £199 NL stacked cadence
