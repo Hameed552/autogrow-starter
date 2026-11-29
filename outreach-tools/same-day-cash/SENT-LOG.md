@@ -477,3 +477,5 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | Diamond Nails Arbroath | diamondarbroath@gmail.com | 1a226dfc6ce7e63f | SENT |
 | Royal Nails Spa Carnoustie | thiep3010@gmail.com | 1a226f6f4f362dac | SENT |
 | Pete's Cafe Lerwick | petescafelerwick@gmail.com | 1a226fad2d408425 | SENT |
+| Johnstons Bakery Thurso | johnstonsbakery@gmail.com | 1a22712385bc0b49 | SENT |
+| AK Cakes n Bakes Caithness | andybunscakes@gmail.com | 1a2271611922e312 | SENT |
