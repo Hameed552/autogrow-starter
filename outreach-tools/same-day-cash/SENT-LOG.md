@@ -465,3 +465,6 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | Milne & Pickles Peebles | milneandpickles@gmail.com | — | SKIPPED has-site milneandpickles.co.uk |
 | The Barber Shop Banff | thebarbershopbanff@gmail.com | 1a2266db6851b40b | SENT |
 | The Knowes Eatery Kelso | theknoweseateryandcoffeehouse@gmail.com | 1a22671af8bcb586 | SENT |
+| The Tweed Pantry / Wee Crook | thetweedpantry@gmail.com | 1a22689257f0978c | SENT |
+| ColinsCuts Barber Banchory | colinsbrown94@gmail.com | 1a2268d2078f521a | SENT |
+| Little Wren Bake Shed | littlewrenbakeshed@gmail.com | — | SKIPPED has-site littlewrenbakes.com |
