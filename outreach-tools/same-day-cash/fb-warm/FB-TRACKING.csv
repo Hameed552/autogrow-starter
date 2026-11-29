@@ -20,3 +20,5 @@ timestamp_utc,date_toronto,channel,town,target_name,action,direction,copy_varian
 2026-11-29T00:09:22Z,2026-11-28,system,n/a,inbox_sweep,reply_watch,inbound,n/a,none,0,"0 YES 0 deposits cadence wake",fb-warm-worker
 2026-11-29T00:14:41Z,2026-11-28,gmail_warm,multi,2x_paypal_6h,warm_deposit_close,outbound,paypal_199,sent,0,"SlyFox HarrisonMotors",fb-warm-worker
 2026-11-29T00:14:41Z,2026-11-28,system,n/a,inbox_sweep,6h_check,inbound,n/a,none,0,"0 YES 0 deposits",fb-warm-worker
+2026-11-29T00:23:40Z,2026-11-28,gmail_warm,multi,2x_paypal_2h,warm_deposit_close,outbound,paypal_199,sent,0,"Claremont LMQ",fb-warm-worker
+2026-11-29T00:23:40Z,2026-11-28,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"0 YES 0 deposits",fb-warm-worker
