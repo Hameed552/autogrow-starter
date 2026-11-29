@@ -70,3 +70,12 @@ Day total **4 / 20**. Next wave ~10:00 UK. Dup L044 draft deleted.
 | 29 Nov 10:05 | L008 Web Designers Glasgow | design@webdesignersglasgow.co.uk | SENT |
 
 Day total **6 / 20**. Next wave ~10:30 UK.
+
+## 29 Nov 2026 ~10:31–10:36 UK — send wave 4
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 29 Nov 10:31 | L009 BlueCoo Creative | hello@bluecoo.co.uk | SENT |
+| 29 Nov 10:36 | L010 DLR Media | sales@dlrmedia.co.uk | SENT |
+
+Day total **8 / 20**. Next wave ~11:00 UK.
