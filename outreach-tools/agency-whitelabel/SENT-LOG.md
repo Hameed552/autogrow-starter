@@ -124,3 +124,12 @@ Day total **16 / 20**. Next wave ~13:00 UK (4 left to day cap).
 | 29 Nov 13:07 | L013 Aberdeen Internet | info@aberdeen-internet.com | SENT |
 
 Day total **18 / 20**. Next wave ~13:30 UK (2 left to day cap).
+
+## 29 Nov 2026 ~13:33–13:38 UK — send wave 10
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 29 Nov 13:33 | L011 Web Design Dundee | hello@webdesigndundee.co.uk | SENT |
+| 29 Nov 13:38 | L012 Build A Website Scotland | sales@buildawebsitescotland.co.uk | SENT |
+
+Day total **20 / 20**. Hold further live sends until tomorrow morning / next allowed day. Keep inbox, reply, and follow-up wakes armed.

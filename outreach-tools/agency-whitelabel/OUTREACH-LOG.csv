@@ -63,3 +63,5 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-29 12:37,L030,G Squared Digital,gmail_send,hello@gsquareddigital.co.uk,C,Peer overflow for G² Digital,SENT,1a2274f1bf85463e,Wave8 send 2/2; next ~13:00,agent
 2026-11-29 13:02,L007,Piranha Designs,gmail_send,info@piranhadesigns.com,A,Overflow builds under your brand — Piranha Designs,SENT,1a22766fef84bf49,Wave9 send 1/2,agent
 2026-11-29 13:07,L013,Aberdeen Internet,gmail_send,info@aberdeen-internet.com,A,White-label websites when you're slammed,SENT,1a2276ae191497e0,Wave9 send 2/2; next ~13:30 (2 left to cap),agent
+2026-11-29 13:33,L011,Web Design Dundee,gmail_send,hello@webdesigndundee.co.uk,A,Overflow builds under your brand — Web Design Dundee,SENT,1a22782bf20e8b6a,Wave10 send 1/2,agent
+2026-11-29 13:38,L012,Build A Website Scotland,gmail_send,sales@buildawebsitescotland.co.uk,C,Backlog help for Build A Website Scotland,SENT,1a227869ee49db23,Wave10 send 2/2; day cap reached 20/20,agent
