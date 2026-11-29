@@ -50,3 +50,5 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-29 10:05,L008,Web Designers Glasgow,gmail_send,design@webdesignersglasgow.co.uk,A,Overflow builds under your brand — Web Designers Glasgow,SENT,1a226c45594a9a9f,Wave3 send 2/2; next ~10:30,agent
 2026-11-29 10:31,L009,BlueCoo Creative,gmail_send,hello@bluecoo.co.uk,B,Quick one — partner build capacity (Dundee),SENT,1a226dc535e82463,Wave4 send 1/2,agent
 2026-11-29 10:36,L010,DLR Media,gmail_send,sales@dlrmedia.co.uk,A,White-label websites when you're slammed,SENT,1a226e039de11916,Wave4 send 2/2; next ~11:00,agent
+2026-11-29 11:01,L017,Design Bloke,gmail_send,peter@designbloke.co.uk,B,Peter — quiet build partner for client sites?,SENT,1a226f803019e5cf,Wave5 send 1/2,agent
+2026-11-29 11:06,L020,Fractal Studio,gmail_send,dan@fractalstudio.co.uk,C,Backlog help for Fractal Studio (no client poaching),SENT,1a226fbf782bf900,Wave5 send 2/2; next ~11:30,agent

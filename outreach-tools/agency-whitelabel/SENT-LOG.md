@@ -79,3 +79,12 @@ Day total **6 / 20**. Next wave ~10:30 UK.
 | 29 Nov 10:36 | L010 DLR Media | sales@dlrmedia.co.uk | SENT |
 
 Day total **8 / 20**. Next wave ~11:00 UK.
+
+## 29 Nov 2026 ~11:01–11:06 UK — send wave 5
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 29 Nov 11:01 | L017 Design Bloke | peter@designbloke.co.uk | SENT |
+| 29 Nov 11:06 | L020 Fractal Studio | dan@fractalstudio.co.uk | SENT |
+
+Day total **10 / 20**. Next wave ~11:30 UK.
