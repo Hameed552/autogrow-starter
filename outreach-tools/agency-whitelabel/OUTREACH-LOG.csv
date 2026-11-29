@@ -76,3 +76,6 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-29 18:05,L063,Zap,gmail_draft,hello@zap.co.uk,A,Overflow builds under your brand — Zap,DRAFT,,Heartbeat +3; day cap 20/20 queue for 30 Nov,agent
 2026-11-29 18:05,L064,The Union,gmail_draft,hello@union.co.uk,B,Quick one — partner build capacity (The Union),DRAFT,,Heartbeat +3; queue for 30 Nov,agent
 2026-11-29 18:05,L065,Civic,gmail_draft,hello@civicuk.com,C,Backlog help for Civic,DRAFT,,Heartbeat +3; queue for 30 Nov,agent
+2026-11-29 20:05,L066,999 Design,gmail_draft,hello@999design.com,A,Overflow builds under your brand — 999 Design,DRAFT,,Evening hunt +3; queue for 30 Nov sends,agent
+2026-11-29 20:05,L067,Everyone,gmail_draft,hello@weareeveryone.com,B,Quick one — partner build capacity (Everyone),DRAFT,,Evening hunt +3; queue for 30 Nov,agent
+2026-11-29 20:05,L068,55 Degrees,gmail_draft,hello@55degrees.co.uk,C,Backlog help for 55 Degrees,DRAFT,,Evening hunt +3; queue for 30 Nov,agent

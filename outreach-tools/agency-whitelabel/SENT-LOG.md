@@ -140,3 +140,9 @@ Day total **20 / 20**. Hold further live sends until tomorrow morning / next all
 - No partner YES/price replies.
 - Day cap **20/20** — no new live sends; no ≥3-day follow-ups yet (all SENT today).
 - +3 drafts queued for tomorrow: Ross Williamson, Ross Boag, Hoko Design.
+
+## 29 Nov 2026 ~20:00 UK — evening inbox
+
+- Inbox: Highland OOO + Piranha OOO only — no YES.
+- Day cap 20/20 held. Tomorrow morning send wake armed ~09:00 UK 30 Nov.
+- +3 drafts: 999 Design, Everyone, 55 Degrees.
