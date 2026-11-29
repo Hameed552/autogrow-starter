@@ -17,3 +17,8 @@
 | 2026-11-28T22:53Z | Enhance Hair & Beauty | enhancesouthampton@gmail.com | 79 | 1a22459d120596d0 | Warm RB + PayPal |
 | 2026-11-28T22:58Z | Hair Avenue 22 | avenue.22@hotmail.com | 49 | 1a2245db76f88d14 | French care + PayPal |
 | 2026-11-28T22:59Z | Solutions | tracy-cleaver@sky.com | 49 | 1a2245e97181aa84 | Warm RB + PayPal |
+| 2026-11-29T00:05Z | Gyromania | gyromania.glasgow@gmail.com | 49 | 1a2249ac372ddde6 | Warm hold + PayPal |
+| 2026-11-29T00:10Z | Élan | elanglasgow1@gmail.com | 49 | 1a2249ea871b4994 | Warm hold + PayPal |
+| 2026-11-29T00:15Z | Asian Hair Salon | asianhairsalonedinburgh@gmail.com | 49 | 1a224a295f9efa70 | Warm hold + PayPal |
+| 2026-11-29T00:20Z | Aberdeen Emergency Plumbers | aberdeenep1@hotmail.com | 49 | 1a224a67797b64d4 | Warm hold + PayPal |
+| 2026-11-29T00:25Z | First Call Home Services | firstcallhs@gmail.com | 49 | 1a224aa600dc194a | Warm QG + PayPal |
