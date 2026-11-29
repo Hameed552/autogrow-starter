@@ -37,3 +37,6 @@ timestamp_utc,date_toronto,channel,town,target_name,action,direction,copy_varian
 2026-11-29T04:39:28Z,2026-11-28,gmail_warm,multi,3x_paypal_cadence,warm_deposit_close,outbound,paypal_199,sent,0,"GadgetTech VIPNails MightyBarbers",fb-warm-worker
 2026-11-29T04:39:28Z,2026-11-28,facebook,marketplace,login_retry,session_check,outbound,n/a,blocked,0,"still Log in wall (known)",fb-warm-worker
 2026-11-29T04:39:28Z,2026-11-28,system,n/a,inbox_sweep,cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T06:09:56Z,2026-11-29,gmail_warm,multi,3x_paypal_6h,warm_deposit_close,outbound,paypal_199,sent,0,"Conifers EasternSpices MoreAndCo",fb-warm-worker
+2026-11-29T06:09:56Z,2026-11-29,facebook,marketplace,login_retry,session_check,outbound,n/a,blocked,0,"still Log in wall (known)",fb-warm-worker
+2026-11-29T06:09:56Z,2026-11-29,system,n/a,inbox_sweep,6h_check,inbound,n/a,none,0,"0 YES 0 deposits parent-silent; cool-down still on",fb-warm-worker
