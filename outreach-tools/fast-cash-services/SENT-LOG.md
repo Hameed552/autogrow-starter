@@ -18,7 +18,9 @@
 | 2026-11-29T11:26:30Z | gmail | Montrose Nails Spa | booking-99 | SENT | `1a2270e7b33ec81a` | |
 | 2026-11-29T11:56:50Z | gmail | Arbroath Nails & Spa | booking-99 | SENT | `1a2272a55fb54901` | |
 | 2026-11-29T12:01:10Z | gmail | Diamond Nails Arbroath | booking-99 | SENT | `1a2272e50b43f0d6` | |
+| 2026-11-29T12:31:50Z | gmail | Elegant Modanero Beauty Carnoustie | booking-99 | SENT | `1a2274a3a86ff232` | |
+| 2026-11-29T12:36:10Z | gmail | Royal Nails Spa Carnoustie | booking-99 | SENT | `1a2274e3bc21d9cc` | |
 
-**Today cold sent:** 16 / 20  
-**Next batch:** `fast-cash-send-batch` +1800s (4 remain today)  
+**Today cold sent:** 18 / 20  
+**Next batch:** `fast-cash-send-batch` +1800s (FINAL 2 then stop cold for UTC day)  
 **Paid closes:** 0 · **Cash:** £0  
