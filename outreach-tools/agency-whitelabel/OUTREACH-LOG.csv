@@ -25,3 +25,6 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-28 22:30,L033,Foxnose Web Design,gmail_draft,stuart@foxnose.co.uk,C,Backlog help for Foxnose,DRAFT,,Wave3; await cool-down send,agent
 2026-11-28 22:30,L034,Niki Paterson Design,gmail_draft,niki@nikipatersondesign.com,B,Niki — quiet build partner,DRAFT,,Wave3; await cool-down send,agent
 2026-11-28 22:30,L016,Internet Business Marketing,gmail_draft,info@internetbusinessmarketing.co.uk,A,White-label websites when you're slammed,DRAFT,,Wave3; await cool-down send,agent
+2026-11-29 00:05,L037,Websites by Graeme,gmail_draft,info@websitesbygraeme.co.uk,A,Overflow builds under your brand — Websites by Graeme,DRAFT,,Heartbeat expand; await cool-down,agent
+2026-11-29 00:05,L038,Norm4webdesign,gmail_draft,mail@norm4webdesign.co.uk,C,Backlog help for Norm4webdesign,DRAFT,,Heartbeat expand; await cool-down,agent
+2026-11-29 00:05,L039,Colourjam,gmail_draft,chris@colourjam.com,B,Quick one — partner build capacity (Moray/Elgin),DRAFT,,Heartbeat expand; await cool-down,agent
