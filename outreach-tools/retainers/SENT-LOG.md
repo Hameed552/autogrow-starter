@@ -24,3 +24,5 @@
 | 2026-11-29T00:25Z | First Call Home Services | firstcallhs@gmail.com | 49 | 1a224aa600dc194a | Warm QG + PayPal |
 | 2026-11-29T06:01Z | The Murly Tuck Cafe Ellon | themurlytuck@gmail.com | 79 | 1a225e471a5a2390 | COLD Care post cool-down |
 | 2026-11-29T06:06Z | Celestial Nails Balloch | dawnmcphillips93@gmail.com | 79 | 1a225e8cc3b1302f | COLD Care post cool-down |
+| 2026-11-29T07:55Z | Uddingston Top Nails | hanhduongk6@gmail.com | 79 | 1a2264d7e2919524 | COLD Care cool-down lift |
+| 2026-11-29T08:00Z | Claremont Motors | info@edinburghhondaspecialists.co.uk | 49 | 1a2265206d487a8c | Warm Care bundle |
