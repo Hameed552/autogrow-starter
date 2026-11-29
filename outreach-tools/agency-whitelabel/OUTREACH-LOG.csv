@@ -61,3 +61,5 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-29 12:07,L028,SuppleWeb,gmail_send,enquiries@suppleweb.co.uk,A,White-label websites when you're slammed,SENT,1a227337470cfa91,Wave7 send 2/2; next ~12:30,agent
 2026-11-29 12:32,L029,Highland Web Design,gmail_send,hello@highlandwebdesign.co.uk,B,Quick one — partner build capacity (Highlands),SENT,1a2274b38feedd07,Wave8 send 1/2,agent
 2026-11-29 12:37,L030,G Squared Digital,gmail_send,hello@gsquareddigital.co.uk,C,Peer overflow for G² Digital,SENT,1a2274f1bf85463e,Wave8 send 2/2; next ~13:00,agent
+2026-11-29 13:02,L007,Piranha Designs,gmail_send,info@piranhadesigns.com,A,Overflow builds under your brand — Piranha Designs,SENT,1a22766fef84bf49,Wave9 send 1/2,agent
+2026-11-29 13:07,L013,Aberdeen Internet,gmail_send,info@aberdeen-internet.com,A,White-label websites when you're slammed,SENT,1a2276ae191497e0,Wave9 send 2/2; next ~13:30 (2 left to cap),agent

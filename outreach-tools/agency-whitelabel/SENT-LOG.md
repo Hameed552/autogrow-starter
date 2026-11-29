@@ -115,3 +115,12 @@ Day total **14 / 20**. Next wave ~12:30 UK.
 | 29 Nov 12:37 | L030 G Squared Digital | hello@gsquareddigital.co.uk | SENT |
 
 Day total **16 / 20**. Next wave ~13:00 UK (4 left to day cap).
+
+## 29 Nov 2026 ~13:02–13:07 UK — send wave 9
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 29 Nov 13:02 | L007 Piranha Designs | info@piranhadesigns.com | SENT |
+| 29 Nov 13:07 | L013 Aberdeen Internet | info@aberdeen-internet.com | SENT |
+
+Day total **18 / 20**. Next wave ~13:30 UK (2 left to day cap).
