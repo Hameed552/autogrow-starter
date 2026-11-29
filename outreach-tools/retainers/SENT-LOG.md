@@ -28,3 +28,5 @@
 | 2026-11-29T08:00Z | Claremont Motors | info@edinburghhondaspecialists.co.uk | 49 | 1a2265206d487a8c | Warm Care bundle |
 | 2026-11-29T12:01Z | chance and tommy's | hello@chanceandtommys.com | 49 | 1a2272dd8bec7d7f | Warm Care bundle |
 | 2026-11-29T12:06Z | Bijou Hair | info@bijou-hair.co.uk | 49 | 1a227320fae1fec7 | Warm Care bundle |
+| 2026-11-29T18:05Z | Bare Beauty | barebeautyleith@gmail.com | 49 | 1a22877bd0259e77 | Warm Care + PayPal soft-close |
+| 2026-11-29T18:10Z | The Wee Coffee Box | info.theweecoffeebox@gmail.com | 49 | 1a2287bf71bce3de | Warm Care + PayPal soft-close |
