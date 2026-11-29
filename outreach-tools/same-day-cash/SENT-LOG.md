@@ -462,3 +462,4 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | Slicing & Icing Maybole | slicingandicing1@gmail.com | 1a22656c8413e974 | SENT |
 | His Grooming Ayrshire | hisgroominguk@gmail.com | — | SKIPPED has-site hisgrooming.co.uk |
 | Puddin' Bake Shop Girvan | kayleigh.robertson96@gmail.com | — | SKIPPED has-site puddinbakeshop.co.uk |
+| Milne & Pickles Peebles | milneandpickles@gmail.com | — | SKIPPED has-site milneandpickles.co.uk |
