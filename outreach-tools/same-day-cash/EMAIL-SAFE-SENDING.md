@@ -20,7 +20,9 @@ Personal Gmail is **not** a bulk cold-email tool. Google watches bounce rate, co
 
 **14-day max-cash (from 28 Nov):** keep NEW-client cold paced; when cool-down lifts **drain `LEADS-QUEUE.csv` first** (≤20/day, ≥4 min, ≤2/cycle, rotate variants). Other workers may warm-close existing threads — check `NEW-CLIENTS-SENT.csv` + same-day sent logs before any new touch. Never Sunnyside.
 
-**24/7 always-on (Hameed):** every agent turn **must** end by rearming a ~30-min `check-new-client-replies` timer. Never leave the lane idle with no next timer. During cool-down: reply-watch + queue only. After cool-down lifts: each cycle drain ≤2 from `LEADS-QUEUE.csv` (safe rate) + reply-watch, then rearm again. Continuous until queue empty / daily cap / bounce pause.
+**24/7 always-on (Hameed):** every agent turn **must** end by confirming/rearming a ~30-min `check-new-client-replies` timer. Never leave the lane idle with no next timer. During cool-down: reply-watch + queue only. After cool-down lifts: each cycle drain ≤2 from `LEADS-QUEUE.csv` (safe rate) + reply-watch, then rearm again. Continuous until queue empty / daily cap / bounce pause.
+
+**Parent coordinator messaging (Hameed):** do **not** SendToAgent on routine 30-min £0 cycles. Keep working silently (queue / drain / rearm / status file). Message parent **only** on: (1) buyer YES or price ask, (2) deposit received, (3) cool-down lift → first drain cycle started (**one** milestone), (4) hard blocker that needs Hameed/coordinator.
 
 **Today (28 Nov):** volume was already high + multiple hard bounces.  
 → **Cool-down: no new cold sends until 29 Nov UK morning** unless Hameed explicitly lifts it.  
