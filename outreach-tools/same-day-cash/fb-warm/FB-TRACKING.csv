@@ -15,3 +15,6 @@ timestamp_utc,date_toronto,channel,town,target_name,action,direction,copy_varian
 2026-11-28T22:54:58Z,2026-11-28,system,n/a,timers,rearm_24_7,outbound,n/a,armed,0,"90m+2h+6h+uk-morning rearmed",fb-warm-worker
 2026-11-28T23:12:48Z,2026-11-28,gmail_warm,multi,6x_paypal_batch2,warm_deposit_close,outbound,paypal_199,sent,0,"meh HairAvenue Hombres PrettyPaws WeeCoffee BareBeauty",fb-warm-worker
 2026-11-28T23:12:48Z,2026-11-28,system,n/a,inbox_sweep,reply_watch,inbound,n/a,none,0,"0 YES 0 deposits",fb-warm-worker
+2026-11-29T00:09:22Z,2026-11-28,gmail_warm,multi,3x_paypal_cadence,warm_deposit_close,outbound,paypal_199,sent,0,"Stockbridge Cascal Bijou",fb-warm-worker
+2026-11-29T00:09:22Z,2026-11-28,facebook,marketplace,login_retry,session_check,outbound,n/a,blocked,0,"Log in to Facebook still required",fb-warm-worker
+2026-11-29T00:09:22Z,2026-11-28,system,n/a,inbox_sweep,reply_watch,inbound,n/a,none,0,"0 YES 0 deposits cadence wake",fb-warm-worker
