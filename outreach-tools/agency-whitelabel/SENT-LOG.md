@@ -133,3 +133,10 @@ Day total **18 / 20**. Next wave ~13:30 UK (2 left to day cap).
 | 29 Nov 13:38 | L012 Build A Website Scotland | sales@buildawebsitescotland.co.uk | SENT |
 
 Day total **20 / 20**. Hold further live sends until tomorrow morning / next allowed day. Keep inbox, reply, and follow-up wakes armed.
+
+## 29 Nov 2026 ~15:00 UK — afternoon follow-up
+
+- Inbox: Highland Web Design OOO (Danny MacLeod) — not a YES; no invoice.
+- No partner YES/price replies.
+- Day cap **20/20** — no new live sends; no ≥3-day follow-ups yet (all SENT today).
+- +3 drafts queued for tomorrow: Ross Williamson, Ross Boag, Hoko Design.

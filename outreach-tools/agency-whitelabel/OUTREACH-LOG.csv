@@ -65,3 +65,7 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-29 13:07,L013,Aberdeen Internet,gmail_send,info@aberdeen-internet.com,A,White-label websites when you're slammed,SENT,1a2276ae191497e0,Wave9 send 2/2; next ~13:30 (2 left to cap),agent
 2026-11-29 13:33,L011,Web Design Dundee,gmail_send,hello@webdesigndundee.co.uk,A,Overflow builds under your brand — Web Design Dundee,SENT,1a22782bf20e8b6a,Wave10 send 1/2,agent
 2026-11-29 13:38,L012,Build A Website Scotland,gmail_send,sales@buildawebsitescotland.co.uk,C,Backlog help for Build A Website Scotland,SENT,1a227869ee49db23,Wave10 send 2/2; day cap reached 20/20,agent
+2026-11-29 15:00,L029,Highland Web Design,gmail_reply,danny@highlandwebdesign.co.uk,,Out of Office Re: Quick one,OOO,,Danny MacLeod OOO — not a YES; await return,agent
+2026-11-29 15:05,L057,Ross Williamson,gmail_draft,ross@rosswilliamson.com,A,Overflow builds under your brand — Ross Williamson,DRAFT,,PM hunt; day cap 20/20 — queue for tomorrow,agent
+2026-11-29 15:05,L058,Ross Boag,gmail_draft,rossboag1@gmail.com,C,Backlog help for Ross Boag,DRAFT,,PM hunt; day cap 20/20 — queue for tomorrow,agent
+2026-11-29 15:05,L059,Hoko Design,gmail_draft,hello@hokodesign.com,B,Quick one — partner build capacity (Hoko Design),DRAFT,,PM hunt; day cap 20/20 — queue for tomorrow,agent
