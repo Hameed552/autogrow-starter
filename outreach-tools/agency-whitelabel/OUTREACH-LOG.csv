@@ -36,3 +36,8 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-29 06:05,L045,Inspire Digital,gmail_draft,sales@inspire.scot,B,Quick one — partner build capacity (Inspire Digital),DRAFT,,Heartbeat expand; await cool-down,agent
 2026-11-29 09:00,L001,Crunchy Carrots,gmail_send,hello@crunchycarrots.co.uk,A,Overflow builds under your brand — Crunchy Carrots,SENT,1a226887ea86187b,Post cool-down wave1 send 1/2,agent
 2026-11-29 09:05,L003,IDcreate,gmail_send,martin@idcreate.co.uk,C,Quick one — partner build capacity (Edinburgh),SENT,1a2268c74084ac99,Post cool-down wave1 send 2/2; next wave ~30min,agent
+2026-11-29 09:10,L046,Carnoustie Creative,gmail_draft,hello@carnoustiecreative.co.uk,A,Overflow builds under your brand — Carnoustie Creative,DRAFT,,Morning hunt +5; queued for send waves,agent
+2026-11-29 09:10,L047,Barry Mitchell / BWD,gmail_draft,contact@barrymitchell.co.uk,C,Backlog help for Barry Mitchell / BWD,DRAFT,,Morning hunt +5,agent
+2026-11-29 09:10,L048,Creative Impact,gmail_draft,info@creative-impact.co.uk,B,Quick one — partner build capacity (Aberdeen),DRAFT,,Morning hunt +5,agent
+2026-11-29 09:10,L049,Storm Scotland,gmail_draft,info@stormwebsitedesign.com,A,White-label websites when you're slammed,DRAFT,,Morning hunt +5,agent
+2026-11-29 09:10,L050,Aesthetic Web Design,gmail_draft,info@awdesigns.co.uk,A,Overflow builds under your brand — Aesthetic Web Design,DRAFT,,Morning hunt +5,agent
