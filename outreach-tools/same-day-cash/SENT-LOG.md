@@ -472,3 +472,6 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | Cakes by Sandra Fort William | customcakesbysandra@gmail.com | 1a226a8ccc9bff91 | SENT |
 | Marmaris Turkish Barber Montrose | kqrkmaz93@gmail.com | 1a226c047c493b6c | SENT |
 | Montrose Nails Spa | montrosenailspa@gmail.com | 1a226c4471bce67f | SENT |
+| Arbroath Nails & Spa | baoquocn95@gmail.com | 1a226db94ce1d2ee | SENT |
+| Elegant Modanero Beauty Carnoustie | elegantmodanerosvc@gmail.com | — | SKIPPED has-site elegantmodaneroservices.co.uk |
+| Diamond Nails Arbroath | diamondarbroath@gmail.com | 1a226dfc6ce7e63f | SENT |
