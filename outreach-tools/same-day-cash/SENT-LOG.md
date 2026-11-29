@@ -479,3 +479,6 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | Pete's Cafe Lerwick | petescafelerwick@gmail.com | 1a226fad2d408425 | SENT |
 | Johnstons Bakery Thurso | johnstonsbakery@gmail.com | 1a22712385bc0b49 | SENT |
 | AK Cakes n Bakes Caithness | andybunscakes@gmail.com | 1a2271611922e312 | SENT |
+| Balneario Cafe Helensburgh | contactbalneario@gmail.com | — | SKIPPED has-site balneario.co.uk |
+| AI Beauty Dingwall | rachael.prasher46@gmail.com | 1a2272d947bc13b6 | SENT |
+| Hollywood Nails Bonnyrigg | hollywoodnailsbonnyrigg@gmail.com | 1a227317810df036 | SENT |
