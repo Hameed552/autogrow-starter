@@ -14,8 +14,10 @@
 | 2026-11-30T01:50:30Z | gmail | LUX Nail Spa Perth | booking-99 | SENT | `1a22a256e4a3485c` | |
 | 2026-11-30T02:21:10Z | gmail | MaySa Nails Spa Dundee | booking-99 | SENT | `1a22a41626b0086a` | |
 | 2026-11-30T02:25:30Z | gmail | Pampered Nails Spa Melrose | booking-99 | SENT | `1a22a455fc0f3fb8` | |
+| 2026-11-30T02:56:00Z | gmail | USA Nails Spa St Andrews | booking-99 | SENT | `1a22a615c7c3c0d7` | |
+| 2026-11-30T03:00:20Z | gmail | MK Nailland Elgin | booking-99 | SENT | `1a22a657eadeea7c` | |
 
-**Today cold sent:** 10 / 20  
+**Today cold sent:** 12 / 20  
 **Next batch:** `fast-cash-send-batch` +1800s  
 **Paid closes:** 0 · **Cash:** £0  
 
