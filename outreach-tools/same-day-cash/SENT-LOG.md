@@ -503,3 +503,6 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | LUX Nail Spa Perth | luxnailsperth@gmail.com | — | SKIP (luxnailsperth.co.uk) |
 | Luxe Nail Studio Port Glasgow | longbangnguyen010588@gmail.com | 1a22a2f9ac01c1b2 | SENT |
 | Posh Barber Ayr | poshbarberayr@gmail.com | 1a22a337defe97e9 | SENT |
+| MaySa Nails Spa Dundee | bestnailsspa0512@gmail.com | 1a22a4a473359c64 | SENT |
+| Sunflower Home Bakery | sunflower.homebakery23@gmail.com | 1a22a4e2c7ceb918 | SENT |
+| Sweettooth Kelso | sweettooth2021_kelso@gmail.com | — | SKIP (closing down / no new orders) |
