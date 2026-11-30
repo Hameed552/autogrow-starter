@@ -109,3 +109,7 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-30 04:43,L049,Storm Scotland,gmail_send,info@stormwebsitedesign.com,A,White-label websites when you're slammed,SENT,1a22ac3c612a66c8,Day2 wave9 send 2/2; next ~05:13,agent
 2026-11-30 05:13,L050,Aesthetic Web Design,gmail_send,info@awdesigns.co.uk,A,Overflow builds under your brand — Aesthetic Web Design,SENT,1a22adf9d2bf804a,Day2 wave10 send 1/2,agent
 2026-11-30 05:18,L051,Untangled Web,gmail_send,support@untangledweb.scot,A,Overflow builds under your brand — Untangled Web,SENT,1a22ae38eb65596b,Day2 wave10 send 2/2; day cap 20/20; next Day3 ~09:00,agent
+2026-11-30 06:05,L078,Web Studio Marita,gmail_draft,info@webstudiomarita.com,A,Overflow builds under your brand — Web Studio Marita,DRAFT,,Heartbeat +3; day cap 20/20 queue Day3,agent
+2026-11-30 06:05,L079,Ulka Media,gmail_draft,hello@ulkamedia.co.uk,B,Quick one — partner build capacity (Ulka Media),DRAFT,,Heartbeat +3; queue Day3,agent
+2026-11-30 06:05,L080,Oban Web Design,gmail_draft,paul@obanwebdesign.com,C,Backlog help for Oban Web Design,DRAFT,,Heartbeat +3; queue Day3,agent
+2026-11-30 06:05,,,,inbox_check,,,,NO_YES,Heartbeat; no partner YES; day 20/20; next ~09:00,agent
