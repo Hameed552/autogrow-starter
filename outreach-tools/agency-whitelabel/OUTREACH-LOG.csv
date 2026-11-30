@@ -131,3 +131,4 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-30 15:05,L093,Core Design,gmail_draft,ray@coredesignuk.com,B,Quick one — partner build capacity (Core Design),DRAFT,,PM heartbeat +3; hold to Dec1,agent
 2026-11-30 15:05,L094,Viral Design,gmail_draft,info@viral-design.co.uk,C,Backlog help for Viral Design,DRAFT,,PM heartbeat +3; hold to Dec1,agent
 2026-11-30 15:05,,,,inbox_check,,,,NO_YES,PM heartbeat; no YES; no 3-day follow-ups yet; Dec1 wake armed,agent
+2026-11-30 15:05,,,,inbox_check,,,,NO_YES,PM follow-up; no partner YES; no SENT≥3d yet (Day1 age=1); day cap 20/20; Dec1 wake armed,agent
