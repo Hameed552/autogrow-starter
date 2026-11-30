@@ -519,3 +519,4 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | M.K Beauty Dumfries | monicabarbour890@gmail.com | 1a22abc1d66c7024 | SENT |
 
 **UK Mon 30 day cap 20/20 hit ~04:35 UTC** — reply-watch only until Tue 00:00 UTC.
+| The Hame Bakery Peterhead | thehamebakery@gmail.com | 1a22c108e4fe8a41 | NO (soft-closed) |
