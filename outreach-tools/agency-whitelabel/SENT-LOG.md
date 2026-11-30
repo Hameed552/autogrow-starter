@@ -193,3 +193,12 @@ Day 2 total **8 / 20**. Next wave ~02:20 UK.
 | 30 Nov 02:25 | L040 Parachute | hello@parachute.net | SENT |
 
 Day 2 total **10 / 20**. Next wave ~02:55 UK.
+
+## 30 Nov 2026 ~02:55–03:00 UK — Day 2 send wave 6
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 30 Nov 02:55 | L041 FortyTwo Studio | info@fortytwo.studio | SENT |
+| 30 Nov 03:00 | L042 Think Bambu | hello@think-bambu.com | SENT |
+
+Day 2 total **12 / 20**. Next wave ~03:30 UK.

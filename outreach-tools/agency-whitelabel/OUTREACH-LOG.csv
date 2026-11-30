@@ -95,3 +95,5 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-30 01:50,L038,Norm4webdesign,gmail_send,mail@norm4webdesign.co.uk,C,Backlog help for Norm4webdesign,SENT,1a22a254d0bac90c,Day2 wave4 send 2/2; next ~02:20,agent
 2026-11-30 02:20,L039,Colourjam,gmail_send,chris@colourjam.com,B,Quick one — partner build capacity (Moray/Elgin),SENT,1a22a410b2b2f1b7,Day2 wave5 send 1/2,agent
 2026-11-30 02:25,L040,Parachute,gmail_send,hello@parachute.net,A,Overflow builds under your brand — Parachute,SENT,1a22a44fec233c78,Day2 wave5 send 2/2; next ~02:55,agent
+2026-11-30 02:55,L041,FortyTwo Studio,gmail_send,info@fortytwo.studio,B,Quick one — partner build capacity (Aberdeen),SENT,1a22a60b587013d7,Day2 wave6 send 1/2,agent
+2026-11-30 03:00,L042,Think Bambu,gmail_send,hello@think-bambu.com,C,Backlog help for Think Bambu,SENT,1a22a64af09ee66d,Day2 wave6 send 2/2; next ~03:30,agent
