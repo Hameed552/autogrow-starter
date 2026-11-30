@@ -97,3 +97,7 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-30 02:25,L040,Parachute,gmail_send,hello@parachute.net,A,Overflow builds under your brand — Parachute,SENT,1a22a44fec233c78,Day2 wave5 send 2/2; next ~02:55,agent
 2026-11-30 02:55,L041,FortyTwo Studio,gmail_send,info@fortytwo.studio,B,Quick one — partner build capacity (Aberdeen),SENT,1a22a60b587013d7,Day2 wave6 send 1/2,agent
 2026-11-30 03:00,L042,Think Bambu,gmail_send,hello@think-bambu.com,C,Backlog help for Think Bambu,SENT,1a22a64af09ee66d,Day2 wave6 send 2/2; next ~03:30,agent
+2026-11-30 03:05,L075,Squiggle Web Design,gmail_draft,hello@squigglewebdesign.co.uk,A,Overflow builds under your brand — Squiggle,DRAFT,,Heartbeat +3; send-continue handles live,agent
+2026-11-30 03:05,L076,WebXeL Limited,gmail_draft,enquiries@webxel.co.uk,B,Quick one — partner build capacity (WebXeL),DRAFT,,Heartbeat +3,agent
+2026-11-30 03:05,L077,Andy Lock,gmail_draft,design@andylock.co.uk,C,Backlog help for Andy Lock,DRAFT,,Heartbeat +3,agent
+2026-11-30 03:05,,,,inbox_check,,,,NO_YES,Heartbeat; no partner YES; day 12/20; next wave ~03:30,agent
