@@ -82,3 +82,8 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-29 21:05,L069,Ayrshire Website Design,gmail_draft,contact@ayrshirewebsitedesign.com,A,Overflow builds under your brand — Ayrshire Website Design,DRAFT,,Heartbeat +3; queue for 30 Nov,agent
 2026-11-29 21:05,L070,Internet Creation,gmail_draft,info@internetcreation.net,B,Quick one — partner build capacity (Fife),DRAFT,,Heartbeat +3; queue for 30 Nov,agent
 2026-11-29 21:05,L071,Agency of None,gmail_draft,hello@agencyofnone.com,C,Backlog help for Agency of None,DRAFT,,Heartbeat +3; queue for 30 Nov,agent
+2026-11-30 00:00,L015,Nexus24 Edinburgh,gmail_send,edinburgh@nexus24.co.uk,B,Partner build capacity for Nexus24 Edinburgh,SENT,1a229c2171a0d7a4,Day2 wave1 send 1/2,agent
+2026-11-30 00:05,L014,WDA Design,gmail_send,hello@websitedesignaberdeen.com,B,Quick one — partner build capacity (Aberdeen),SENT,1a229c60093cfd52,Day2 wave1 send 2/2; next ~00:30,agent
+2026-11-30 00:05,L072,Studio Lutalica,gmail_draft,hello@lutalica.studio,A,Overflow builds under your brand — Studio Lutalica,DRAFT,,Day2 heartbeat +3,agent
+2026-11-30 00:05,L073,Studio September,gmail_draft,hello@studio-september.com,B,Quick one — partner build capacity (Studio September),DRAFT,,Day2 heartbeat +3,agent
+2026-11-30 00:05,L074,Wyoming Interactive,gmail_draft,hello@wyoming-interactive.com,C,Backlog help for Wyoming Interactive,DRAFT,,Day2 heartbeat +3,agent

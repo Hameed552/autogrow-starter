@@ -146,3 +146,14 @@ Day total **20 / 20**. Hold further live sends until tomorrow morning / next all
 - Inbox: Highland OOO + Piranha OOO only — no YES.
 - Day cap 20/20 held. Tomorrow morning send wake armed ~09:00 UK 30 Nov.
 - +3 drafts: 999 Design, Everyone, 55 Degrees.
+
+## 30 Nov 2026 ~00:00–00:05 UK — Day 2 send wave 1
+
+New calendar day — send cap reset. Inbox: no YES.
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 30 Nov 00:00 | L015 Nexus24 Edinburgh | edinburgh@nexus24.co.uk | SENT |
+| 30 Nov 00:05 | L014 WDA Design | hello@websitedesignaberdeen.com | SENT |
+
+Day 2 total **2 / 20**. Next wave ~00:30 UK.
