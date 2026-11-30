@@ -140,3 +140,7 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-30 20:05,L099,Project Skylight,gmail_draft,hello@project-skylight.com,B,Quick one — partner build capacity (Project Skylight),DRAFT,,Evening inbox +3; hold to Dec1,agent
 2026-11-30 20:05,L100,Ewcom,gmail_draft,sales@ewcom.co.uk,C,Backlog help for Ewcom,DRAFT,,Evening inbox +3; hold to Dec1,agent
 2026-11-30 20:05,,,,inbox_check,,,,NO_YES,Evening inbox; no partner YES; Dec1 ~00:00 UK wake armed,agent
+2026-11-30 21:05,L101,Blue Unicorn Digital,gmail_draft,contact@blueunicorndigital.com,A,Overflow builds under your brand — Blue Unicorn,DRAFT,,Night heartbeat +3; day cap hold to Dec1,agent
+2026-11-30 21:05,L102,Digitize,gmail_draft,hello@wearedigitize.com,B,Quick one — partner build capacity (Digitize),DRAFT,,Night heartbeat +3; hold to Dec1,agent
+2026-11-30 21:05,L103,Venture Design and Print,gmail_draft,sales@venturedesignandprint.co.uk,C,Backlog help for Venture Design and Print,DRAFT,,Night heartbeat +3; hold to Dec1,agent
+2026-11-30 21:05,,,,inbox_check,,,,NO_YES,Night heartbeat; no YES; Dec1 ~00:00 UK wake armed (~3h),agent
