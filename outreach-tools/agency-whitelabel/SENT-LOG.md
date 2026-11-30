@@ -157,3 +157,12 @@ New calendar day — send cap reset. Inbox: no YES.
 | 30 Nov 00:05 | L014 WDA Design | hello@websitedesignaberdeen.com | SENT |
 
 Day 2 total **2 / 20**. Next wave ~00:30 UK.
+
+## 30 Nov 2026 ~00:36–00:41 UK — Day 2 send wave 2
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 30 Nov 00:36 | L032 Forthview Digital | hi@forthview.digital | SENT |
+| 30 Nov 00:41 | L033 Foxnose Web Design | stuart@foxnose.co.uk | SENT |
+
+Day 2 total **4 / 20**. Next wave ~01:11 UK.
