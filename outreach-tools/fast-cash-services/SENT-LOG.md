@@ -18,8 +18,10 @@
 | 2026-11-30T03:00:20Z | gmail | MK Nailland Elgin | booking-99 | SENT | `1a22a657eadeea7c` | |
 | 2026-11-30T03:31:20Z | gmail | Jolie Nail Spa Inverurie | booking-99 | SENT | `1a22a81a4a55dc19` | |
 | 2026-11-30T03:35:40Z | gmail | ZZY Brow & Nails Denny | booking-99 | SENT | `1a22a85a9f75e9e7` | |
+| 2026-11-30T04:06:20Z | gmail | LUX Nails Spa Kirkintilloch | booking-99 | SENT | `1a22aa1bcf2ad0c8` | |
+| 2026-11-30T04:10:40Z | gmail | Colour Nail Bar Bishopbriggs | booking-99 | SENT | `1a22aa6072768dc5` | |
 
-**Today cold sent:** 14 / 20  
+**Today cold sent:** 16 / 20  
 **Next batch:** `fast-cash-send-batch` +1800s  
 **Paid closes:** 0 · **Cash:** £0  
 
