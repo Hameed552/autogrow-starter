@@ -492,3 +492,5 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | Lux Nails Spa Johnstone | tuannguyenvan199696@gmail.com | — | SKIPPED has-site luxurynailsspa.co.uk listed on FB |
 | Mearns Barbers Newton Mearns | newtonmearns7@gmail.com | 1a229dccee60ec68 | SENT |
 | Bare Beauty Renfrew | barebeauty.samantha@gmail.com | 1a229e0b90591568 | SENT |
+| GlamByGgi Falkirk | glambyggi@gmail.com | 1a229f8350e1d638 | SENT |
+| Olivia Peach Cosmetics Falkirk | oliviapeachcosmetics@gmail.com | 1a229fc242f3746a | SENT |
