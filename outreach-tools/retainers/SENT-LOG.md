@@ -36,3 +36,5 @@
 | 2026-11-30T06:10Z | Pretty Paws Dog Grooming | prettypawsmobileboutique@gmail.com | 49 | 1a22b0ee19fae57c | Warm Care + PayPal soft-close |
 | 2026-11-30T12:05Z | Stockbridge Plumbing Solutions | john.selcraig@btinternet.com | 49 | 1a22c543a0923357 | Warm Care + PayPal soft-close |
 | 2026-11-30T12:10Z | Hombres | hombresedinburgh@gmail.com | 49 | 1a22c586ccb20649 | Warm Care + PayPal soft-close |
+| 2026-11-30T18:05Z | Luxury Nails Spa Dalkeith | thienluc0207@gmail.com | 49 | 1a22d9df2462295d | Warm Care + PayPal soft-close |
+| 2026-11-30T18:10Z | The Knowes Eatery | theknoweseateryandcoffeehouse@gmail.com | 49 | 1a22da22d52f01c9 | Warm Care + PayPal soft-close |
