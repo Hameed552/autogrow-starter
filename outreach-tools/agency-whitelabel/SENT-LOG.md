@@ -184,3 +184,12 @@ Day 2 total **6 / 20**. Next wave ~01:46 UK.
 | 30 Nov 01:50 | L038 Norm4webdesign | mail@norm4webdesign.co.uk | SENT |
 
 Day 2 total **8 / 20**. Next wave ~02:20 UK.
+
+## 30 Nov 2026 ~02:20–02:25 UK — Day 2 send wave 5
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 30 Nov 02:20 | L039 Colourjam | chris@colourjam.com | SENT |
+| 30 Nov 02:25 | L040 Parachute | hello@parachute.net | SENT |
+
+Day 2 total **10 / 20**. Next wave ~02:55 UK.
