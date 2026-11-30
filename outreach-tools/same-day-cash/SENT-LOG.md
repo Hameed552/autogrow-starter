@@ -487,3 +487,5 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | BE4UTYBYN4T Livingston | natalietait1999@gmail.com | 1a2274d117c9edf5 | SENT |
 | Hollywood Nails Shawlands | hollywoodnailsshawland@gmail.com / eyebrownailsshawland@gmail.com | BOUNCED | hard bounce 2026-11-29T19:39Z |
 | 2026-11-29T19:53Z | luciasbeautyroom@gmail.com | DELAY (temp) | Gmail retrying 21h — not BOUNCED yet |
+| Angel Nails Spa Coatbridge | angelnailscoatbridge@gmail.com | 1a229c16da489320 | SENT |
+| Lush Nails Spa Coatbridge | lushnailcoatbridge@gmail.com | 1a229c54666fbe8f | SENT |
