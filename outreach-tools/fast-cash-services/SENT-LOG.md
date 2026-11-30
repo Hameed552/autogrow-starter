@@ -22,9 +22,11 @@
 | 2026-11-30T04:10:40Z | gmail | Colour Nail Bar Bishopbriggs | booking-99 | SENT | `1a22aa6072768dc5` | |
 | 2026-11-30T04:41:40Z | gmail | M.K Beauty Dumfries | booking-99 | SENT | `1a22ac211c945d4c` | |
 | 2026-11-30T04:46:00Z | gmail | Beauty-Ness Dingwall | booking-99 | SENT | `1a22ac62737e16cc` | |
+| 2026-11-30T05:16:50Z | gmail | Nails By Hope Wick | booking-99 | SENT | `1a22ae2586c58611` | |
+| 2026-11-30T05:21:10Z | gmail | USA Nails Johnstone | booking-99 | SENT | `1a22ae65f8bac077` | |
 
-**Today cold sent:** 18 / 20  
-**Next batch:** `fast-cash-send-batch` +1800s (FINAL 2 then stop)  
+**Today cold sent:** 20 / 20  
+**Next batch:** none (cold cap reached for UTC day)  
 **Paid closes:** 0 · **Cash:** £0  
 
 ## 2026-11-29 UTC (closed — 20/20)
