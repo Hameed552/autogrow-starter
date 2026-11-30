@@ -6,8 +6,10 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-11-30T00:01:20Z | gmail | Luxury Nails Spa Dalkeith | booking-99 | SENT | `1a229c16ee7b38e7` | |
 | 2026-11-30T00:05:40Z | gmail | Lush Nails Spa Coatbridge | booking-99 | SENT | `1a229c56efece1c2` | |
+| 2026-11-30T00:36:20Z | gmail | Lux Nails Spa Johnstone | booking-99 | SENT | `1a229e17021edc74` | |
+| 2026-11-30T00:40:40Z | gmail | LUX Nails Spa Gourock | booking-99 | SENT | `1a229e570690ff5a` | |
 
-**Today cold sent:** 2 / 20  
+**Today cold sent:** 4 / 20  
 **Next batch:** `fast-cash-send-batch` +1800s  
 **Paid closes:** 0 · **Cash:** £0  
 
