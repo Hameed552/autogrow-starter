@@ -489,3 +489,6 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | 2026-11-29T19:53Z | luciasbeautyroom@gmail.com | DELAY (temp) | Gmail retrying 21h — not BOUNCED yet |
 | Angel Nails Spa Coatbridge | angelnailscoatbridge@gmail.com | 1a229c16da489320 | SENT |
 | Lush Nails Spa Coatbridge | lushnailcoatbridge@gmail.com | 1a229c54666fbe8f | SENT |
+| Lux Nails Spa Johnstone | tuannguyenvan199696@gmail.com | — | SKIPPED has-site luxurynailsspa.co.uk listed on FB |
+| Mearns Barbers Newton Mearns | newtonmearns7@gmail.com | 1a229dccee60ec68 | SENT |
+| Bare Beauty Renfrew | barebeauty.samantha@gmail.com | 1a229e0b90591568 | SENT |
