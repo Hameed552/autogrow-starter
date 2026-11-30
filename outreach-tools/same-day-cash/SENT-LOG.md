@@ -494,3 +494,6 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | Bare Beauty Renfrew | barebeauty.samantha@gmail.com | 1a229e0b90591568 | SENT |
 | GlamByGgi Falkirk | glambyggi@gmail.com | 1a229f8350e1d638 | SENT |
 | Olivia Peach Cosmetics Falkirk | oliviapeachcosmetics@gmail.com | 1a229fc242f3746a | SENT |
+| Pure Bakery Nairn | purebakeryhighlands@gmail.com | — | SKIPPED has-site purebakeryhighland.com |
+| The Three Little Bakers Inverness | thethreelittlebakers@gmail.com | 1a22a13cc1be1f41 | SENT |
+| Culloden Sourdough Inverness | cullodensourdough@gmail.com | 1a22a17b039aae90 | SENT |
