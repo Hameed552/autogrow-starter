@@ -113,3 +113,7 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-30 06:05,L079,Ulka Media,gmail_draft,hello@ulkamedia.co.uk,B,Quick one — partner build capacity (Ulka Media),DRAFT,,Heartbeat +3; queue Day3,agent
 2026-11-30 06:05,L080,Oban Web Design,gmail_draft,paul@obanwebdesign.com,C,Backlog help for Oban Web Design,DRAFT,,Heartbeat +3; queue Day3,agent
 2026-11-30 06:05,,,,inbox_check,,,,NO_YES,Heartbeat; no partner YES; day 20/20; next ~09:00,agent
+2026-11-30 09:05,L081,Tweed Solutions,gmail_draft,contact@tweedsolutions.com,A,Overflow builds under your brand — Tweed Solutions,DRAFT,,Morning heartbeat +3; day cap 20/20 hold to Dec1,agent
+2026-11-30 09:05,L082,More Creative,gmail_draft,chris@morecreative.net,B,Quick one — partner build capacity (More Creative),DRAFT,,Morning heartbeat +3; hold to Dec1,agent
+2026-11-30 09:05,L083,Web Design Stirling,gmail_draft,info@webdesignstirling.com,C,Backlog help for Web Design Stirling,DRAFT,,Morning heartbeat +3; hold to Dec1,agent
+2026-11-30 09:05,,,,inbox_check,,,,NO_YES,Morning; no partner YES; Nov30 still 20/20; next send Dec1 00:00 UK,agent
