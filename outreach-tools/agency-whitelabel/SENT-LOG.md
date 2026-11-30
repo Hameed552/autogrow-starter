@@ -202,3 +202,12 @@ Day 2 total **10 / 20**. Next wave ~02:55 UK.
 | 30 Nov 03:00 | L042 Think Bambu | hello@think-bambu.com | SENT |
 
 Day 2 total **12 / 20**. Next wave ~03:30 UK.
+
+## 30 Nov 2026 ~03:29–03:34 UK — Day 2 send wave 7
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 30 Nov 03:29 | L043 Jonathon Mills | hello@jonathonmills.com | SENT |
+| 30 Nov 03:34 | L045 Inspire Digital | sales@inspire.scot | SENT |
+
+Day 2 total **14 / 20**. Next wave ~04:04 UK.
