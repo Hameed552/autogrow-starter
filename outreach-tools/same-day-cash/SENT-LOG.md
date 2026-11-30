@@ -515,3 +515,7 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | ZZY Brow & Nails Denny | zzybrowandnails@gmail.com | 1a22a9c93cdfcf86 | SENT |
 | Sugar Rush Cafe Cumbernauld | sugarrushcafe0@gmail.com | 1a22aa079cda6dfe | SENT |
 | LUX Nails Spa Kirkintilloch | luxnailsglasgow@gmail.com | — | SKIP (luxnailsglasgow.co.uk) |
+| Colour Nail Bar Bishopbriggs | colournailbarbishopbriggs@gmail.com | 1a22ab837815f6fe | SENT |
+| M.K Beauty Dumfries | monicabarbour890@gmail.com | 1a22abc1d66c7024 | SENT |
+
+**UK Mon 30 day cap 20/20 hit ~04:35 UTC** — reply-watch only until Tue 00:00 UTC.
