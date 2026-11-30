@@ -211,3 +211,12 @@ Day 2 total **12 / 20**. Next wave ~03:30 UK.
 | 30 Nov 03:34 | L045 Inspire Digital | sales@inspire.scot | SENT |
 
 Day 2 total **14 / 20**. Next wave ~04:04 UK.
+
+## 30 Nov 2026 ~04:04–04:09 UK — Day 2 send wave 8
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 30 Nov 04:04 | L046 Carnoustie Creative | hello@carnoustiecreative.co.uk | SENT |
+| 30 Nov 04:09 | L047 Barry Mitchell / BWD | contact@barrymitchell.co.uk | SENT |
+
+Day 2 total **16 / 20**. Next wave ~04:39 UK.

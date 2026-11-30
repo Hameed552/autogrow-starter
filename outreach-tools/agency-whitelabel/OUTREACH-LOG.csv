@@ -103,3 +103,5 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-30 03:05,,,,inbox_check,,,,NO_YES,Heartbeat; no partner YES; day 12/20; next wave ~03:30,agent
 2026-11-30 03:29,L043,Jonathon Mills Web Design,gmail_send,hello@jonathonmills.com,A,Overflow builds under your brand — Jonathon Mills,SENT,1a22a80791b6e0e1,Day2 wave7 send 1/2,agent
 2026-11-30 03:34,L045,Inspire Digital,gmail_send,sales@inspire.scot,B,Quick one — partner build capacity (Inspire Digital),SENT,1a22a845e70b19b0,Day2 wave7 send 2/2; next ~04:04,agent
+2026-11-30 04:04,L046,Carnoustie Creative,gmail_send,hello@carnoustiecreative.co.uk,A,Overflow builds under your brand — Carnoustie Creative,SENT,1a22aa02129776e8,Day2 wave8 send 1/2,agent
+2026-11-30 04:09,L047,Barry Mitchell / BWD,gmail_send,contact@barrymitchell.co.uk,C,Backlog help for Barry Mitchell / BWD,SENT,1a22aa41568bf580,Day2 wave8 send 2/2; next ~04:39,agent
