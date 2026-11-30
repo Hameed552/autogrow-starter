@@ -136,3 +136,7 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-30 18:05,L096,Piggy Print,gmail_draft,info@piggy-print.co.uk,B,Quick one — partner build capacity (Piggy Print),DRAFT,,Evening heartbeat +3; hold to Dec1,agent
 2026-11-30 18:05,L097,Digital Leads Agency,gmail_draft,info@digitalleadsagency.com,C,Backlog help for Digital Leads Agency,DRAFT,,Evening heartbeat +3; hold to Dec1,agent
 2026-11-30 18:05,,,,inbox_check,,,,NO_YES,Evening heartbeat; no YES; Dec1 ~00:00 UK wake armed,agent
+2026-11-30 20:05,L098,cgh creative,gmail_draft,contact@cghcreative.co.uk,A,Overflow builds under your brand — cgh creative,DRAFT,,Evening inbox +3; day cap hold to Dec1,agent
+2026-11-30 20:05,L099,Project Skylight,gmail_draft,hello@project-skylight.com,B,Quick one — partner build capacity (Project Skylight),DRAFT,,Evening inbox +3; hold to Dec1,agent
+2026-11-30 20:05,L100,Ewcom,gmail_draft,sales@ewcom.co.uk,C,Backlog help for Ewcom,DRAFT,,Evening inbox +3; hold to Dec1,agent
+2026-11-30 20:05,,,,inbox_check,,,,NO_YES,Evening inbox; no partner YES; Dec1 ~00:00 UK wake armed,agent
