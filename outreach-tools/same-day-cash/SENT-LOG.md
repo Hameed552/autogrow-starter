@@ -509,3 +509,6 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | Pampered Nails Spa Melrose | pamperednails471@gmail.com | — | SKIP (US Melrose MA / pamperedmelrose.com — not Scotland Borders) |
 | USA Nails Spa St Andrews | manhduc200299@gmail.com | 1a22a6631ddce429 | SENT |
 | MK Nailland Elgin | mknailland.elgin@gmail.com | 1a22a6a2b68b7df3 | SENT |
+| Jolie Nail Spa Inverurie | jolienail2025@gmail.com | 1a22a811a8103e75 | SENT |
+| The Hame Bakery Peterhead | thehamebakery@gmail.com | 1a22a850ecba88e0 | SENT |
+| The Wee Sourdough Bakery Banff | theweesourdoughbakery@gmail.com | — | SKIP (weesourdoughbakery.co.uk claimed) |
