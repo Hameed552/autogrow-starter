@@ -175,3 +175,12 @@ Day 2 total **4 / 20**. Next wave ~01:11 UK.
 | 30 Nov 01:16 | L016 Internet Business Marketing | info@internetbusinessmarketing.co.uk | SENT |
 
 Day 2 total **6 / 20**. Next wave ~01:46 UK.
+
+## 30 Nov 2026 ~01:45–01:50 UK — Day 2 send wave 4
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 30 Nov 01:45 | L037 Websites by Graeme | info@websitesbygraeme.co.uk | SENT |
+| 30 Nov 01:50 | L038 Norm4webdesign | mail@norm4webdesign.co.uk | SENT |
+
+Day 2 total **8 / 20**. Next wave ~02:20 UK.
