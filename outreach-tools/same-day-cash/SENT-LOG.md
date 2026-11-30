@@ -506,3 +506,6 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | MaySa Nails Spa Dundee | bestnailsspa0512@gmail.com | 1a22a4a473359c64 | SENT |
 | Sunflower Home Bakery | sunflower.homebakery23@gmail.com | 1a22a4e2c7ceb918 | SENT |
 | Sweettooth Kelso | sweettooth2021_kelso@gmail.com | — | SKIP (closing down / no new orders) |
+| Pampered Nails Spa Melrose | pamperednails471@gmail.com | — | SKIP (US Melrose MA / pamperedmelrose.com — not Scotland Borders) |
+| USA Nails Spa St Andrews | manhduc200299@gmail.com | 1a22a6631ddce429 | SENT |
+| MK Nailland Elgin | mknailland.elgin@gmail.com | 1a22a6a2b68b7df3 | SENT |
