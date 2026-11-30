@@ -521,3 +521,4 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 **UK Mon 30 day cap 20/20 hit ~04:35 UTC** — reply-watch only until Tue 00:00 UTC.
 | The Hame Bakery Peterhead | thehamebakery@gmail.com | 1a22c108e4fe8a41 | NO (soft-closed) |
 | 2026-11-30T18:44Z | hello@brashbeauty.uk.app | BOUNCED | Delay exhausted — no route to host; never retry |
+| 2026-11-30T22:49Z | luciasbeautyroom@gmail.com | DELAY (temp) | 452 4.2.2 inbox full/over quota — Gmail still retrying; not BOUNCED |
