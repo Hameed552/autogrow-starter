@@ -1,5 +1,18 @@
 # Fast-cash sent / touch log
 
+## 2026-11-30 UTC
+
+| UTC | Channel | Who | Offer | Action | Result | Ref |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-30T00:01:20Z | gmail | Luxury Nails Spa Dalkeith | booking-99 | SENT | `1a229c16ee7b38e7` | |
+| 2026-11-30T00:05:40Z | gmail | Lush Nails Spa Coatbridge | booking-99 | SENT | `1a229c56efece1c2` | |
+
+**Today cold sent:** 2 / 20  
+**Next batch:** `fast-cash-send-batch` +1800s  
+**Paid closes:** 0 · **Cash:** £0  
+
+## 2026-11-29 UTC (closed — 20/20)
+
 | UTC | Channel | Who | Offer | Action | Result | Ref |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-11-29T08:01:00Z | gmail | Blush Beauty Bathgate | booking-99 | SENT | `1a2265233201fc78` | |
@@ -22,7 +35,3 @@
 | 2026-11-29T12:36:10Z | gmail | Royal Nails Spa Carnoustie | booking-99 | SENT | `1a2274e3bc21d9cc` | |
 | 2026-11-29T13:06:40Z | gmail | AI Beauty Dingwall | reminders-49 | SENT | `1a2276a1cb3ff60c` | |
 | 2026-11-29T13:11:00Z | gmail | Royal Nails Dalkeith | booking-99 | SENT | `1a2276e1e0d58a17` | |
-
-**Today cold sent:** 20 / 20  
-**Next batch:** none (cold cap reached for UTC day)  
-**Paid closes:** 0 · **Cash:** £0  
