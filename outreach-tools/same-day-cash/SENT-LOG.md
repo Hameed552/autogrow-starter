@@ -68,7 +68,7 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | Creation Beauty Musselburgh | creationbeauty@icloud.com | 1a21da0b3af5ece2 | SENT |
 | FadeZ Barbers Bonnyrigg | fadezbarbersbonnyrigg@gmail.com | 1a21da0f7d0279de | SENT |
 | Be You Beauty by Hannah | be.you.beautybyhannah@gmail.com | 1a21da126c541197 | SENT |
-| Brash Beauty Haddington | hello@brashbeauty.uk.app | 1a21da12fb6591b0 | SENT |
+| Brash Beauty Haddington | hello@brashbeauty.uk.app | 1a21da12fb6591b0 | BOUNCED |
 | Mr Jim Barber Shop | mr.jimbarbershop@gmail.com | 1a21da15807286cb | SENT |
 | Chapman's Barbers Livingston | graemechapman081@gmail.com | 1a21da1619c08128 | SENT |
 | Livingston Barber and Beauty | hmfic1975@gmail.com | 1a21da1683e89077 | SENT |
@@ -520,3 +520,4 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 
 **UK Mon 30 day cap 20/20 hit ~04:35 UTC** — reply-watch only until Tue 00:00 UTC.
 | The Hame Bakery Peterhead | thehamebakery@gmail.com | 1a22c108e4fe8a41 | NO (soft-closed) |
+| 2026-11-30T18:44Z | hello@brashbeauty.uk.app | BOUNCED | Delay exhausted — no route to host; never retry |
