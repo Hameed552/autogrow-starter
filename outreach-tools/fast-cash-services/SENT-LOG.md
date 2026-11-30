@@ -20,9 +20,11 @@
 | 2026-11-30T03:35:40Z | gmail | ZZY Brow & Nails Denny | booking-99 | SENT | `1a22a85a9f75e9e7` | |
 | 2026-11-30T04:06:20Z | gmail | LUX Nails Spa Kirkintilloch | booking-99 | SENT | `1a22aa1bcf2ad0c8` | |
 | 2026-11-30T04:10:40Z | gmail | Colour Nail Bar Bishopbriggs | booking-99 | SENT | `1a22aa6072768dc5` | |
+| 2026-11-30T04:41:40Z | gmail | M.K Beauty Dumfries | booking-99 | SENT | `1a22ac211c945d4c` | |
+| 2026-11-30T04:46:00Z | gmail | Beauty-Ness Dingwall | booking-99 | SENT | `1a22ac62737e16cc` | |
 
-**Today cold sent:** 16 / 20  
-**Next batch:** `fast-cash-send-batch` +1800s  
+**Today cold sent:** 18 / 20  
+**Next batch:** `fast-cash-send-batch` +1800s (FINAL 2 then stop)  
 **Paid closes:** 0 · **Cash:** £0  
 
 ## 2026-11-29 UTC (closed — 20/20)
