@@ -30,3 +30,5 @@
 | 2026-11-29T12:06Z | Bijou Hair | info@bijou-hair.co.uk | 49 | 1a227320fae1fec7 | Warm Care bundle |
 | 2026-11-29T18:05Z | Bare Beauty | barebeautyleith@gmail.com | 49 | 1a22877bd0259e77 | Warm Care + PayPal soft-close |
 | 2026-11-29T18:10Z | The Wee Coffee Box | info.theweecoffeebox@gmail.com | 49 | 1a2287bf71bce3de | Warm Care + PayPal soft-close |
+| 2026-11-30T00:05Z | Harrison Motors | Harrisonmotors1984@gmail.com | 49 | 1a229c2070237ec9 | Warm Care + PayPal soft-close |
+| 2026-11-30T00:10Z | The Sly Fox | slyfoxfood@gmail.com | 49 | 1a229c63adfaa6f3 | Warm Care + PayPal soft-close |
