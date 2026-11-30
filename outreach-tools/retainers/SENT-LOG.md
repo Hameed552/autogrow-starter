@@ -32,3 +32,5 @@
 | 2026-11-29T18:10Z | The Wee Coffee Box | info.theweecoffeebox@gmail.com | 49 | 1a2287bf71bce3de | Warm Care + PayPal soft-close |
 | 2026-11-30T00:05Z | Harrison Motors | Harrisonmotors1984@gmail.com | 49 | 1a229c2070237ec9 | Warm Care + PayPal soft-close |
 | 2026-11-30T00:10Z | The Sly Fox | slyfoxfood@gmail.com | 49 | 1a229c63adfaa6f3 | Warm Care + PayPal soft-close |
+| 2026-11-30T06:05Z | Cascal Hair Studio | cass.cascal@aol.com | 49 | 1a22b0aacf695f17 | Warm Care + PayPal soft-close |
+| 2026-11-30T06:10Z | Pretty Paws Dog Grooming | prettypawsmobileboutique@gmail.com | 49 | 1a22b0ee19fae57c | Warm Care + PayPal soft-close |
