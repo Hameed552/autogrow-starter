@@ -122,3 +122,5 @@ timestamp_utc,date_toronto,channel,town,target_name,action,direction,copy_varian
 2026-11-30T10:39:50Z,2026-11-30,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
 2026-11-30T12:09:50Z,2026-11-30,gmail_warm,multi,3x_paypal_2h,warm_deposit_close,outbound,paypal_199,sent,0,"MKNailland Sunflower PoshBarber",fb-warm-worker
 2026-11-30T12:09:50Z,2026-11-30,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"HameBakery NO (stop) 0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T12:23:50Z,2026-11-30,gmail_warm,multi,3x_paypal_6h,warm_deposit_close,outbound,paypal_199,sent,0,"Culloden OliviaPeach BareBeauty",fb-warm-worker
+2026-11-30T12:23:50Z,2026-11-30,system,n/a,inbox_sweep,6h_check,inbound,n/a,none,0,"0 YES 0 deposits HameNO logged parent-silent",fb-warm-worker
