@@ -150,3 +150,5 @@ timestamp_utc,date_toronto,channel,town,target_name,action,direction,copy_varian
 2026-11-30T21:10:50Z,2026-11-30,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
 2026-11-30T22:10:45Z,2026-11-30,gmail_warm,multi,3x_paypal_2h,warm_deposit_close,outbound,paypal_199,sent,0,"NYNailMotherwell Saranail BeautyPaula",fb-warm-worker
 2026-11-30T22:10:45Z,2026-11-30,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T22:39:05Z,2026-11-30,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"LRNailBar Linzis GentlemenBanchory",fb-warm-worker
+2026-11-30T22:39:05Z,2026-11-30,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
