@@ -229,3 +229,12 @@ Day 2 total **16 / 20**. Next wave ~04:39 UK.
 | 30 Nov 04:43 | L049 Storm Scotland | info@stormwebsitedesign.com | SENT |
 
 Day 2 total **18 / 20**. Next wave ~05:13 UK (final 2 for day cap).
+
+## 30 Nov 2026 ~05:13–05:18 UK — Day 2 send wave 10 (cap)
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 30 Nov 05:13 | L050 Aesthetic Web Design | info@awdesigns.co.uk | SENT |
+| 30 Nov 05:18 | L051 Untangled Web | support@untangledweb.scot | SENT |
+
+Day 2 total **20 / 20** — daily cap reached. Next live sends Day 3 ~09:00 UK (`agency-wl-send-continue` + daily-hunt).
