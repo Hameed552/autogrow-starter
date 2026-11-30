@@ -512,3 +512,6 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | Jolie Nail Spa Inverurie | jolienail2025@gmail.com | 1a22a811a8103e75 | SENT |
 | The Hame Bakery Peterhead | thehamebakery@gmail.com | 1a22a850ecba88e0 | SENT |
 | The Wee Sourdough Bakery Banff | theweesourdoughbakery@gmail.com | — | SKIP (weesourdoughbakery.co.uk claimed) |
+| ZZY Brow & Nails Denny | zzybrowandnails@gmail.com | 1a22a9c93cdfcf86 | SENT |
+| Sugar Rush Cafe Cumbernauld | sugarrushcafe0@gmail.com | 1a22aa079cda6dfe | SENT |
+| LUX Nails Spa Kirkintilloch | luxnailsglasgow@gmail.com | — | SKIP (luxnailsglasgow.co.uk) |
