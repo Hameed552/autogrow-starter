@@ -8,8 +8,10 @@
 | 2026-11-30T00:05:40Z | gmail | Lush Nails Spa Coatbridge | booking-99 | SENT | `1a229c56efece1c2` | |
 | 2026-11-30T00:36:20Z | gmail | Lux Nails Spa Johnstone | booking-99 | SENT | `1a229e17021edc74` | |
 | 2026-11-30T00:40:40Z | gmail | LUX Nails Spa Gourock | booking-99 | SENT | `1a229e570690ff5a` | |
+| 2026-11-30T01:11:20Z | gmail | Luxe Nail Studio Port Glasgow | booking-99 | SENT | `1a22a016f56aca31` | |
+| 2026-11-30T01:15:40Z | gmail | Posh Barber Ayr | booking-99 | SENT | `1a22a0571cf6b1f3` | |
 
-**Today cold sent:** 4 / 20  
+**Today cold sent:** 6 / 20  
 **Next batch:** `fast-cash-send-batch` +1800s  
 **Paid closes:** 0 · **Cash:** £0  
 
