@@ -89,3 +89,5 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-11-30 00:05,L074,Wyoming Interactive,gmail_draft,hello@wyoming-interactive.com,C,Backlog help for Wyoming Interactive,DRAFT,,Day2 heartbeat +3,agent
 2026-11-30 00:36,L032,Forthview Digital,gmail_send,hi@forthview.digital,A,Overflow builds under your brand — Forthview Digital,SENT,1a229e1fc73cd2d3,Day2 wave2 send 1/2,agent
 2026-11-30 00:41,L033,Foxnose Web Design,gmail_send,stuart@foxnose.co.uk,C,Backlog help for Foxnose,SENT,1a229e5e7caef4f9,Day2 wave2 send 2/2; next ~01:11,agent
+2026-11-30 01:11,L034,Niki Paterson Design,gmail_send,niki@nikipatersondesign.com,B,Niki — quiet build partner,SENT,1a22a01a8aeebf0e,Day2 wave3 send 1/2,agent
+2026-11-30 01:16,L016,Internet Business Marketing,gmail_send,info@internetbusinessmarketing.co.uk,A,White-label websites when you're slammed,SENT,1a22a0596fc41dc3,Day2 wave3 send 2/2; next ~01:46,agent

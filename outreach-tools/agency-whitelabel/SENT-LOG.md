@@ -166,3 +166,12 @@ Day 2 total **2 / 20**. Next wave ~00:30 UK.
 | 30 Nov 00:41 | L033 Foxnose Web Design | stuart@foxnose.co.uk | SENT |
 
 Day 2 total **4 / 20**. Next wave ~01:11 UK.
+
+## 30 Nov 2026 ~01:11–01:16 UK — Day 2 send wave 3
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 30 Nov 01:11 | L034 Niki Paterson Design | niki@nikipatersondesign.com | SENT |
+| 30 Nov 01:16 | L016 Internet Business Marketing | info@internetbusinessmarketing.co.uk | SENT |
+
+Day 2 total **6 / 20**. Next wave ~01:46 UK.
