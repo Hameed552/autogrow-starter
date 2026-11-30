@@ -220,3 +220,12 @@ Day 2 total **14 / 20**. Next wave ~04:04 UK.
 | 30 Nov 04:09 | L047 Barry Mitchell / BWD | contact@barrymitchell.co.uk | SENT |
 
 Day 2 total **16 / 20**. Next wave ~04:39 UK.
+
+## 30 Nov 2026 ~04:38–04:43 UK — Day 2 send wave 9
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 30 Nov 04:38 | L048 Creative Impact | info@creative-impact.co.uk | SENT |
+| 30 Nov 04:43 | L049 Storm Scotland | info@stormwebsitedesign.com | SENT |
+
+Day 2 total **18 / 20**. Next wave ~05:13 UK (final 2 for day cap).
