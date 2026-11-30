@@ -497,3 +497,9 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | Pure Bakery Nairn | purebakeryhighlands@gmail.com | — | SKIPPED has-site purebakeryhighland.com |
 | The Three Little Bakers Inverness | thethreelittlebakers@gmail.com | 1a22a13cc1be1f41 | SENT |
 | Culloden Sourdough Inverness | cullodensourdough@gmail.com | 1a22a17b039aae90 | SENT |
+| LUX Nails Spa Gourock | luxnailspa25@gmail.com | — | SKIP (luxurynailsspa.co.uk) |
+| MoonBeam Bakes Hamilton | moonbeambakes@gmail.com | — | SKIP (moonbeam-bakes.square.site) |
+| ASK Beauty Paisley/Greenock | askbeauty143@gmail.com | — | SKIP (askforbeauty.co.uk) |
+| LUX Nail Spa Perth | luxnailsperth@gmail.com | — | SKIP (luxnailsperth.co.uk) |
+| Luxe Nail Studio Port Glasgow | longbangnguyen010588@gmail.com | 1a22a2f9ac01c1b2 | SENT |
+| Posh Barber Ayr | poshbarberayr@gmail.com | 1a22a337defe97e9 | SENT |
