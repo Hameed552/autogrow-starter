@@ -156,3 +156,4 @@ timestamp_utc,date_toronto,channel,town,target_name,action,direction,copy_varian
 2026-12-01T00:09:45Z,2026-12-01,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
 2026-12-01T00:22:45Z,6h-check,inbox sweep + 3 closes (Dalgety Bay, Sunny Nail, USA Kirkcaldy),0 YES / £0,paypal live
 2026-12-01T00:36:20Z,2h-watch,inbox sweep + 3 closes (Lochaber, Rothesay, Cici),0 YES / £0,paypal live
+2026-12-01T01:39:43Z,90m-cadence,inbox sweep + 3 closes (Sabai, Greens, 9 Brothers),0 YES / £0,paypal live
