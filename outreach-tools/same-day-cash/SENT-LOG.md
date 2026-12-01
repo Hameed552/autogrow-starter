@@ -532,3 +532,4 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | The Ginger Breadman Helensburgh | gbmbakery@gmail.com | — | SKIP (gingerbreadmancafe.com) |
 
 **BOUNCE PAUSE:** ≥3 hard bounces in 24h (Brash, Ruby Motherwell, Greens). No new cold until **Wed 2 Dec 00:00 UTC**. Reply-watch only. Also ≥2h post-bounce pause from 00:01Z.
+| 2026-12-01T03:24Z | martihoward16@gmail.com | DELAY (temp) | 452 4.2.2 inbox full/over quota — not BOUNCED |
