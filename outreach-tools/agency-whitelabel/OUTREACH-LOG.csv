@@ -173,3 +173,7 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-12-01 04:47,L069,Ayrshire Website Design,gmail_send,contact@ayrshirewebsitedesign.com,A,Overflow builds under your brand — Ayrshire Website Design,SENT,1a22fedcc6e7b685,Day3 wave9 send 2/2; next ~05:17 final,agent
 2026-12-01 05:18,L070,Internet Creation,gmail_send,info@internetcreation.net,B,Quick one — partner build capacity (Fife),SENT,1a23009d2e09208f,Day3 wave10 send 1/2,agent
 2026-12-01 05:22,L071,Agency of None,gmail_send,hello@agencyofnone.com,C,Backlog help for Agency of None (no client poaching),SENT,1a2300db1a1dc292,Day3 wave10 send 2/2 CAP 20/20; next Dec2 00:01 UK,agent
+2026-12-01 06:00,,,,inbox_check,,,,NO_YES,no partner YES; day cap 20/20; +3 drafts,agent
+2026-12-01 06:01,L110,Aehweb,gmail_draft,contact@aehweb.co.uk,A,Overflow builds under your brand — Aehweb,DRAFT_READY,r2260066488893732994,heartbeat hunt,agent
+2026-12-01 06:01,L111,The Bee Seen Company,gmail_draft,lewis@thebeeseencompany.co.uk,B,Quick one — partner build capacity (Alloa),DRAFT_READY,r3674845682081668226,heartbeat hunt,agent
+2026-12-01 06:01,L112,1477,gmail_draft,info@1477.co.uk,C,Backlog help for 1477 (no client poaching),DRAFT_READY,r-5537611478278132430,heartbeat hunt,agent
