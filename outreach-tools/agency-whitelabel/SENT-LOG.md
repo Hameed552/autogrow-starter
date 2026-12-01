@@ -276,3 +276,12 @@ Day 3 total **6 / 20**. Next wave ~01:45 UK.
 | 1 Dec 01:50 | L059 Hoko Design | hello@hokodesign.com | SENT |
 
 Day 3 total **8 / 20**. Next wave ~02:20 UK.
+
+## 1 Dec 2026 ~02:22–02:26 UK — Day 3 send wave 5
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 1 Dec 02:22 | L060 Creative Badger | badger@creativebadger.co.uk | SENT |
+| 1 Dec 02:26 | L061 The Lane Agency | create@thelaneagency.com | SENT |
+
+Day 3 total **10 / 20**. Next wave ~02:56 UK.
