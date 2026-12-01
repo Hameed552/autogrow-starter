@@ -198,3 +198,7 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-12-01 15:03,L125,Flintriver,gmail_draft,hello@flintriver.co.uk,B,Quick one — partner build capacity (Flintriver),DRAFT_READY,r4595767879621151509,heartbeat +3,agent
 2026-12-01 15:03,L126,Tayfusion,gmail_draft,info@tayfusion.com,C,Backlog help for Tayfusion (no client poaching),DRAFT_READY,r-4834506778513995814,heartbeat +3,agent
 2026-12-01 15:05,,,,followup_skip,,,,DAY_CAP,followup-pm: Nov28/29 cohort ready; no live sends day at 20/20; Dec2 midnight continue armed,agent
+2026-12-01 18:01,,,,inbox_check,,,,NO_YES,evening heartbeat; day cap 20/20; midnight continue armed,agent
+2026-12-01 18:02,L127,Parthian Systems,gmail_draft,enquiries@parthiansystems.co.uk,B,Quick one — partner build capacity (Parthian),DRAFT_READY,r3159125545276559755,heartbeat +3,agent
+2026-12-01 18:02,L128,T'go Creative,gmail_draft,hello@tgocreative.co.uk,A,Overflow builds under your brand — T'go Creative,DRAFT_READY,r2112631388258321019,heartbeat +3,agent
+2026-12-01 18:02,L129,Aspirare,gmail_draft,info@aspirare.co.uk,B,Quick one — partner build capacity (Aspirare),DRAFT_READY,r-2233866288879421792,heartbeat +3,agent
