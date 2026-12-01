@@ -150,3 +150,5 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-12-01 00:05,L105,Oomph,gmail_draft,hello@oomph.design,B,Quick one — partner build capacity (Oomph),DRAFT,,Day3 heartbeat +3,agent
 2026-12-01 00:05,L106,AngusWeb,gmail_draft,info@angusweb.com,C,Backlog help for AngusWeb,DRAFT,,Day3 heartbeat +3,agent
 2026-12-01 00:06,,,,send_skip,,,,RATE_WINDOW,Dec1 midnight send-continue skipped; wave1 already sent 2/20 this 30min; next ~00:35,agent
+2026-12-01 00:36,L054,MIS Digital,gmail_send,studio@madeinscot.co.uk,A,Overflow builds under your brand — MIS Digital,SENT,1a22f0807b07fcf0,Day3 wave2 send 1/2,agent
+2026-12-01 00:40,L055,Arete Creative,gmail_send,hello@arkencreative.co.uk,B,Quick one — partner build capacity (Stirling),SENT,1a22f0be78a9f021,Day3 wave2 send 2/2; next ~01:10,agent

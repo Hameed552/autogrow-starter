@@ -249,3 +249,12 @@ New UK calendar day — send cap reset. Inbox: no YES.
 | 1 Dec 00:05 | L053 Due North Creatives | design@yourduenorth.com | SENT |
 
 Day 3 total **2 / 20**. Next wave ~00:35 UK.
+
+## 1 Dec 2026 ~00:36–00:40 UK — Day 3 send wave 2
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 1 Dec 00:36 | L054 MIS Digital | studio@madeinscot.co.uk | SENT |
+| 1 Dec 00:40 | L055 Arete Creative | hello@arkencreative.co.uk | SENT |
+
+Day 3 total **4 / 20**. Next wave ~01:10 UK.
