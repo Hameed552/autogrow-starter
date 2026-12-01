@@ -46,3 +46,5 @@
 | 2026-12-01T06:10Z | Fire & Rye Bakery Stirling | Fireandrye.Bakery@gmail.com | 49 | 1a230351e809fa81 | Warm Care + PayPal soft-close |
 | 2026-12-01T09:05Z | Damfine Barbers Stirling | Damfinebarbers@gmail.com | 49 | 1a230d621f8e311f | Warm Care + PayPal soft-close |
 | 2026-12-01T09:10Z | Nico Hair Salon Dundee | nicohairsalon@gmail.com | 49 | 1a230da550d7cfc4 | Warm Care + PayPal soft-close |
+| 2026-12-01T12:05Z | LuLu's Nail and Beauty Whitburn | lulusarmadale@gmail.com | 49 | 1a2317ab710a0737 | Warm Care + PayPal soft-close |
+| 2026-12-01T12:10Z | Kingsman Barbers Bathgate | kingsmanbarbersbathgate@gmail.com | 49 | 1a2317ee98736683 | Warm Care + PayPal soft-close |
