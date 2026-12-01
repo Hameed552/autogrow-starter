@@ -154,3 +154,5 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-12-01 00:40,L055,Arete Creative,gmail_send,hello@arkencreative.co.uk,B,Quick one — partner build capacity (Stirling),SENT,1a22f0be78a9f021,Day3 wave2 send 2/2; next ~01:10,agent
 2026-12-01 01:10,L056,Dark Flare Design,gmail_send,iain@darkflaredesign.co.uk,C,Backlog help for Dark Flare Design (no client poaching),SENT,1a22f2794d9d97e4,Day3 wave3 send 1/2,agent
 2026-12-01 01:15,L057,Ross Williamson,gmail_send,ross@rosswilliamson.com,A,Overflow builds under your brand — Ross Williamson,SENT,1a22f2b748114d3b,Day3 wave3 send 2/2; next ~01:45,agent
+2026-12-01 01:46,L058,Ross Boag,gmail_send,rossboag1@gmail.com,C,Backlog help for Ross Boag (no client poaching),SENT,1a22f47ffaab73cc,Day3 wave4 send 1/2,agent
+2026-12-01 01:50,L059,Hoko Design,gmail_send,hello@hokodesign.com,B,Quick one — partner build capacity (Hoko Design),SENT,1a22f4bd812afabb,Day3 wave4 send 2/2; next ~02:20,agent

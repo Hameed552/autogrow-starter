@@ -267,3 +267,12 @@ Day 3 total **4 / 20**. Next wave ~01:10 UK.
 | 1 Dec 01:15 | L057 Ross Williamson | ross@rosswilliamson.com | SENT |
 
 Day 3 total **6 / 20**. Next wave ~01:45 UK.
+
+## 1 Dec 2026 ~01:46–01:50 UK — Day 3 send wave 4
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 1 Dec 01:46 | L058 Ross Boag | rossboag1@gmail.com | SENT |
+| 1 Dec 01:50 | L059 Hoko Design | hello@hokodesign.com | SENT |
+
+Day 3 total **8 / 20**. Next wave ~02:20 UK.
