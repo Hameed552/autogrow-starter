@@ -53,3 +53,5 @@
 
 | 2026-12-01T18:01Z | Hair By Gregor Inverness | hairbygregor@gmail.com | 49 | 1a232c462c8db01b | Warm Care + PayPal soft-close |
 | 2026-12-01T18:06Z | El Clasico Barber Shop Aberdeen | anakashopaberdeen@gmail.com | 49 | 1a232c8dd7666a33 | Warm Care + PayPal soft-close |
+| 2026-12-01T21:02Z | Uddin Cuts Inverness | uddin.cuts@gmail.com | 49 | 1a233699633d3917 | Warm Care + PayPal soft-close |
+| 2026-12-01T21:07Z | The Rendezvous Cafe Inverness | rendezvouscafe6@gmail.com | 49 | 1a2336dcd16bab6b | Warm Care + PayPal soft-close |
