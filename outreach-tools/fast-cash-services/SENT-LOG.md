@@ -6,8 +6,10 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-01T00:00:45Z | gmail | Luxury Nails Spa Barrhead | booking-99 | SENT | `1a22ee7a6816ff2d` | |
 | 2026-12-01T00:05:05Z | gmail | Hana Nail Spa Uddingston | booking-99 | SENT | `1a22eeba3fa10277` | |
+| 2026-12-01T00:36:10Z | gmail | Cambuslang Nails Spa | booking-99 | SENT | `1a22f07b0923da06` | |
+| 2026-12-01T00:40:30Z | gmail | Hollywood Nails Broxburn | booking-99 | SENT | `1a22f0bb143e9a44` | |
 
-**Today cold sent:** 2 / 20  
+**Today cold sent:** 4 / 20  
 **Next batch:** `fast-cash-send-batch` +1800s  
 **Paid closes:** 0 · **Cash:** £0  
 
