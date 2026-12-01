@@ -165,3 +165,5 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-12-01 03:03,L107,WebSpore,gmail_draft,hello@webspore.co.uk,A,Overflow builds under your brand — WebSpore,DRAFT_READY,r2572928007934295322,heartbeat hunt,agent
 2026-12-01 03:03,L108,Waffle Web Design,gmail_draft,daniel@inveruriewebdesign.co.uk,B,Quick one — partner build capacity (Inverurie),DRAFT_READY,r-7963813286278781609,heartbeat hunt,agent
 2026-12-01 03:03,L109,LCWD,gmail_draft,lcwduk@gmail.com,C,Backlog help for LCWD (no client poaching),DRAFT_READY,r5688832936295262639,heartbeat hunt,agent
+2026-12-01 03:33,L064,The Union,gmail_send,hello@union.co.uk,B,Quick one — partner build capacity (The Union),SENT,1a22faa3fe58e101,Day3 wave7 send 1/2,agent
+2026-12-01 03:37,L065,Civic,gmail_send,hello@civicuk.com,C,Backlog help for Civic (no client poaching),SENT,1a22fae1d3610eba,Day3 wave7 send 2/2; next ~04:07,agent

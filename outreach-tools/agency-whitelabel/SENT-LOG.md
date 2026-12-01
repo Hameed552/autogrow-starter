@@ -294,3 +294,12 @@ Day 3 total **10 / 20**. Next wave ~02:56 UK.
 | 1 Dec 03:01 | L063 Zap | hello@zap.co.uk | SENT |
 
 Day 3 total **12 / 20**. Next wave ~03:31 UK.
+
+## 1 Dec 2026 ~03:33–03:37 UK — Day 3 send wave 7
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 1 Dec 03:33 | L064 The Union | hello@union.co.uk | SENT |
+| 1 Dec 03:37 | L065 Civic | hello@civicuk.com | SENT |
+
+Day 3 total **14 / 20**. Next wave ~04:07 UK.
