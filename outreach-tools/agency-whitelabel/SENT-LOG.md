@@ -285,3 +285,12 @@ Day 3 total **8 / 20**. Next wave ~02:20 UK.
 | 1 Dec 02:26 | L061 The Lane Agency | create@thelaneagency.com | SENT |
 
 Day 3 total **10 / 20**. Next wave ~02:56 UK.
+
+## 1 Dec 2026 ~02:57–03:01 UK — Day 3 send wave 6
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 1 Dec 02:57 | L062 Muster Studio | hello@musterstudio.com | SENT |
+| 1 Dec 03:01 | L063 Zap | hello@zap.co.uk | SENT |
+
+Day 3 total **12 / 20**. Next wave ~03:31 UK.
