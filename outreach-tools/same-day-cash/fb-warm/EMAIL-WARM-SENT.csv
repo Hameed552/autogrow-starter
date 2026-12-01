@@ -261,3 +261,6 @@ timestamp_utc,business,email,thread_id,message_id,offer,cta,status,notes
 2026-12-01T12:00:40Z,McIntee Barbering Kelso,Mcinteebarbering@gmail.com,1a21f6ec8b421989,1a2317a7cf3d09cd,£199 deposit / £499 total,PayPal + YES,sent,6h-check close
 2026-12-01T12:04:54Z,The Highland Haven Thurso,thehighlandhaven@gmail.com,1a21f6ec52f21dac,1a2317e5b7bf8665,£199 deposit / £499 total,PayPal + YES,sent,6h-check close
 2026-12-01T12:09:07Z,Danis Cuts Wick,daniscuts@gmail.com,1a21f6ebf18cfe3c,1a23182389002131,£199 deposit / £499 total,PayPal + YES,sent,6h-check close
+2026-12-01T12:13:26Z,Eclipz Barber Shop Dingwall,eclipzdingwall@gmail.com,1a21f6ea792b53bd,1a231862c74bfdaf,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T12:17:42Z,Cafe Scozzese Cumbernauld,cafescozzese@gmail.com,1a21f52aea420892,1a2318a13f653ae5,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T12:21:56Z,Edinburgh Close Cut Barber,closebarbers@gmail.com,1a21f52aadc6fad7,1a2318df23b307b3,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
