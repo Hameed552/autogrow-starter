@@ -206,3 +206,7 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-12-01 20:02,L130,Planit Scotland,gmail_draft,info@planitscotland.com,A,Overflow builds under your brand — Planit Scotland,DRAFT_READY,r541716399838810537,inbox-evening +3 Inverness,agent
 2026-12-01 20:02,L131,Ilka Studio,gmail_draft,hi@ilka.studio,B,Quick one — partner build capacity (Edinburgh),DRAFT_READY,r-8669065674203250732,inbox-evening +3,agent
 2026-12-01 20:02,L132,Machair,gmail_draft,studio@machair.uk,C,White-label websites when you're slammed,DRAFT_READY,r2614154786147974345,inbox-evening +3,agent
+2026-12-01 21:01,,,,inbox_check,,,,NO_YES,heartbeat; day cap 20/20; variant-D deferred; midnight continue armed,agent
+2026-12-01 21:01,L133,Dynam,gmail_draft,info@dynam.co.uk,A,Overflow builds under your brand — Dynam,DRAFT_READY,r-300048952183852334,heartbeat +3 Inverness,agent
+2026-12-01 21:01,L134,Mearns & Gill,gmail_draft,info@mearns-gill.com,B,Quick one — partner build capacity (Aberdeen),DRAFT_READY,r-7009668444800369906,heartbeat +3,agent
+2026-12-01 21:01,L135,Hampton Agency,gmail_draft,hello@hampton.agency,C,White-label websites when you're slammed,DRAFT_READY,r-2436975765672694242,heartbeat +3,agent
