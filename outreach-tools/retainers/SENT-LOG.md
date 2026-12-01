@@ -38,3 +38,5 @@
 | 2026-11-30T12:10Z | Hombres | hombresedinburgh@gmail.com | 49 | 1a22c586ccb20649 | Warm Care + PayPal soft-close |
 | 2026-11-30T18:05Z | Luxury Nails Spa Dalkeith | thienluc0207@gmail.com | 49 | 1a22d9df2462295d | Warm Care + PayPal soft-close |
 | 2026-11-30T18:10Z | The Knowes Eatery | theknoweseateryandcoffeehouse@gmail.com | 49 | 1a22da22d52f01c9 | Warm Care + PayPal soft-close |
+| 2026-12-01T00:05Z | Johnstons Bakery | johnstonsbakery@gmail.com | 49 | 1a22ee78bb40a622 | Warm Care + PayPal soft-close |
+| 2026-12-01T00:10Z | Cakes by Sandra | customcakesbysandra@gmail.com | 49 | 1a22eebc59c2b209 | Warm Care + PayPal soft-close |
