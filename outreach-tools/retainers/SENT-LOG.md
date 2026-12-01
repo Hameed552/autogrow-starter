@@ -48,3 +48,5 @@
 | 2026-12-01T09:10Z | Nico Hair Salon Dundee | nicohairsalon@gmail.com | 49 | 1a230da550d7cfc4 | Warm Care + PayPal soft-close |
 | 2026-12-01T12:05Z | LuLu's Nail and Beauty Whitburn | lulusarmadale@gmail.com | 49 | 1a2317ab710a0737 | Warm Care + PayPal soft-close |
 | 2026-12-01T12:10Z | Kingsman Barbers Bathgate | kingsmanbarbersbathgate@gmail.com | 49 | 1a2317ee98736683 | Warm Care + PayPal soft-close |
+| 2026-12-01T15:05Z | The Peedie Salon Kirkwall | thepeediesalon@gmail.com | 49 | 1a232214002131a5 | Warm Care + PayPal soft-close |
+| 2026-12-01T15:10Z | Unique To You Corstorphine | info.unique2you@gmail.com | 49 | 1a2322570ea3d46c | Warm Care + PayPal soft-close |
