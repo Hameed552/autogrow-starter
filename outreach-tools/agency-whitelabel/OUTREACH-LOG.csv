@@ -197,3 +197,4 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-12-01 15:03,L124,Cammy Graphic & Web Design,gmail_draft,cammy@cammygraphicdesign.com,A,Overflow builds under your brand — Cammy Graphic,DRAFT_READY,r2788790224976967823,heartbeat +3,agent
 2026-12-01 15:03,L125,Flintriver,gmail_draft,hello@flintriver.co.uk,B,Quick one — partner build capacity (Flintriver),DRAFT_READY,r4595767879621151509,heartbeat +3,agent
 2026-12-01 15:03,L126,Tayfusion,gmail_draft,info@tayfusion.com,C,Backlog help for Tayfusion (no client poaching),DRAFT_READY,r-4834506778513995814,heartbeat +3,agent
+2026-12-01 15:05,,,,followup_skip,,,,DAY_CAP,followup-pm: Nov28/29 cohort ready; no live sends day at 20/20; Dec2 midnight continue armed,agent
