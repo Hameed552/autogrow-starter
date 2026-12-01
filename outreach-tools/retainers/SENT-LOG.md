@@ -50,3 +50,6 @@
 | 2026-12-01T12:10Z | Kingsman Barbers Bathgate | kingsmanbarbersbathgate@gmail.com | 49 | 1a2317ee98736683 | Warm Care + PayPal soft-close |
 | 2026-12-01T15:05Z | The Peedie Salon Kirkwall | thepeediesalon@gmail.com | 49 | 1a232214002131a5 | Warm Care + PayPal soft-close |
 | 2026-12-01T15:10Z | Unique To You Corstorphine | info.unique2you@gmail.com | 49 | 1a2322570ea3d46c | Warm Care + PayPal soft-close |
+
+| 2026-12-01T18:01Z | Hair By Gregor Inverness | hairbygregor@gmail.com | 49 | 1a232c462c8db01b | Warm Care + PayPal soft-close |
+| 2026-12-01T18:06Z | El Clasico Barber Shop Aberdeen | anakashopaberdeen@gmail.com | 49 | 1a232c8dd7666a33 | Warm Care + PayPal soft-close |
