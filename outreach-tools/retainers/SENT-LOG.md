@@ -40,3 +40,5 @@
 | 2026-11-30T18:10Z | The Knowes Eatery | theknoweseateryandcoffeehouse@gmail.com | 49 | 1a22da22d52f01c9 | Warm Care + PayPal soft-close |
 | 2026-12-01T00:05Z | Johnstons Bakery | johnstonsbakery@gmail.com | 49 | 1a22ee78bb40a622 | Warm Care + PayPal soft-close |
 | 2026-12-01T00:10Z | Cakes by Sandra | customcakesbysandra@gmail.com | 49 | 1a22eebc59c2b209 | Warm Care + PayPal soft-close |
+| 2026-12-01T03:05Z | Mearns Barbers | newtonmearns7@gmail.com | 49 | 1a22f8daeb04898d | Warm Care + PayPal soft-close |
+| 2026-12-01T03:10Z | The Three Little Bakers | thethreelittlebakers@gmail.com | 49 | 1a22f9200f26de9d | Warm Care + PayPal soft-close |
