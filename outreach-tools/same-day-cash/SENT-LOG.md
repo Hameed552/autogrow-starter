@@ -527,3 +527,8 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | Sabai Coffee House Irvine | sabaicoffeehouse@gmail.com | 1a22eebf963294b3 | SENT (B) Tue Dec1 |
 
 **UK Tue 1 Dec drain resumed** — day 2/20 after midnight reset.
+
+| 2026-12-01T00:01Z | greenscoffeehouseirvine@gmail.com | BOUNCED | 550 5.1.1 address not found |
+| The Ginger Breadman Helensburgh | gbmbakery@gmail.com | — | SKIP (gingerbreadmancafe.com) |
+
+**BOUNCE PAUSE:** ≥3 hard bounces in 24h (Brash, Ruby Motherwell, Greens). No new cold until **Wed 2 Dec 00:00 UTC**. Reply-watch only. Also ≥2h post-bounce pause from 00:01Z.
