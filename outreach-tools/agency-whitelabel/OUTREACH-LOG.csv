@@ -188,3 +188,7 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-12-01 09:06,L118,Curtis Web Services,gmail_draft,davidiacurtis@gmail.com,A,Overflow builds under your brand — Curtis Web Services,DRAFT_READY,r-7169188849650645353,heartbeat +3,agent
 2026-12-01 09:06,L119,Energise Digital,gmail_draft,hello@energisedigital.com,B,Quick one — partner build capacity (Energise),DRAFT_READY,r3546330824279239629,heartbeat +3,agent
 2026-12-01 09:06,L120,Borders Web Design,gmail_draft,hello@borderswebdesign.co.uk,C,Backlog help for Borders Web Design (no client poaching),DRAFT_READY,r-3822875085369600625,heartbeat +3,agent
+2026-12-01 12:00,,,,inbox_check,,,,NO_YES,midday heartbeat; day cap 20/20; midnight continue armed,agent
+2026-12-01 12:01,L121,Cheviot Web Studio,gmail_draft,hello@cheviotwebstudio.co.uk,A,Overflow builds under your brand — Cheviot Web Studio,DRAFT_READY,r-8783362825441809701,heartbeat +3,agent
+2026-12-01 12:01,L122,Offshoot Design,gmail_draft,info@offshootdesign.co.uk,B,Quick one — partner build capacity (Offshoot),DRAFT_READY,r-2274661731350185234,heartbeat +3,agent
+2026-12-01 12:01,L123,Purple Imp,gmail_draft,tig@purpleimp.com,C,Backlog help for Purple Imp (no client poaching),DRAFT_READY,r1370843173937650904,heartbeat +3,agent
