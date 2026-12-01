@@ -522,3 +522,8 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 | The Hame Bakery Peterhead | thehamebakery@gmail.com | 1a22c108e4fe8a41 | NO (soft-closed) |
 | 2026-11-30T18:44Z | hello@brashbeauty.uk.app | BOUNCED | Delay exhausted — no route to host; never retry |
 | 2026-11-30T22:49Z | luciasbeautyroom@gmail.com | DELAY (temp) | 452 4.2.2 inbox full/over quota — Gmail still retrying; not BOUNCED |
+
+| Greens Coffee House Irvine | greenscoffeehouseirvine@gmail.com | 1a22ee80eb0f509f | SENT (A) Tue Dec1 |
+| Sabai Coffee House Irvine | sabaicoffeehouse@gmail.com | 1a22eebf963294b3 | SENT (B) Tue Dec1 |
+
+**UK Tue 1 Dec drain resumed** — day 2/20 after midnight reset.
