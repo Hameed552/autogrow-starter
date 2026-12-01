@@ -160,3 +160,8 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-12-01 02:26,L061,The Lane Agency,gmail_send,create@thelaneagency.com,B,Quick one — partner build capacity (The Lane Agency),SENT,1a22f6d02153cc06,Day3 wave5 send 2/2; next ~02:56,agent
 2026-12-01 02:57,L062,Muster Studio,gmail_send,hello@musterstudio.com,C,Backlog help for Muster Studio (no client poaching),SENT,1a22f89130c6496b,Day3 wave6 send 1/2,agent
 2026-12-01 03:01,L063,Zap,gmail_send,hello@zap.co.uk,A,Overflow builds under your brand — Zap,SENT,1a22f8cf2a507637,Day3 wave6 send 2/2; next ~03:31,agent
+2026-12-01 03:02,L062,Muster Studio,bounce,hello@musterstudio.com,,Delivery Status Notification (Failure),SENT-BOUNCE,1a22f891da85d72b,domain musterstudio.com not found,agent
+2026-12-01 03:03,,,,inbox_check,,,,NO_YES,no partner YES; Muster bounce logged; +3 leads drafted,agent
+2026-12-01 03:03,L107,WebSpore,gmail_draft,hello@webspore.co.uk,A,Overflow builds under your brand — WebSpore,DRAFT_READY,r2572928007934295322,heartbeat hunt,agent
+2026-12-01 03:03,L108,Waffle Web Design,gmail_draft,daniel@inveruriewebdesign.co.uk,B,Quick one — partner build capacity (Inverurie),DRAFT_READY,r-7963813286278781609,heartbeat hunt,agent
+2026-12-01 03:03,L109,LCWD,gmail_draft,lcwduk@gmail.com,C,Backlog help for LCWD (no client poaching),DRAFT_READY,r5688832936295262639,heartbeat hunt,agent
