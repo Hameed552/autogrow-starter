@@ -192,3 +192,8 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-12-01 12:01,L121,Cheviot Web Studio,gmail_draft,hello@cheviotwebstudio.co.uk,A,Overflow builds under your brand — Cheviot Web Studio,DRAFT_READY,r-8783362825441809701,heartbeat +3,agent
 2026-12-01 12:01,L122,Offshoot Design,gmail_draft,info@offshootdesign.co.uk,B,Quick one — partner build capacity (Offshoot),DRAFT_READY,r-2274661731350185234,heartbeat +3,agent
 2026-12-01 12:01,L123,Purple Imp,gmail_draft,tig@purpleimp.com,C,Backlog help for Purple Imp (no client poaching),DRAFT_READY,r1370843173937650904,heartbeat +3,agent
+2026-12-01 15:01,,,,inbox_check,,,,NO_YES,afternoon heartbeat; day cap 20/20,agent
+2026-12-01 15:02,,,,followup_skip,,,,DAY_CAP,Nov28 SENT cohort ≥3d ready but day at 20/20; queue variant-D for Dec2,agent
+2026-12-01 15:03,L124,Cammy Graphic & Web Design,gmail_draft,cammy@cammygraphicdesign.com,A,Overflow builds under your brand — Cammy Graphic,DRAFT_READY,r2788790224976967823,heartbeat +3,agent
+2026-12-01 15:03,L125,Flintriver,gmail_draft,hello@flintriver.co.uk,B,Quick one — partner build capacity (Flintriver),DRAFT_READY,r4595767879621151509,heartbeat +3,agent
+2026-12-01 15:03,L126,Tayfusion,gmail_draft,info@tayfusion.com,C,Backlog help for Tayfusion (no client poaching),DRAFT_READY,r-4834506778513995814,heartbeat +3,agent
