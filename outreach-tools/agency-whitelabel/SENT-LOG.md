@@ -238,3 +238,14 @@ Day 2 total **18 / 20**. Next wave ~05:13 UK (final 2 for day cap).
 | 30 Nov 05:18 | L051 Untangled Web | support@untangledweb.scot | SENT |
 
 Day 2 total **20 / 20** — daily cap reached. Next live sends Day 3 ~09:00 UK (`agency-wl-send-continue` + daily-hunt).
+
+## 1 Dec 2026 ~00:00–00:05 UK — Day 3 send wave 1
+
+New UK calendar day — send cap reset. Inbox: no YES.
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 1 Dec 00:00 | L052 Border Webworks | info@borderwebworks.co.uk | SENT |
+| 1 Dec 00:05 | L053 Due North Creatives | design@yourduenorth.com | SENT |
+
+Day 3 total **2 / 20**. Next wave ~00:35 UK.
