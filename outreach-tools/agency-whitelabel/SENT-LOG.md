@@ -321,3 +321,12 @@ Day 3 total **16 / 20**. Next wave ~04:42 UK.
 | 1 Dec 04:47 | L069 Ayrshire Website Design | contact@ayrshirewebsitedesign.com | SENT |
 
 Day 3 total **18 / 20**. Next wave ~05:17 UK (final 2 for day cap).
+
+## 1 Dec 2026 ~05:18–05:22 UK — Day 3 send wave 10 (cap)
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 1 Dec 05:18 | L070 Internet Creation | info@internetcreation.net | SENT |
+| 1 Dec 05:22 | L071 Agency of None | hello@agencyofnone.com | SENT |
+
+Day 3 total **20 / 20** — daily cap reached. Next live sends Day 4 ~00:01 UK.

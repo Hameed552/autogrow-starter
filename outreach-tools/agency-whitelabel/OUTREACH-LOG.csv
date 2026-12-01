@@ -171,3 +171,5 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-12-01 04:12,L067,Everyone,gmail_send,hello@weareeveryone.com,B,Quick one — partner build capacity (Everyone),SENT,1a22fcdf03b8eeb3,Day3 wave8 send 2/2; next ~04:42,agent
 2026-12-01 04:43,L068,55 Degrees,gmail_send,hello@55degrees.co.uk,C,Backlog help for 55 Degrees (no client poaching),SENT,1a22fe9ed6459b86,Day3 wave9 send 1/2,agent
 2026-12-01 04:47,L069,Ayrshire Website Design,gmail_send,contact@ayrshirewebsitedesign.com,A,Overflow builds under your brand — Ayrshire Website Design,SENT,1a22fedcc6e7b685,Day3 wave9 send 2/2; next ~05:17 final,agent
+2026-12-01 05:18,L070,Internet Creation,gmail_send,info@internetcreation.net,B,Quick one — partner build capacity (Fife),SENT,1a23009d2e09208f,Day3 wave10 send 1/2,agent
+2026-12-01 05:22,L071,Agency of None,gmail_send,hello@agencyofnone.com,C,Backlog help for Agency of None (no client poaching),SENT,1a2300db1a1dc292,Day3 wave10 send 2/2 CAP 20/20; next Dec2 00:01 UK,agent
