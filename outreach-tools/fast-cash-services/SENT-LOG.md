@@ -8,9 +8,11 @@
 | 2026-12-01T00:05:05Z | gmail | Hana Nail Spa Uddingston | booking-99 | SENT | `1a22eeba3fa10277` | |
 | 2026-12-01T00:36:10Z | gmail | Cambuslang Nails Spa | booking-99 | SENT | `1a22f07b0923da06` | |
 | 2026-12-01T00:40:30Z | gmail | Hollywood Nails Broxburn | booking-99 | SENT | `1a22f0bb143e9a44` | |
+| 2026-12-01T01:11:10Z | gmail | Cherry Nail Box Broxburn | booking-99 | SENT | `1a22f27b52e29ffb` | |
+| 2026-12-01T01:15:30Z | gmail | Diamond Beauty Bonnyrigg | booking-99 | SENT | `1a22f2bb602bc250` | |
 
-**Today cold sent:** 4 / 20  
-**Next batch:** `fast-cash-send-batch` +1800s  
+**Today cold sent:** 6 / 20  
+**Next batch:** `fast-cash-send-batch` +1800s (1 QUEUED left)  
 **Paid closes:** 0 · **Cash:** £0  
 
 ## 2026-11-30 UTC (closed — 20/20)
