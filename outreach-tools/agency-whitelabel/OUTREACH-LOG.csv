@@ -169,3 +169,5 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-12-01 03:37,L065,Civic,gmail_send,hello@civicuk.com,C,Backlog help for Civic (no client poaching),SENT,1a22fae1d3610eba,Day3 wave7 send 2/2; next ~04:07,agent
 2026-12-01 04:08,L066,999 Design,gmail_send,hello@999design.com,A,Overflow builds under your brand — 999 Design,SENT,1a22fca14b70ca8a,Day3 wave8 send 1/2,agent
 2026-12-01 04:12,L067,Everyone,gmail_send,hello@weareeveryone.com,B,Quick one — partner build capacity (Everyone),SENT,1a22fcdf03b8eeb3,Day3 wave8 send 2/2; next ~04:42,agent
+2026-12-01 04:43,L068,55 Degrees,gmail_send,hello@55degrees.co.uk,C,Backlog help for 55 Degrees (no client poaching),SENT,1a22fe9ed6459b86,Day3 wave9 send 1/2,agent
+2026-12-01 04:47,L069,Ayrshire Website Design,gmail_send,contact@ayrshirewebsitedesign.com,A,Overflow builds under your brand — Ayrshire Website Design,SENT,1a22fedcc6e7b685,Day3 wave9 send 2/2; next ~05:17 final,agent

@@ -312,3 +312,12 @@ Day 3 total **14 / 20**. Next wave ~04:07 UK.
 | 1 Dec 04:12 | L067 Everyone | hello@weareeveryone.com | SENT |
 
 Day 3 total **16 / 20**. Next wave ~04:42 UK.
+
+## 1 Dec 2026 ~04:43–04:47 UK — Day 3 send wave 9
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 1 Dec 04:43 | L068 55 Degrees | hello@55degrees.co.uk | SENT |
+| 1 Dec 04:47 | L069 Ayrshire Website Design | contact@ayrshirewebsitedesign.com | SENT |
+
+Day 3 total **18 / 20**. Next wave ~05:17 UK (final 2 for day cap).
