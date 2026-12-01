@@ -184,3 +184,7 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-12-01 09:02,L115,Jack Lamond,gmail_draft,hi@jacklamond.co.uk,C,Backlog help for Jack Lamond (no client poaching),DRAFT_READY,r9197034020363495952,morning hunt +5,agent
 2026-12-01 09:02,L116,Cupar Web Design,gmail_draft,info@cuparwebdesign.co.uk,A,Overflow builds under your brand — Cupar Web Design,DRAFT_READY,r29624957216411520,morning hunt +5,agent
 2026-12-01 09:02,L117,Soapbox Digital,gmail_draft,info@soapboxdigital.co.uk,B,Quick one — partner build capacity (Soapbox),DRAFT_READY,r-6963523842291006451,morning hunt +5,agent
+2026-12-01 09:05,,,,inbox_check,,,,NO_YES,heartbeat overlap morning hunt; day cap 20/20,agent
+2026-12-01 09:06,L118,Curtis Web Services,gmail_draft,davidiacurtis@gmail.com,A,Overflow builds under your brand — Curtis Web Services,DRAFT_READY,r-7169188849650645353,heartbeat +3,agent
+2026-12-01 09:06,L119,Energise Digital,gmail_draft,hello@energisedigital.com,B,Quick one — partner build capacity (Energise),DRAFT_READY,r3546330824279239629,heartbeat +3,agent
+2026-12-01 09:06,L120,Borders Web Design,gmail_draft,hello@borderswebdesign.co.uk,C,Backlog help for Borders Web Design (no client poaching),DRAFT_READY,r-3822875085369600625,heartbeat +3,agent
