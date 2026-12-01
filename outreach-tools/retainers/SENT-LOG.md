@@ -42,3 +42,5 @@
 | 2026-12-01T00:10Z | Cakes by Sandra | customcakesbysandra@gmail.com | 49 | 1a22eebc59c2b209 | Warm Care + PayPal soft-close |
 | 2026-12-01T03:05Z | Mearns Barbers | newtonmearns7@gmail.com | 49 | 1a22f8daeb04898d | Warm Care + PayPal soft-close |
 | 2026-12-01T03:10Z | The Three Little Bakers | thethreelittlebakers@gmail.com | 49 | 1a22f9200f26de9d | Warm Care + PayPal soft-close |
+| 2026-12-01T06:05Z | Heaven Nails & Spa Musselburgh | heavennailsmusselburgh@gmail.com | 49 | 1a23030f07e3b445 | Warm Care + PayPal soft-close |
+| 2026-12-01T06:10Z | Fire & Rye Bakery Stirling | Fireandrye.Bakery@gmail.com | 49 | 1a230351e809fa81 | Warm Care + PayPal soft-close |
