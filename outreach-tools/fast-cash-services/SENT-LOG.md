@@ -10,9 +10,10 @@
 | 2026-12-01T00:40:30Z | gmail | Hollywood Nails Broxburn | booking-99 | SENT | `1a22f0bb143e9a44` | |
 | 2026-12-01T01:11:10Z | gmail | Cherry Nail Box Broxburn | booking-99 | SENT | `1a22f27b52e29ffb` | |
 | 2026-12-01T01:15:30Z | gmail | Diamond Beauty Bonnyrigg | booking-99 | SENT | `1a22f2bb602bc250` | |
+| 2026-12-01T01:46:15Z | gmail | Beautiful Nails Clydebank | booking-99 | SENT | `1a22f47d4fc8dd6d` | |
 
-**Today cold sent:** 6 / 20  
-**Next batch:** `fast-cash-send-batch` +1800s (1 QUEUED left)  
+**Today cold sent:** 7 / 20  
+**Next batch:** none (SALON-LEADS queue empty — inbox chase only)  
 **Paid closes:** 0 · **Cash:** £0  
 
 ## 2026-11-30 UTC (closed — 20/20)
