@@ -303,3 +303,12 @@ Day 3 total **12 / 20**. Next wave ~03:31 UK.
 | 1 Dec 03:37 | L065 Civic | hello@civicuk.com | SENT |
 
 Day 3 total **14 / 20**. Next wave ~04:07 UK.
+
+## 1 Dec 2026 ~04:08–04:12 UK — Day 3 send wave 8
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 1 Dec 04:08 | L066 999 Design | hello@999design.com | SENT |
+| 1 Dec 04:12 | L067 Everyone | hello@weareeveryone.com | SENT |
+
+Day 3 total **16 / 20**. Next wave ~04:42 UK.
