@@ -152,3 +152,5 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-12-01 00:06,,,,send_skip,,,,RATE_WINDOW,Dec1 midnight send-continue skipped; wave1 already sent 2/20 this 30min; next ~00:35,agent
 2026-12-01 00:36,L054,MIS Digital,gmail_send,studio@madeinscot.co.uk,A,Overflow builds under your brand — MIS Digital,SENT,1a22f0807b07fcf0,Day3 wave2 send 1/2,agent
 2026-12-01 00:40,L055,Arete Creative,gmail_send,hello@arkencreative.co.uk,B,Quick one — partner build capacity (Stirling),SENT,1a22f0be78a9f021,Day3 wave2 send 2/2; next ~01:10,agent
+2026-12-01 01:10,L056,Dark Flare Design,gmail_send,iain@darkflaredesign.co.uk,C,Backlog help for Dark Flare Design (no client poaching),SENT,1a22f2794d9d97e4,Day3 wave3 send 1/2,agent
+2026-12-01 01:15,L057,Ross Williamson,gmail_send,ross@rosswilliamson.com,A,Overflow builds under your brand — Ross Williamson,SENT,1a22f2b748114d3b,Day3 wave3 send 2/2; next ~01:45,agent

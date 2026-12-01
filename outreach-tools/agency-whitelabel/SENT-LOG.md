@@ -258,3 +258,12 @@ Day 3 total **2 / 20**. Next wave ~00:35 UK.
 | 1 Dec 00:40 | L055 Arete Creative | hello@arkencreative.co.uk | SENT |
 
 Day 3 total **4 / 20**. Next wave ~01:10 UK.
+
+## 1 Dec 2026 ~01:10–01:15 UK — Day 3 send wave 3
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 1 Dec 01:10 | L056 Dark Flare Design | iain@darkflaredesign.co.uk | SENT |
+| 1 Dec 01:15 | L057 Ross Williamson | ross@rosswilliamson.com | SENT |
+
+Day 3 total **6 / 20**. Next wave ~01:45 UK.
