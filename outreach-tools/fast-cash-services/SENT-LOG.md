@@ -1,6 +1,17 @@
 # Fast-cash sent / touch log
 
-## 2026-11-30 UTC
+## 2026-12-01 UTC
+
+| UTC | Channel | Who | Offer | Action | Result | Ref |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-01T00:00:45Z | gmail | Luxury Nails Spa Barrhead | booking-99 | SENT | `1a22ee7a6816ff2d` | |
+| 2026-12-01T00:05:05Z | gmail | Hana Nail Spa Uddingston | booking-99 | SENT | `1a22eeba3fa10277` | |
+
+**Today cold sent:** 2 / 20  
+**Next batch:** `fast-cash-send-batch` +1800s  
+**Paid closes:** 0 · **Cash:** £0  
+
+## 2026-11-30 UTC (closed — 20/20)
 
 | UTC | Channel | Who | Offer | Action | Result | Ref |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -24,10 +35,6 @@
 | 2026-11-30T04:46:00Z | gmail | Beauty-Ness Dingwall | booking-99 | SENT | `1a22ac62737e16cc` | |
 | 2026-11-30T05:16:50Z | gmail | Nails By Hope Wick | booking-99 | SENT | `1a22ae2586c58611` | |
 | 2026-11-30T05:21:10Z | gmail | USA Nails Johnstone | booking-99 | SENT | `1a22ae65f8bac077` | |
-
-**Today cold sent:** 20 / 20  
-**Next batch:** none (cold cap reached for UTC day)  
-**Paid closes:** 0 · **Cash:** £0  
 
 ## 2026-11-29 UTC (closed — 20/20)
 
