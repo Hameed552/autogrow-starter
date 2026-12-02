@@ -556,3 +556,9 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 
 **UK Wed 2 Dec day count:** 7/20. Queue ~93. Next: Single Malt Baking Dornoch.
 
+| Single Malt Baking Dornoch | singlemaltbakery@gmail.com | 1a23918543542da8 | SENT (B) ~23:31 UTC |
+| Hollywood Nails Broxburn | hollywoodnailsinbroxburn@gmail.com | 1a2391c59eefbaf8 | SENT (C) ~23:36 UTC |
+| Blush Beauty and Nails Bathgate | blushbeautyandnails35@gmail.com | — | SKIP (blush35.com) |
+
+**UK Wed 2 Dec day count:** 9/20. Queue ~90. Next: Cherry Nail Box Broxburn.
+
