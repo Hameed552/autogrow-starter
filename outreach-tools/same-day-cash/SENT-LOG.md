@@ -546,3 +546,8 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 
 **UK Wed 2 Dec day count:** 3/20 (Helmi + Beauty-Ness + Turtley). Queue after drain: ~97. Next: USA Nails Johnstone.
 
+| USA Nails Johnstone | usanails60@gmail.com | 1a238e15480adca5 | SENT (B) ~22:31 UTC |
+| Luxury Nails Spa Barrhead | luxurybarrhead89@gmail.com | 1a238e546d36f80d | SENT (C) ~22:36 UTC |
+
+**UK Wed 2 Dec day count:** 5/20. Queue ~95. Next: Hana Nail Spa Uddingston.
+
