@@ -533,3 +533,16 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 
 **BOUNCE PAUSE:** ≥3 hard bounces in 24h (Brash, Ruby Motherwell, Greens). No new cold until **Wed 2 Dec 00:00 UTC**. Reply-watch only. Also ≥2h post-bounce pause from 00:01Z.
 | 2026-12-01T03:24Z | martihoward16@gmail.com | DELAY (temp) | 452 4.2.2 inbox full/over quota — not BOUNCED |
+
+## Wed 2 Dec 2026 — bounce-pause lift + catch-up drain
+
+| Business | Email | Msg ID | Status |
+| --- | --- | --- | --- |
+| Helmi's Bakery Rothesay | helmisbakery@gmail.com | 1a2340e474c7a4a2 | SENT (C) ~00:01 UTC (logged late after interrupt) |
+| Amy's Kitchen Sourdough Dunoon | amyskitchenbakery@gmail.com | — | SKIP (akbakery.co.uk) |
+| Nails By Hope Wick | beautybyhope2023@gmail.com | — | SKIP (nailedbyhope.square.site) |
+| Beauty-Ness Dingwall | beautynessenquiries@gmail.com | 1a238c624bf96b37 | SENT (D) ~22:01 UTC |
+| Turtley Tasty Bakery | turtleytastybakery@gmail.com | 1a238ca1a1aacef1 | SENT (A) ~22:06 UTC |
+
+**UK Wed 2 Dec day count:** 3/20 (Helmi + Beauty-Ness + Turtley). Queue after drain: ~97. Next: USA Nails Johnstone.
+
