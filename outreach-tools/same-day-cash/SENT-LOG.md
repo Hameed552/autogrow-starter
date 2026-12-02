@@ -551,3 +551,8 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 
 **UK Wed 2 Dec day count:** 5/20. Queue ~95. Next: Hana Nail Spa Uddingston.
 
+| Hana Nail Spa Uddingston | nailspabeautyhana@gmail.com | 1a238fcdd2b1630b | SENT (D) ~23:01 UTC |
+| Cambuslang Nails Spa | mu543580@gmail.com | 1a23900b694d57da | SENT (A) ~23:06 UTC |
+
+**UK Wed 2 Dec day count:** 7/20. Queue ~93. Next: Single Malt Baking Dornoch.
+
