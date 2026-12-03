@@ -598,3 +598,9 @@ Rules: ≤15/day, ≥5 min, ≤2/cycle; first touch = offer + £199/£499 + PayP
 **UK Thu 3 Dec day count:** 10/15 (8 pre-pause + 2 conversion). Queue ~76. Next: House of Cake Livingston.
 **Trial batch (PayPal-first):** 2/20 before copy kill check. YES 0 · £0 · replies 0.
 
+| House of Cake Livingston | houseofcake.scotland@gmail.com | 1a23ab427b447e43 | SENT (conversion+PayPal) ~07:01 UTC |
+| Dorothy Mullery Nails Dunfermline | dorothymullery@gmail.com | 1a23ab8f053e066b | SENT (conversion+PayPal) ~07:06 UTC |
+
+**UK Thu 3 Dec day count:** 12/15. Queue ~74. Next: Summer Nails Dunfermline.
+**Trial PayPal-first batch:** 4/20. YES 0 · £0 · replies 0.
+
