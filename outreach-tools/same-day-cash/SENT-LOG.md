@@ -588,3 +588,13 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 
 **UK Thu 3 Dec day count:** 8/20. Queue ~78. Next: Hollywood Nails Stirling.
 
+## Thu 3 Dec 2026 — 3-DAY CONVERSION TRIAL resume (~06:36 UTC)
+
+Rules: ≤15/day, ≥5 min, ≤2/cycle; first touch = offer + £199/£499 + PayPal.
+
+| Hollywood Nails Stirling | thanhdinh7980@gmail.com | 1a23a9f469001a30 | SENT (conversion+PayPal) ~06:37 UTC |
+| Floral Nail Spa Falkirk | floralnailsfalkirk@gmail.com | 1a23aa423d35190f | SENT (conversion+PayPal) ~06:42 UTC |
+
+**UK Thu 3 Dec day count:** 10/15 (8 pre-pause + 2 conversion). Queue ~76. Next: House of Cake Livingston.
+**Trial batch (PayPal-first):** 2/20 before copy kill check. YES 0 · £0 · replies 0.
+
