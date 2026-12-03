@@ -55,3 +55,6 @@
 | 2026-12-01T18:06Z | El Clasico Barber Shop Aberdeen | anakashopaberdeen@gmail.com | 49 | 1a232c8dd7666a33 | Warm Care + PayPal soft-close |
 | 2026-12-01T21:02Z | Uddin Cuts Inverness | uddin.cuts@gmail.com | 49 | 1a233699633d3917 | Warm Care + PayPal soft-close |
 | 2026-12-01T21:07Z | The Rendezvous Cafe Inverness | rendezvouscafe6@gmail.com | 49 | 1a2336dcd16bab6b | Warm Care + PayPal soft-close |
+| 2026-12-02T00:01Z | Freak Boutique Glasgow | freakboutiqueglasgow@gmail.com | 49 | 1a2340dfa4044df6 | Warm Care + PayPal soft-close |
+| 2026-12-03T00:02Z | MY SPACE Barber Shettleston | bs.obajtek@gmail.com | 49 | 1a23935292df89c7 | Warm Care + PayPal soft-close |
+| 2026-12-03T00:07Z | Bridge Cafe Oban | bridgecafeoban@gmail.com | 49 | 1a23939ac47fafdf | Warm Care + PayPal soft-close |
