@@ -610,3 +610,9 @@ Rules: ≤15/day, ≥5 min, ≤2/cycle; first touch = offer + £199/£499 + PayP
 **UK Thu 3 Dec day count:** 14/15. Queue ~72. Next: The Nail Room by Caitlin Inverarnie.
 **Trial PayPal-first batch:** 6/20. YES 0 · £0 · replies 0.
 
+| The Nail Room by Caitlin Inverarnie | caitlinnkuli@gmail.com | 1a23aeb6f8d54580 | SENT (conversion+PayPal) ~08:01 UTC |
+
+**UK Thu 3 Dec day CAP HIT 15/15** — reply-watch only until Fri 00:00 UTC.
+**Queue:** ~71. Next: Jools Hair And Nails Dumfries.
+**Trial PayPal-first batch:** 7/20. YES 0 · £0 · replies 0.
+
