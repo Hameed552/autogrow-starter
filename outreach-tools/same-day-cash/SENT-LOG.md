@@ -571,3 +571,9 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 
 **UK Thu 3 Dec day count:** 2/20. Queue ~86. Next: Stef's Barbers Forfar.
 
+| Stef's Barbers Forfar | stefwilliamsbarber@gmail.com | 1a2394f5383ee359 | SENT (B) ~00:31 UTC |
+| For Cakes Sake Forfar | forcakessakeforfar@gmail.com | — | SKIP (for-cakes-sake.weebly.com) |
+| Flamingo Nails Spa Airdrie | flamingonailspa68@gmail.com | 1a2395337c39a134 | SENT (C) ~00:36 UTC |
+
+**UK Thu 3 Dec day count:** 4/20. Queue ~83. Next: Royal Nails East Kilbride.
+
