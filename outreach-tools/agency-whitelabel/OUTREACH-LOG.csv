@@ -218,3 +218,5 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-12-03 00:10,L138,OFF+BRAND,gmail_draft,contact@itsoffbrand.com,C,White-label websites when you're slammed,DRAFT_READY,r1080296726747960353,heartbeat +3,agent
 2026-12-03 00:36,L074,Wyoming Interactive,gmail_send,hello@wyoming-interactive.com,C,Backlog help for Wyoming Interactive (no client poaching),SENT,1a23954b121e2a04,Day5 wave2 send 1/2,agent
 2026-12-03 00:40,L075,Squiggle Web Design,gmail_send,hello@squigglewebdesign.co.uk,A,Overflow builds under your brand — Squiggle,SENT,1a23958907758986,Day5 wave2 send 2/2; next ~01:10,agent
+2026-12-03 01:11,L076,WebXeL Limited,gmail_send,enquiries@webxel.co.uk,B,Quick one — partner build capacity (WebXeL),SENT,1a239745e2ad6e3b,Day5 wave3 send 1/2,agent
+2026-12-03 01:15,L077,Andy Lock,gmail_send,design@andylock.co.uk,C,Backlog help for Andy Lock (no client poaching),SENT,1a239783fd906357,Day5 wave3 send 2/2; next ~01:45,agent

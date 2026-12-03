@@ -348,3 +348,12 @@ Day 5 total **2 / 20**. Next wave ~00:39 UK.
 | 3 Dec 00:40 | L075 Squiggle Web Design | hello@squigglewebdesign.co.uk | SENT |
 
 Day 5 total **4 / 20**. Next wave ~01:10 UK.
+
+## 3 Dec 2026 ~01:11–01:15 UK — Day 5 send wave 3
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 3 Dec 01:11 | L076 WebXeL Limited | enquiries@webxel.co.uk | SENT |
+| 3 Dec 01:15 | L077 Andy Lock | design@andylock.co.uk | SENT |
+
+Day 5 total **6 / 20**. Next wave ~01:45 UK.
