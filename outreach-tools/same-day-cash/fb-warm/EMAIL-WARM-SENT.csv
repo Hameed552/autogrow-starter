@@ -321,3 +321,7 @@ timestamp_utc,business,email,thread_id,message_id,offer,cta,status,notes
 2026-12-03T00:27:20Z,Roasters Paisley,roasterspaisley@gmail.com,1a21ec4b6d18a128,1a2394c45c7760bb,£199 deposit / £499 total,PayPal + YES,sent,6h-check close
 2026-12-03T00:31:35Z,GABI Barber Paisley,findbarbershop@gmail.com,1a21ec4b3bc02132,1a239503ff44dc4f,£199 deposit / £499 total,PayPal + YES,sent,6h-check close
 2026-12-03T00:35:50Z,MECOs Cafe Rutherglen,mecoscafe@gmail.com,1a21ec4a3aef0efb,1a239544ac74ed71,£199 deposit / £499 total,PayPal + YES,sent,6h-check close
+2026-12-03T01:30:48Z,Restyled Salon East Kilbride,restyledsalon@gmail.com,1a21ec49e0aab567,1a2398688afcd9b9,£199 deposit / £499 total,PayPal + YES,sent,90m mid-pause (logged on resume)
+2026-12-03T01:35:06Z,Carabella Hair Salon East Kilbride,carabellaek@gmail.com,1a21ec49888c377f,1a2398a78f1e1aca,£199 deposit / £499 total,PayPal + YES,sent,90m mid-pause (logged on resume)
+2026-12-03T06:38:17Z,Steeltown Barber Company East Kilbride,steeltownbarberco@gmail.com,1a21ec4914f25c45,1a23a9fd99147e55,£199 deposit / £499 total,PayPal + YES,sent,3-day trial resume close
+2026-12-03T06:42:32Z,Fade Cut Barbers Rutherglen,fadecutbarbers229@gmail.com,1a21ec495dbad148,1a23aa3d0f993998,£199 deposit / £499 total,PayPal + YES,sent,3-day trial resume close
