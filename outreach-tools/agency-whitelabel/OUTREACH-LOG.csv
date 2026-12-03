@@ -216,3 +216,5 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-12-03 00:10,L136,Supasites,gmail_draft,hello@supasites.co.uk,A,Overflow builds under your brand — Supasites,DRAFT_READY,r5224530323212388732,heartbeat +3 Stirling,agent
 2026-12-03 00:10,L137,MadeBrave,gmail_draft,hello@madebrave.com,B,Quick one — partner build capacity (Glasgow),DRAFT_READY,r-4540470349422571332,heartbeat +3,agent
 2026-12-03 00:10,L138,OFF+BRAND,gmail_draft,contact@itsoffbrand.com,C,White-label websites when you're slammed,DRAFT_READY,r1080296726747960353,heartbeat +3,agent
+2026-12-03 00:36,L074,Wyoming Interactive,gmail_send,hello@wyoming-interactive.com,C,Backlog help for Wyoming Interactive (no client poaching),SENT,1a23954b121e2a04,Day5 wave2 send 1/2,agent
+2026-12-03 00:40,L075,Squiggle Web Design,gmail_send,hello@squigglewebdesign.co.uk,A,Overflow builds under your brand — Squiggle,SENT,1a23958907758986,Day5 wave2 send 2/2; next ~01:10,agent

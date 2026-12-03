@@ -339,3 +339,12 @@ Day 3 total **20 / 20** — daily cap reached. Next live sends Day 4 ~00:01 UK.
 | 3 Dec 00:09 | L073 Studio September | hello@studio-september.com | SENT |
 
 Day 5 total **2 / 20**. Next wave ~00:39 UK.
+
+## 3 Dec 2026 ~00:36–00:40 UK — Day 5 send wave 2
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 3 Dec 00:36 | L074 Wyoming Interactive | hello@wyoming-interactive.com | SENT |
+| 3 Dec 00:40 | L075 Squiggle Web Design | hello@squigglewebdesign.co.uk | SENT |
+
+Day 5 total **4 / 20**. Next wave ~01:10 UK.
