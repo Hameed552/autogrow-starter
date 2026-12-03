@@ -210,3 +210,9 @@ timestamp_uk,lead_id,company,channel,to_email,variant,subject_or_hook,status,mes
 2026-12-01 21:01,L133,Dynam,gmail_draft,info@dynam.co.uk,A,Overflow builds under your brand — Dynam,DRAFT_READY,r-300048952183852334,heartbeat +3 Inverness,agent
 2026-12-01 21:01,L134,Mearns & Gill,gmail_draft,info@mearns-gill.com,B,Quick one — partner build capacity (Aberdeen),DRAFT_READY,r-7009668444800369906,heartbeat +3,agent
 2026-12-01 21:01,L135,Hampton Agency,gmail_draft,hello@hampton.agency,C,White-label websites when you're slammed,DRAFT_READY,r-2436975765672694242,heartbeat +3,agent
+2026-12-03 00:01,,,,inbox_check,,,,NO_YES,heartbeat catch-up after Dec2 miss; Day5 UK midnight reset,agent
+2026-12-03 00:05,L072,Studio Lutalica,gmail_send,hello@lutalica.studio,A,Overflow builds under your brand — Studio Lutalica,SENT,1a2393440451d89f,Day5 wave1 send 1/2 catch-up,agent
+2026-12-03 00:09,L073,Studio September,gmail_send,hello@studio-september.com,B,Quick one — partner build capacity (Studio September),SENT,1a239387f657ba84,Day5 wave1 send 2/2; next ~00:39,agent
+2026-12-03 00:10,L136,Supasites,gmail_draft,hello@supasites.co.uk,A,Overflow builds under your brand — Supasites,DRAFT_READY,r5224530323212388732,heartbeat +3 Stirling,agent
+2026-12-03 00:10,L137,MadeBrave,gmail_draft,hello@madebrave.com,B,Quick one — partner build capacity (Glasgow),DRAFT_READY,r-4540470349422571332,heartbeat +3,agent
+2026-12-03 00:10,L138,OFF+BRAND,gmail_draft,contact@itsoffbrand.com,C,White-label websites when you're slammed,DRAFT_READY,r1080296726747960353,heartbeat +3,agent

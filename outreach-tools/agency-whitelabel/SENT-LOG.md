@@ -330,3 +330,12 @@ Day 3 total **18 / 20**. Next wave ~05:17 UK (final 2 for day cap).
 | 1 Dec 05:22 | L071 Agency of None | hello@agencyofnone.com | SENT |
 
 Day 3 total **20 / 20** — daily cap reached. Next live sends Day 4 ~00:01 UK.
+
+## 3 Dec 2026 ~00:05–00:09 UK — Day 5 send wave 1 (catch-up after Dec2 miss)
+
+| When (UK) | Lead | To | Result |
+| --- | --- | --- | --- |
+| 3 Dec 00:05 | L072 Studio Lutalica | hello@lutalica.studio | SENT |
+| 3 Dec 00:09 | L073 Studio September | hello@studio-september.com | SENT |
+
+Day 5 total **2 / 20**. Next wave ~00:39 UK.
