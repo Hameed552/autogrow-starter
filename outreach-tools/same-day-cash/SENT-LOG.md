@@ -562,3 +562,12 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 
 **UK Wed 2 Dec day count:** 9/20. Queue ~90. Next: Cherry Nail Box Broxburn.
 
+## Thu 3 Dec 2026 — day reset
+
+| Cherry Nail Box Broxburn | cherrynailbox@gmail.com | 1a23933fbb9fff8f | SENT (D) ~00:01 UTC |
+| Diamond Beauty Bonnyrigg | diamondbeautybonnyrigg@gmail.com | — | SKIP (diamondbeauty.book.app) |
+| Katy Cloud Bakery Borders | katycloudbakery@gmail.com | — | SKIP (closed / relocating out of Borders) |
+| Beautiful Nails Clydebank | im.your.1702@gmail.com | 1a23937ddc926e2f | SENT (A) ~00:06 UTC |
+
+**UK Thu 3 Dec day count:** 2/20. Queue ~86. Next: Stef's Barbers Forfar.
+
