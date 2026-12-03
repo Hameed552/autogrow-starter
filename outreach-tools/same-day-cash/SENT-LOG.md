@@ -577,3 +577,8 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 
 **UK Thu 3 Dec day count:** 4/20. Queue ~83. Next: Royal Nails East Kilbride.
 
+| Royal Nails East Kilbride | royalnailseastkilbride@gmail.com | 1a2396ae308083a0 | SENT (D) ~01:01 UTC |
+| Nail Envy EK | nailenvyek@gmail.com | 1a2396ebe8097c4b | SENT (A) ~01:06 UTC |
+
+**UK Thu 3 Dec day count:** 6/20. Queue ~81. Next: Rebel Rose Nail Artist EK.
+
