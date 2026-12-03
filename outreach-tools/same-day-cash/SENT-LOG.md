@@ -582,3 +582,9 @@ All sent from `hameedabdulhameed42@gmail.com` as threaded reopen emails unless n
 
 **UK Thu 3 Dec day count:** 6/20. Queue ~81. Next: Rebel Rose Nail Artist EK.
 
+| Rebel Rose Nail Artist EK | rebelrosenails@gmail.com | 1a23986294bef9b8 | SENT (B) ~01:31 UTC |
+| The Bakery Artisan Buon Giorno EK | artisanthebakeryltd@gmail.com | — | SKIP (artisanbuongiorno.com) |
+| Nails For You Falkirk | nailsforyoufalkirk@gmail.com | 1a2398a0e5182555 | SENT (C) ~01:36 UTC |
+
+**UK Thu 3 Dec day count:** 8/20. Queue ~78. Next: Hollywood Nails Stirling.
+
