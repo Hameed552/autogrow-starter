@@ -604,3 +604,9 @@ Rules: ≤15/day, ≥5 min, ≤2/cycle; first touch = offer + £199/£499 + PayP
 **UK Thu 3 Dec day count:** 12/15. Queue ~74. Next: Summer Nails Dunfermline.
 **Trial PayPal-first batch:** 4/20. YES 0 · £0 · replies 0.
 
+| Summer Nails Dunfermline | thenailsex@gmail.com | 1a23ad0169d64079 | SENT (conversion+PayPal) ~07:31 UTC |
+| O'Délice Inverness | o.delicefrenchpatisserie@gmail.com | 1a23ad4eb29a99bb | SENT (conversion+PayPal) ~07:36 UTC |
+
+**UK Thu 3 Dec day count:** 14/15. Queue ~72. Next: The Nail Room by Caitlin Inverarnie.
+**Trial PayPal-first batch:** 6/20. YES 0 · £0 · replies 0.
+
