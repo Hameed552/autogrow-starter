@@ -385,3 +385,7 @@ timestamp_utc,business,email,thread_id,message_id,offer,cta,status,notes
 2026-12-04T04:34:50Z,Pagan Plumbers Linlithgow,colinpagan@gmail.com,1a21e360c3dd1be9,1a23f5562b772eb4,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
 2026-12-04T06:00:32Z,FadeZ Barbers Bonnyrigg,fadezbarbersbonnyrigg@gmail.com,1a21da0f7d0279de,1a23fa3da9d0e1f6,£199 deposit / £499 total,PayPal + YES short,sent,6h-check short conversion close
 2026-12-04T06:04:52Z,Sams Barber Shop Bonnyrigg,samfleming29@gmail.com,1a21d9fa38b4e637,1a23fa7d1f17dda1,£199 deposit / £499 total,PayPal + YES short,sent,6h-check short conversion close
+2026-12-04T06:09:29Z,The Dollhouse Linlithgow,thedollhouselinlithgow@gmail.com,1a21da2359d63bde,1a23fac0ddf254ce,£199 deposit / £499 total,PayPal + YES short,sent,90m stacked short conversion close
+2026-12-04T06:13:53Z,FI Hair Linlithgow,fihairlinlithgow@gmail.com,1a21dc007666b5c7,1a23fb013d375f0b,£199 deposit / £499 total,PayPal + YES short,sent,90m stacked short conversion close
+2026-12-04T06:18:15Z,Opal Salon Falkirk,opalsalonfalkirk@gmail.com,1a21dbfb5a7625b3,1a23fb4154f7f958,£199 deposit / £499 total,PayPal + YES short,sent,2h stacked short conversion close
+2026-12-04T06:22:37Z,ZaZa Turkish Barber Dunfermline,zazasturkishbarber@gmail.com,1a21dbfbbd1536eb,1a23fb8142b5b5d3,£199 deposit / £499 total,PayPal + YES short,sent,2h stacked short conversion close
