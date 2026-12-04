@@ -660,3 +660,14 @@ Rules: ≤15/day, ≥5 min, ≤2/cycle; first touch = offer + £199/£499 + PayP
 
 **UK Fri 4 Dec day count:** 12/15. Queue ~53. Next: Angel Nails Spa Cumnock.
 **Trial PayPal-first batch:** 19/20. YES 0 · £0 · replies 0. (copy kill/change next cycle at ~20)
+
+## Fri 4 Dec ~03:00 UTC — COPY CHANGE (variant A → B)
+
+Variant A ("Quick one / shows up on Facebook") hit **19 touches, 0 replies** → killed.
+Variant B ("Locals looking… / website this week?") started — still £199/£499 + PayPal.
+
+| Angel Nails Spa Cumnock | Thanhdanh037@gmail.com | 1a23eff38db426ea | SENT (copy-B+PayPal) ~03:01 UTC |
+| Cafe Willow West Kilbride | cafewillow27@gmail.com | 1a23f0407b0c8e59 | SENT (copy-B+PayPal) ~03:06 UTC |
+
+**UK Fri 4 Dec day count:** 14/15. Queue ~51. Next: Diana's Bakery Cakes Blairgowrie.
+**Trial copy-B batch:** 2/20. YES 0 · £0 · replies 0.
