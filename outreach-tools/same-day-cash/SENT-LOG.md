@@ -638,3 +638,9 @@ Rules: ≤15/day, ≥5 min, ≤2/cycle; first touch = offer + £199/£499 + PayP
 
 **UK Fri 4 Dec day count:** 6/15. Queue ~63. Next: The Woodlands Bakery Biggar.
 **Trial PayPal-first batch:** 13/20. YES 0 · £0 · replies 0.
+
+| The Woodlands Bakery Biggar | thewoodlandsbakery@gmail.com | 1a23eac9a48f7749 | SENT (conversion+PayPal) ~01:31 UTC |
+| Old School Bakery Biggar | oldschoolbakery2019@gmail.com | 1a23eb1917e94fe5 | SENT (conversion+PayPal) ~01:36 UTC |
+
+**UK Fri 4 Dec day count:** 8/15. Queue ~61. Next: The Beach Hut Lossiemouth.
+**Trial PayPal-first batch:** 15/20. YES 0 · £0 · replies 0.
