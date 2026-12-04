@@ -644,3 +644,10 @@ Rules: ≤15/day, ≥5 min, ≤2/cycle; first touch = offer + £199/£499 + PayP
 
 **UK Fri 4 Dec day count:** 8/15. Queue ~61. Next: The Beach Hut Lossiemouth.
 **Trial PayPal-first batch:** 15/20. YES 0 · £0 · replies 0.
+
+| The Beach Hut Lossiemouth | thebeachhutlossie@gmail.com | 1a23ec7ef31b0194 | SENT (conversion+PayPal) ~02:01 UTC |
+| Brown Sugar Cafe Ballater | brownsugarballater@gmail.com | 1a23eccc8601878f | SENT (conversion+PayPal) ~02:06 UTC |
+| Scolty Cafe Banchory | scoltycafe@gmail.com | — | SKIP (duncansofbanchory.co.uk/scolty-coffee-shop) |
+
+**UK Fri 4 Dec day count:** 10/15. Queue ~58. Next: nonadoesnails Moffat.
+**Trial PayPal-first batch:** 17/20. YES 0 · £0 · replies 0.
