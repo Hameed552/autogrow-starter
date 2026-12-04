@@ -632,3 +632,9 @@ Rules: ≤15/day, ≥5 min, ≤2/cycle; first touch = offer + £199/£499 + PayP
 
 **UK Fri 4 Dec day count:** 4/15. Queue ~65. Next: Love To Cake You Stonehaven.
 **Trial PayPal-first batch:** 11/20. YES 0 · £0 · replies 0.
+
+| Love To Cake You Stonehaven | lovetocakeyou@gmail.com | 1a23e9127dbcead1 | SENT (conversion+PayPal) ~01:01 UTC |
+| Ocean Beauty Stonehaven | oceanbeautystonehaven@gmail.com | 1a23e95f5296c13b | SENT (conversion+PayPal) ~01:06 UTC |
+
+**UK Fri 4 Dec day count:** 6/15. Queue ~63. Next: The Woodlands Bakery Biggar.
+**Trial PayPal-first batch:** 13/20. YES 0 · £0 · replies 0.
