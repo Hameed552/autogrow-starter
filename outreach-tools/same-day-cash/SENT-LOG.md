@@ -624,3 +624,11 @@ Rules: ≤15/day, ≥5 min, ≤2/cycle; first touch = offer + £199/£499 + PayP
 
 **UK Fri 4 Dec day count:** 2/15. Queue ~69. Next: Coastal Cakery Co Stranraer.
 **Trial PayPal-first batch:** 9/20. YES 0 · £0 · replies 0.
+
+| Fyne Nail Care Cowal | fynenailcare@gmail.com | — | SKIP (finefeelingfeet.co.uk + SumUp bookings) |
+| The Beauty Bar Thurso/Wick | blackthornbeautyco@gmail.com | — | SKIP (thebeautybar-wick.book.app) |
+| Coastal Cakery Co Stranraer | coastalcakeryco@gmail.com | 1a23e7598278aa6c | SENT (conversion+PayPal) ~00:31 UTC |
+| Hair & Nail Room Shetland | ldrobertson2016@gmail.com | 1a23e7a69652c162 | SENT (conversion+PayPal) ~00:36 UTC |
+
+**UK Fri 4 Dec day count:** 4/15. Queue ~65. Next: Love To Cake You Stonehaven.
+**Trial PayPal-first batch:** 11/20. YES 0 · £0 · replies 0.
