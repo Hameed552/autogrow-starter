@@ -651,3 +651,12 @@ Rules: ≤15/day, ≥5 min, ≤2/cycle; first touch = offer + £199/£499 + PayP
 
 **UK Fri 4 Dec day count:** 10/15. Queue ~58. Next: nonadoesnails Moffat.
 **Trial PayPal-first batch:** 17/20. YES 0 · £0 · replies 0.
+
+| nonadoesnails Moffat | nonadoesnails@gmail.com | — | SKIP (nonadoesnails.book.app) |
+| Nailsa Beauty Studio Campbeltown | nailsayuill24@gmail.com | — | SKIP (nailsa.co.uk) |
+| The Nails Corner Leven | andreea.barbuceanu3@gmail.com | — | SKIP (andreeanails.co.uk) |
+| Elccino Cappuccino Irvine | elccinocappuccino@gmail.com | 1a23ee4f0d48f5d1 | SENT (conversion+PayPal) ~02:32 UTC |
+| C&C Bakery Ayrshire | pastrycraft2025@gmail.com | 1a23ee9bb4dea802 | SENT (conversion+PayPal) ~02:37 UTC |
+
+**UK Fri 4 Dec day count:** 12/15. Queue ~53. Next: Angel Nails Spa Cumnock.
+**Trial PayPal-first batch:** 19/20. YES 0 · £0 · replies 0. (copy kill/change next cycle at ~20)
