@@ -671,3 +671,9 @@ Variant B ("Locals looking… / website this week?") started — still £199/£4
 
 **UK Fri 4 Dec day count:** 14/15. Queue ~51. Next: Diana's Bakery Cakes Blairgowrie.
 **Trial copy-B batch:** 2/20. YES 0 · £0 · replies 0.
+
+| Diana's Bakery Cakes Blairgowrie | dianaiuliana020@gmail.com | 1a23f1a8094ce4df | SENT (copy-B+PayPal) ~03:31 UTC |
+
+**UK Fri 4 Dec day CAP HIT 15/15** — reply-watch only until Sat 00:00 UTC.
+**Queue:** ~50. Next: Crieff Nail.
+**Trial copy-B batch:** 3/20. YES 0 · £0 · replies 0.
