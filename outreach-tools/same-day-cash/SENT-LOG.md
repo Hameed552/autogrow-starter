@@ -616,3 +616,11 @@ Rules: ≤15/day, ≥5 min, ≤2/cycle; first touch = offer + £199/£499 + PayP
 **Queue:** ~71. Next: Jools Hair And Nails Dumfries.
 **Trial PayPal-first batch:** 7/20. YES 0 · £0 · replies 0.
 
+
+## Fri 4 Dec 2026 — day reset (~00:00 UTC)
+
+| Jools Hair And Nails Dumfries | joobjoob30@gmail.com | 1a23e5add651f96c | SENT (conversion+PayPal) ~00:01 UTC |
+| Gala Nails by Helen | galanailsbyhelen@gmail.com | 1a23e5fafccc3dfb | SENT (conversion+PayPal) ~00:06 UTC |
+
+**UK Fri 4 Dec day count:** 2/15. Queue ~69. Next: Coastal Cakery Co Stranraer.
+**Trial PayPal-first batch:** 9/20. YES 0 · £0 · replies 0.
