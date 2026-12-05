@@ -258,3 +258,4 @@ timestamp_utc,date_toronto,channel,town,target_name,action,direction,copy_varian
 2026-12-05T12:05Z,2h-watch,stacked-noop,mins0.7,0YES,0GBP
 2026-12-05T12:06Z,6h-check,stacked-noop,mins1.2,0YES,0GBP
 2026-12-05T13:35Z,90m-cadence,inbox0,ApplesJam+WorldClass,0YES,0GBP
+2026-12-05T14:00Z,2h-watch,stacked-noop,mins25.4,0YES,0GBP
