@@ -256,3 +256,4 @@ timestamp_utc,date_toronto,channel,town,target_name,action,direction,copy_varian
 2026-12-05T10:30Z,90m-cadence,stacked-noop,mins22.8,0YES,0GBP
 2026-12-05T12:05Z,90m-cadence,inbox0,AbbeyBridge+Blendz,0YES,0GBP
 2026-12-05T12:05Z,2h-watch,stacked-noop,mins0.7,0YES,0GBP
+2026-12-05T12:06Z,6h-check,stacked-noop,mins1.2,0YES,0GBP
