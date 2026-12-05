@@ -1,0 +1,461 @@
+timestamp_utc,business,email,thread_id,message_id,offer,cta,status,notes
+2026-11-28T22:00:00Z,Gyromania,gyromania.glasgow@gmail.com,1a17858a06218103,1a2242bcbceb6e04,website_199_499,reply_YES,sent,Warm thread close; no Sunnyside
+2026-11-28T22:04:00Z,Élan,elanglasgow1@gmail.com,1a177efe1818ef2c,1a2242fd2fb26de8,website_199_499,reply_YES,sent,Warm thread close
+2026-11-28T22:08:00Z,Asian Hair Salon,asianhairsalonedinburgh@gmail.com,1a177edd10182a3c,1a224334b7c9347c,website_199_499,reply_YES,sent,Warm thread close
+2026-11-28T22:12:00Z,meh. coffee,hello@mehcoffee.co.uk,1a1777cf31c0a922,1a22436b40843ed9,website_199_499,reply_YES,sent,Warm thread close
+2026-11-28T22:15:00Z,Hair Avenue 22,avenue.22@hotmail.com,1a1793adf5e3b1e1,1a2243a22b8932a0,website_199_499,reply_OUI,sent,French warm thread close
+2026-11-28T22:28:00Z,Gyromania,gyromania.glasgow@gmail.com,1a17858a06218103,1a224466f6bf0e5c,website_199_499,paypal_link,sent,PayPal £199 embedded
+2026-11-28T22:32:00Z,Élan,elanglasgow1@gmail.com,1a177efe1818ef2c,1a2244a2d57fa3c8,website_199_499,paypal_link,sent,PayPal £199 embedded
+2026-11-28T22:36:00Z,Aberdeen Emergency Plumbers,aberdeenep1@hotmail.com,1a182a6321c2bb45,1a2244de47ccc60b,website_199_499,paypal_link,sent,PayPal £199 embedded
+2026-11-28T22:40:00Z,JH Plastering,plastering.jh@gmail.com,1a1837a5469d39c0,1a22451993ba1ad9,website_199_499,paypal_link,sent,PayPal £199 embedded
+2026-11-28T22:44:00Z,Killner Gardening,dean.killner@gmail.com,1a186edf2b28df99,1a2245552431332e,website_199_499,paypal_link,sent,PayPal £199 embedded
+2026-11-28T22:49:00Z,Asian Hair Salon,asianhairsalonedinburgh@gmail.com,1a177edd10182a3c,1a224590a112bac4,website_199_499,paypal_link,sent,PayPal £199 embedded
+2026-11-28T22:53:00Z,Northern Painters,northern.paintersps@gmail.com,1a1837953a77b339,1a2245cbdee07cb2,website_199_499,paypal_link,sent,PayPal £199 embedded
+2026-11-28T22:54:00Z,Smart Movers and Removers,smartmoversandremovers@gmail.com,1a186ef346c3a19a,1a2245e17232c9d7,website_199_499,paypal_link,sent,PayPal £199 embedded
+2026-11-28T22:55:00Z,meh. coffee,hello@mehcoffee.co.uk,1a1777cf31c0a922,1a2245f13aa73efd,website_199_499,paypal_link,sent,PayPal £199 embedded
+2026-11-28T22:55:00Z,Hair Avenue 22,avenue.22@hotmail.com,1a1793adf5e3b1e1,1a2245f291bafff4,website_199_499,paypal_link,sent,PayPal £199 FR
+2026-11-28T23:00:00Z,Hombres,hombresedinburgh@gmail.com,1a21d37b65384f63,1a2246312cbf7860,website_199_499,paypal_link,sent,PayPal £199 warm follow-up
+2026-11-28T23:05:00Z,Pretty Paws,prettypawsmobileboutique@gmail.com,1a21d351394d875a,1a22466f18519919,website_199_499,paypal_link,sent,PayPal £199 warm follow-up
+2026-11-28T23:09:00Z,The Wee Coffee Box,info.theweecoffeebox@gmail.com,1a21d33da121b516,1a2246ad0b4aec4c,website_199_499,paypal_link,sent,PayPal £199 warm follow-up
+2026-11-28T23:14:00Z,Bare Beauty,barebeautyleith@gmail.com,1a21d33e241d3fa6,1a2246eb3fd0fafc,website_199_499,paypal_link,sent,PayPal £199 warm follow-up
+2026-11-29T00:01:00Z,Stockbridge Plumbing,john.selcraig@btinternet.com,1a21d350b0cc839f,1a2249a8b4b1671e,website_199_499,paypal_link,sent,PayPal £199 cadence wake
+2026-11-29T00:05:00Z,Cascal Hair Studio,cass.cascal@aol.com,1a21d35021f86846,1a2249e865c7d8db,website_199_499,paypal_link,sent,PayPal £199 cadence wake
+2026-11-29T00:10:00Z,Bijou Hair,info@bijou-hair.co.uk,1a21d33fd0c3cf18,1a224a26ceb57669,website_199_499,paypal_link,sent,PayPal £199 cadence wake
+2026-11-29T00:10:00Z,The Sly Fox,slyfoxfood@gmail.com,1a21d3733458ca4e,1a224a3718fbc2e5,website_199_499,paypal_link,sent,PayPal £199 6h expand
+2026-11-29T00:15:00Z,Harrison Motors,Harrisonmotors1984@gmail.com,1a21d33f5e002548,1a224a7571605bfe,website_199_499,paypal_link,sent,PayPal £199 6h expand; not Sunnyside
+2026-11-29T00:20:00Z,Claremont Motors,info@edinburghhondaspecialists.co.uk,1a21d33ec84050de,1a224abb598646fb,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-29T00:25:00Z,LMQ Hair and Beauty,info@lmqhairandbeauty.com,1a1777e525d7a2cf,1a224af94e15afe4,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-29T00:25:00Z,ColorDash Nails,colordashnails@gmail.com,1a14a433d888346b,1a224b083b30a002,website_199_499,paypal_link,sent,PayPal £199 parent-silent wake
+2026-11-29T00:29:00Z,Bayswater Nails,bayswaternails@gmail.com,1a14a4346c7521f0,1a224b491e9ae549,website_199_499,paypal_link,sent,PayPal £199 parent-silent wake
+2026-11-29T01:30:00Z,Trim Bin Barbers,trimbin@gmail.com,1a14a434fadac1b6,1a224ecceddbd673,website_199_499,paypal_link,sent,PayPal £199 cadence
+2026-11-29T01:35:00Z,Karizma Barbers,karizmabuckley@gmail.com,1a14a4355a05c718,1a224f0c2716c188,website_199_499,paypal_link,sent,PayPal £199 cadence
+2026-11-29T01:40:00Z,Crimson 8,crimson8stansted@gmail.com,1a14a43626a47ad5,1a224f4ac90e50c6,website_199_499,paypal_link,sent,PayPal £199 cadence
+2026-11-29T02:00:00Z,Bonheur Nails,bonheurspa7810@gmail.com,1a14a34ceee9b41d,1a225085a0787821,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-29T02:05:00Z,Twins Barbershop,twins.barbershop809@gmail.com,1a14a3506da99ab0,1a2250c485942066,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-29T03:00:00Z,Spa Nails,spanails4128@gmail.com,1a14a34e2aefb693,1a2253f814c2b054,website_199_499,paypal_link,sent,PayPal £199 cadence
+2026-11-29T03:05:00Z,Leith Domestics,williamwallace@leithdomestics.co.uk,1a107387c144f16e,1a225436c2374e7d,website_199_499,paypal_link,sent,PayPal £199 cadence
+2026-11-29T03:10:00Z,Fraoch House,matthew@fraochhouse.co.uk,1a10738703789ef2,1a22547598506006,website_199_499,paypal_link,sent,PayPal £199 cadence
+2026-11-29T04:00:00Z,Plus 48 Tattoo,plus48tattoo@gmail.com,1a107272f95df4bf,1a2257735be6448e,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-29T04:05:00Z,Lynda Miller Hair,lyndamillerhair@gmail.com,1a10c9f2edb5b16c,1a2257b5b0525ead,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-29T04:30:00Z,Gadget Technician,gadgettechnician@hotmail.com,1a10c9f367ab854f,1a22591e93d106f0,website_199_499,paypal_link,sent,PayPal £199 cadence
+2026-11-29T04:35:00Z,VIP Nails 2,vipnailsbonham@gmail.com,1a14a34fdbb3caad,1a22595db7c8e0cd,website_199_499,paypal_link,sent,PayPal £199 cadence
+2026-11-29T04:40:00Z,Mighty Barbers,mightybarbers@hotmail.co.uk,1a10c9f25b5024a2,1a22599c537d63e7,website_199_499,paypal_link,sent,PayPal £199 cadence
+2026-11-29T06:00:00Z,Conifers Guest House,stay@conifersguesthouse.co.uk,1a10c9f04587e017,1a225e47290ee5d9,website_199_499,paypal_link,sent,PayPal £199 6h stacked
+2026-11-29T06:05:00Z,Eastern Spices,easternspices@hotmail.co.uk,1a1076973fd43d9f,1a225e861a78b413,website_199_499,paypal_link,sent,PayPal £199 6h stacked
+2026-11-29T06:10:00Z,More and Company,office@moreandcompany.com,1a17ca4bfb5b705f,1a225ec69ab307d4,website_199_499,paypal_link,sent,PayPal £199 6h stacked
+2026-11-29T06:15:00Z,City Road Garage,enquiries@cityroadgarage.co.uk,1a17ca32c0d1f3c0,1a225f174263bf3d,website_199_499,paypal_link,sent,PayPal £199 stacked cadence
+2026-11-29T06:20:00Z,Kruisweg 51,kruisweg51haarlem@gmail.com,1a13c0d872ddcae0,1a225f5d798e02b8,website_199_499,paypal_link,sent,PayPal £199 NL stacked cadence
+2026-11-29T06:22:00Z,Eskquire Barbers,eskquirebarbers@gmail.com,1a21e52620d71023,1a225f8e034472fd,website_199_499,paypal_link,sent,PayPal £199 2h stacked
+2026-11-29T06:27:00Z,Salon 36,onlysalon36@gmail.com,1a21e5259ce11083,1a225fd50aac684e,website_199_499,paypal_link,sent,PayPal £199 2h stacked
+2026-11-29T07:21:52Z,Hair By Cheryl,hairbycheryl24@gmail.com,1a21e36048b45805,1a2262e83db2e83e,website_199_499,paypal_link,sent,PayPal £199 UK morning cool-down lift
+2026-11-29T07:26:14Z,Loons and Legends,loonsandlegends@gmail.com,1a21e35e17f11014,1a2263283db38172,website_199_499,paypal_link,sent,PayPal £199 UK morning cool-down lift
+2026-11-29T07:30:31Z,Breakout Cafe,breakout.balerno@gmail.com,1a21e35bb915263a,1a226366fe8b8465,website_199_499,paypal_link,sent,PayPal £199 UK morning cool-down lift
+2026-11-29T07:32:30Z,Happy Nails Glasgow,happynailsglasgow@gmail.com,1a2219eae2fa26f1,1a22637f78fc5320,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T07:37:00Z,Queen Nails Edinburgh,queennails.edinburgh@gmail.com,1a2219ea9032137b,1a2263c465c575b2,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T07:41:30Z,Sky Nails Dundee,skynails0826@gmail.com,1a2219ea22298eab,1a226402f3b4c316,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T08:00:45Z,Angel Nail Spa,angelnailspadukestreet@gmail.com,1a2219eadc231d89,1a22652059966d7b,website_199_499,paypal_link,sent,PayPal £199 2h reply watch
+2026-11-29T08:05:00Z,Morris Park Nails,morrisnails24@gmail.com,1a2219ea4c0716e5,1a22655f31027698,website_199_499,paypal_link,sent,PayPal £199 2h reply watch
+2026-11-29T08:09:30Z,J&J Nail Spa Alloa,jjnailalloa@gmail.com,1a2219e9b2354923,1a2265a3570402bb,website_199_499,paypal_link,sent,PayPal £199 2h reply watch
+2026-11-29T09:00:50Z,Master Fade Barbers,masterfadebarbers22@gmail.com,1a22184ac6502dce,1a22688f0ee41a78,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T09:05:20Z,Harbour Nails Oban,harbournailspa@gmail.com,1a2218468e226147,1a2268ce91767774,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T09:09:50Z,Hair by Laura Campbell,hairbylaurcampbell@gmail.com,1a22184f95848ea3,1a22690d9713333c,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T10:00:50Z,Embellish Nails,embellishnailsandbeautyy@gmail.com,1a221846c5450119,1a226bfcb7b8b84d,website_199_499,paypal_link,sent,PayPal £199 2h reply watch
+2026-11-29T10:05:20Z,Side-shed Barbers,sideshedbarbers@gmail.com,1a22183a54423ecc,1a226c3aa4d6ab2d,website_199_499,paypal_link,sent,PayPal £199 2h reply watch
+2026-11-29T10:09:50Z,Nail Factory Dingwall,nailfactory.highland@gmail.com,1a22184b1e99d261,1a226c7a94adee84,website_199_499,paypal_link,sent,PayPal £199 2h reply watch
+2026-11-29T10:30:40Z,Apples for Jam,applesforjam14@gmail.com,1a22184d9412eb69,1a226db23bcfc975,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T10:35:10Z,Hollywood Nails Whitburn,whitburnails@gmail.com,1a22184ab2c88da1,1a226df06b29c255,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T10:39:40Z,Home Baking St Andrews,margrace2716@gmail.com,1a221847378db960,1a226e2ef81237ab,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T12:00:50Z,Braids by Cathy,riria562002@gmail.com,1a22183a0cb76578,1a2272dc4ad81bce,website_199_499,paypal_link,sent,PayPal £199 2h reply watch
+2026-11-29T12:05:20Z,JXT Studio Muirhead,jentagx@gmail.com,1a221839988074d7,1a22731acf0077ab,website_199_499,paypal_link,sent,PayPal £199 2h reply watch
+2026-11-29T12:09:50Z,Home Bakery Perth,homebakeryperth@gmail.com,1a2219e9e6a11dcf,1a2273598147067d,website_199_499,paypal_link,sent,PayPal £199 2h reply watch
+2026-11-29T12:10:40Z,Hollywood Nails Kilmarnock,sk.eyebrownails@gmail.com,1a2219eb3b13ed28,1a22736da4cf518b,website_199_499,paypal_link,sent,PayPal £199 90m stacked
+2026-11-29T12:15:10Z,Fairy Nails Fort William,szpetra0917@gmail.com,1a2218392681d59d,1a2273abd028c769,website_199_499,paypal_link,sent,PayPal £199 90m stacked
+2026-11-29T12:19:40Z,Sky Nails Kirkcaldy,ptuan2526@gmail.com,1a22183846d67902,1a2273ea14f6a9e9,website_199_499,paypal_link,sent,PayPal £199 90m stacked
+2026-11-29T12:20:20Z,Queens Beauty Dunfermline,queensbeautyandnails@gmail.com,1a22183813bcb3bf,1a2273f716a7a3bb,website_199_499,paypal_link,sent,PayPal £199 6h stacked
+2026-11-29T12:24:50Z,L Nails Spa Perth,lnailsperth.uk@gmail.com,1a221837b1e1901c,1a22743541f5233c,website_199_499,paypal_link,sent,PayPal £199 6h stacked
+2026-11-29T12:29:20Z,Luxury Nails Paisley,kariktran142@gmail.com,1a221821b21a38a4,1a2274736417ecd6,website_199_499,paypal_link,sent,PayPal £199 6h stacked
+2026-11-29T13:30:40Z,Sky Nails Stenhousemuir,Skynails.stenhousemuir@gmail.com,1a2218377a18ffe3,1a2277fde35d0d5d,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T13:35:10Z,AI Beauty Dingwall,rachael.prasher46@gmail.com,1a2272d947bc13b6,1a22783c339fc360,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T13:39:40Z,Royal Nails Spa Carnoustie,thiep3010@gmail.com,1a226f6f4f362dac,1a22787a52f40552,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T14:00:40Z,Molly's Claws,mollysclawss@gmail.com,1a226528c3aff7d7,1a2279b5ecdac5db,website_199_499,paypal_link,sent,PayPal £199 2h reply watch
+2026-11-29T14:05:10Z,Wee Crook Cafe,thetweedpantry@gmail.com,1a22689257f0978c,1a2279f4614a9843,website_199_499,paypal_link,sent,PayPal £199 2h reply watch
+2026-11-29T14:09:40Z,chance and tommy's,hello@chanceandtommys.com,1a21d4c6ef2eea01,1a227a332f6e68c7,website_199_499,paypal_link,sent,PayPal £199 2h reply watch
+2026-11-29T15:01:20Z,KoKo Nails East Kilbride,kokonails.sapa.ek.uk@gmail.com,1a221821383858f8,1a227d2f44673493,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T15:05:50Z,Fashion Nails Paisley,Fashionnailspaisley@gmail.com,1a221820abc0c0a2,1a227d6e0f9c8009,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T15:10:20Z,Issah Barbering Paisley,issahgroupofcomanyltd@gmail.com,1a22182044d39afd,1a227dace28f0e57,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T16:01:20Z,USA Nails Kilmarnock,tinhyeudanghien@gmail.com,1a22181fdead4014,1a22809e6c3c5915,website_199_499,paypal_link,sent,PayPal £199 2h reply watch
+2026-11-29T16:06:00Z,Nails By Sis Musselburgh,Ssiska.s.p@gmail.com,1a22181f565a12b5,1a2280e8c525b5d1,website_199_499,paypal_link,sent,PayPal £199 2h reply watch
+2026-11-29T16:11:00Z,Five Star Nails Bathgate,linhvannguyen1010@gmail.com,1a22181ee0e2239c,1a2281348c9893ce,website_199_499,paypal_link,sent,PayPal £199 2h reply watch
+2026-11-29T16:31:20Z,Diamond Nails Shettleston,henrytinhdang@gmail.com,1a22181e4c423993,1a2282588c00b55f,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T16:36:00Z,Ash Nails Brow Bar,ashnailsbrow@gmail.com,1a2216438dff8438,1a2282a38b01db1d,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T16:41:00Z,Ayr Nails Spa,ayrnailspa@gmail.com,1a22164228ebd47d,1a2282eebbfc69dd,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T18:00:50Z,Five Star Nails Cumbernauld,mrtran808@gmail.com,1a2216430ce8ba2a,1a2287741441df0f,website_199_499,paypal_link,sent,PayPal £199 2h reply watch
+2026-11-29T18:05:20Z,Nail Nook by Jill,thenailnookbyjill@gmail.com,1a221642ac28ff92,1a2287b263643885,website_199_499,paypal_link,sent,PayPal £199 2h reply watch
+2026-11-29T18:09:50Z,Connect Barber Studio,connectbarberstudio@gmail.com,1a221641d45e34d8,1a2287f1390537dc,website_199_499,paypal_link,sent,PayPal £199 2h reply watch
+2026-11-29T18:09:50Z,Johnstone Nails,maithinguyen9086@gmail.com,1a2216417557b5d0,1a2287f9c0ebc102,website_199_499,paypal_link,sent,PayPal £199 90m stacked
+2026-11-29T18:14:20Z,Lux Nails Colinton,huongnguyenngoc2007@gmail.com,1a2216411f892301,1a228838165b9037,website_199_499,paypal_link,sent,PayPal £199 90m stacked
+2026-11-29T18:18:50Z,Forest Kitchen Cafe,forestkitchenandcafe@gmail.com,1a22146bd99fc712,1a228876e460f64b,website_199_499,paypal_link,sent,PayPal £199 90m stacked
+2026-11-29T18:22:30Z,Hollywood Nails Hamilton,khanhlinh2013linh@gmail.com,1a22146b5e9937ab,1a2288b019b85b39,website_199_499,paypal_link,sent,PayPal £199 6h stacked
+2026-11-29T18:26:50Z,Kilmarnock Nails Spa,kilmarnocknailsspa@gmail.com,1a22146ad194c8ba,1a2288ee750b6757,website_199_499,paypal_link,sent,PayPal £199 6h stacked
+2026-11-29T18:31:10Z,SixNine Nails Glasgow,sixninenails@gmail.com,1a22146a5f97fba0,1a22892e48b0c63d,website_199_499,paypal_link,sent,PayPal £199 6h stacked
+2026-11-29T19:31:00Z,Green Bite Cafe,greenbitecafe@gmail.com,1a22146a3a32b71a,1a228c9ca8073182,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T19:35:20Z,Glasgow Grooming Co,glasgowgrooming@gmail.com,1a2214696c8abe57,1a228cdc47bfeb61,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T19:39:40Z,Hollywood Nails Shawlands,eyebrownailsshawland@gmail.com,1a2214691d9ea4aa,1a228d1b7a5af997,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T20:01:00Z,Marmaris Turkish Barber,kqrkmaz93@gmail.com,1a226c047c493b6c,1a228e522ead2b05,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-29T20:05:20Z,Rays Barber Shawlands,raymondsimons67@gmail.com,1a21f19a39788869,1a228e906cea7979,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-29T20:09:40Z,Crown Nails Musselburgh,william21520@gmail.com,1a22128828688c5f,1a228ecf26b2b8a1,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-29T21:01:00Z,Haddington Nails Spa,nailsspahaddington@gmail.com,1a221287b901d083,1a2291bf9d11a3ca,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T21:05:20Z,Glamour Grace Hamilton,sleepingunderthestars88@gmail.com,1a2212845009a91c,1a2291fdb60d54ab,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T21:09:40Z,London Nails Leith,hoanganh19960526@gmail.com,1a221283eaca7cf5,1a22923c021bef0f,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T22:01:00Z,Beautybykara Paisley,karaenglish19@gmail.com,1a2212838e5390bd,1a229531a26d8aac,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-29T22:05:20Z,bo.na.studio Paisley,bostudionails@gmail.com,1a2212830f44e095,1a22956ffd99c342,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-29T22:09:40Z,Magna Cuts Paisley,magnacutsbarbershop@gmail.com,1a22128288d7f456,1a2295af6cd0a1be,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-29T22:31:00Z,Sky Nails Livingston,vvl01021999@gmail.com,1a2210b1cb635b23,1a2296e3f8f44107,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T22:35:20Z,Ellie Jones Beauty Aberdeen,info.nbel@gmail.com,1a2210b16b172357,1a229722311d27ba,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-29T22:39:40Z,AB Nails Aberdeen,felixdinh58@gmail.com,1a2210b0e30ccd25,1a22976025f88b3e,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T00:01:00Z,Sky Nails Elgin,skynailsandspa10@gmail.com,1a2210b083fdd685,1a229c0d43b3a992,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T00:05:20Z,Royal Nails Troon,manhhung02all@gmail.com,1a2210b01a976a4c,1a229c4bffa5b836,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T00:09:40Z,Ruby Nail Bar Morningside,rubynailmorningside@gmail.com,1a2210afa3e85324,1a229c8a2a952dda,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T00:14:20Z,Floral Nails Morningside,thefloralnails229@gmail.com,1a2210af419d9842,1a229cd42346ae22,website_199_499,paypal_link,sent,PayPal £199 2h stacked
+2026-11-30T00:18:40Z,Visualize Male Salon,kevingibb2468@gmail.com,1a220ee08abe2858,1a229d133ce38a33,website_199_499,paypal_link,sent,PayPal £199 2h stacked
+2026-11-30T00:23:00Z,K1 Barbershop Clydebank,k1barbershop26@gmail.com,1a220edc375113d6,1a229d516111de6f,website_199_499,paypal_link,sent,PayPal £199 2h stacked
+2026-11-30T00:27:50Z,Tickled Trout Cafe,tickledtroutcafe@gmail.com,1a220edbb4bdcaf8,1a229d99581e247b,website_199_499,paypal_link,sent,PayPal £199 6h stacked
+2026-11-30T00:32:10Z,Scone Barber Perth,ahmadyahmad194@gmail.com,1a220edb38f0781c,1a229ddb34a8e87b,website_199_499,paypal_link,sent,PayPal £199 6h stacked
+2026-11-30T00:36:30Z,Nail Lash Lounge Perth,nailandlashloungeperth@gmail.com,1a220eda991e2cae,1a229e19be2fbaab,website_199_499,paypal_link,sent,PayPal £199 6h stacked
+2026-11-30T01:35:00Z,Dream Nails Perth,emmadaunguyen18@gmail.com,1a220eda12b3bca0,1a22a16b8bd809b6,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T01:39:20Z,Kelso Nails Spa,kelsonailsalon@gmail.com,1a220d0e331b01cf,1a22a1aac69fb084,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T01:43:40Z,Nail Queen Kelso,diamondbeautykelso@gmail.com,1a220d0db6d2a6f9,1a22a1e966f76e9c,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T02:01:00Z,Ardrossan Nails Spa,giuseanhnguyen2410@gmail.com,1a220d0d441a8a54,1a22a2eabff67a8a,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T02:05:20Z,Fancy Nails Irvine,caubemuadonguk@gmail.com,1a220d0cd6ab530b,1a22a32b3d9ede44,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T02:09:40Z,Kerry the Barber Inverurie,kerry.mantra@gmail.com,1a220d0c8439602d,1a22a36abde481d7,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T03:02:00Z,Chezs Nailz Inverurie,chezsnails@gmail.com,1a220d0bed648da4,1a22a66999b0811a,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T03:06:20Z,Royal Nails Uddingston,royalnailsspauddingston@gmail.com,1a220d0b999844bc,1a22a6a8741d1d24,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T03:10:40Z,Salon Collective Greenock,thesaloncollectiveno12@gmail.com,1a220b36f94664e3,1a22a6e86a278fdf,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T04:01:00Z,Elegant Nails Motherwell,elegantnailsmotherwell@gmail.com,1a220b334b090639,1a22a9cdf117c8a8,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T04:05:20Z,Abbys Beauty Co Dumfries,abbylarissapiabeauty@gmail.com,1a220b32ca8d1778,1a22aa0f1c68b64a,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T04:09:40Z,Scarra Beauty Connel,racheldrazdoviene@gmail.com,1a220b3272c11e54,1a22aa4e2d5f8796,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T04:31:00Z,Beauty Unleashed Barrhead,beautyunleashedbycaitlin@gmail.com,1a220b3220b82b3f,1a22ab816ecbc825,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T04:35:20Z,Lilys Nail Bar Cardonald,lilysnail.glasgow@gmail.com,1a220b31defab820,1a22abc0330d7022,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T04:39:40Z,Barber Ozzy Banff,barberozzybanff@gmail.com,1a2209681c21a9b2,1a22abff093e542b,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T06:03:00Z,Peterhead Nails Spa,peterheadnailspa@gmail.com,1a220967bb8ef1e4,1a22b0bf18cb5a0d,website_199_499,paypal_link,sent,PayPal £199 6h check
+2026-11-30T06:07:20Z,Nails by J Elgin,nailsbyjessieann@gmail.com,1a22096753e98258,1a22b0fdcfcc5011,website_199_499,paypal_link,sent,PayPal £199 6h check
+2026-11-30T06:11:40Z,Websters Bakery Fraserburgh,webstersbakery@gmail.com,1a220966eb719d96,1a22b13d639f1d77,website_199_499,paypal_link,sent,PayPal £199 6h check
+2026-11-30T06:16:40Z,Ali Barber Stirling,barberali911@gmail.com,1a220966b6f1d06a,1a22b191499e5b11,website_199_499,paypal_link,sent,PayPal £199 90m stacked
+2026-11-30T06:21:00Z,Stirling Nail Art,stirlingnailart@gmail.com,1a2209665f997994,1a22b1d27d31825a,website_199_499,paypal_link,sent,PayPal £199 90m stacked
+2026-11-30T06:25:20Z,Katie Nails Stirling,katienails.stirling@gmail.com,1a2209660fd0b7ae,1a22b212ff97ed9c,website_199_499,paypal_link,sent,PayPal £199 90m stacked
+2026-11-30T06:30:20Z,Callander Nail Spa,callandernailspa@gmail.com,1a220965a9d8a308,1a22b25c8c14906b,website_199_499,paypal_link,sent,PayPal £199 2h stacked
+2026-11-30T06:34:40Z,Mass Barber Ferry Road,massbarbersedin@gmail.com,1a22079f25a051c0,1a22b29c9e41d31c,website_199_499,paypal_link,sent,PayPal £199 2h stacked
+2026-11-30T06:39:00Z,Barber Road Edinburgh,barberroadmanagement@gmail.com,1a22079ee5e3987e,1a22b2dc0c8ea3b0,website_199_499,paypal_link,sent,PayPal £199 2h stacked
+2026-11-30T07:35:00Z,Haus of Skill Barbers,angelaskilling@gmail.com,1a22079eb6f44ae8,1a22b601b703a83f,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T07:39:20Z,TT Nails Ayr,ttnailinayr@gmail.com,1a22079e50ffabbb,1a22b640ba230902,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T07:43:40Z,BeGlamorous Kilsyth,beglamorousnailsbeauty@gmail.com,1a22079de698ce64,1a22b68192fe444f,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T08:01:00Z,Bathgate Nails Spa,bathgatenailsspa@gmail.com,1a22079db24676c8,1a22b784a5b54e69,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T08:05:20Z,NailArt Studio Rutherglen,nailartstudiorutherglen@gmail.com,1a22079d552a99aa,1a22b7c3944d2c6b,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T08:09:40Z,Nails by Len Keith,nailsbylen72@gmail.com,1a2205c9a6532e9f,1a22b802267a5ae4,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T09:01:20Z,ZZY Brow Nails Denny,zzybrowandnails@gmail.com,1a22a9c93cdfcf86,1a22bafffcc6f17e,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T09:05:40Z,USA Nails Spa St Andrews,manhduc200299@gmail.com,1a22a6631ddce429,1a22bb3ea127d6ca,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T09:09:55Z,Luxe Nail Studio Port Glasgow,longbangnguyen010588@gmail.com,1a22a2f9ac01c1b2,1a22bb7d8be5b264,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T10:01:00Z,GlamByGgi Falkirk,glambyggi@gmail.com,1a229f8350e1d638,1a22be63a5472d4c,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T10:05:20Z,Angel Nails Spa Coatbridge,angelnailscoatbridge@gmail.com,1a229c16da489320,1a22bea2d86f660b,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T10:09:40Z,Hollywood Nails Kilmarnock,sk.hollywoodnails@gmail.com,1a2219eb3b13ed28,1a22bee194045361,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T10:31:00Z,Sugar Rush Cafe Cumbernauld,sugarrushcafe0@gmail.com,1a22aa079cda6dfe,1a22c0267d667af5,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T10:35:20Z,MK Beauty Dumfries,monicabarbour890@gmail.com,1a22abc1d66c7024,1a22c065f7c3217c,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T10:39:40Z,The Hame Bakery Peterhead,thehamebakery@gmail.com,1a22a850ecba88e0,1a22c0a4baa07f4b,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T10:46:39Z,The Hame Bakery Peterhead,thehamebakery@gmail.com,1a22a850ecba88e0,1a22c108e4fe8a41,website_199_499,stop,replied_no,Prospect replied No sorry — stop contact
+2026-11-30T12:01:00Z,MK Nailland Elgin,mknailland.elgin@gmail.com,1a22a6a2b68b7df3,1a22c540b85abe11,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T12:05:20Z,Sunflower Home Bakery,sunflower.homebakery23@gmail.com,1a22a4e2c7ceb918,1a22c57f9c580b87,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T12:09:40Z,Posh Barber Ayr,poshbarberayr@gmail.com,1a22a337defe97e9,1a22c5bea0ce5e15,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T12:15:00Z,Culloden Sourdough Inverness,cullodensourdough@gmail.com,1a22a17b039aae90,1a22c60c0cfde74d,website_199_499,paypal_link,sent,PayPal £199 6h check
+2026-11-30T12:19:20Z,Olivia Peach Cosmetics Falkirk,oliviapeachcosmetics@gmail.com,1a229fc242f3746a,1a22c64a51837ab3,website_199_499,paypal_link,sent,PayPal £199 6h check
+2026-11-30T12:23:40Z,Bare Beauty Renfrew,barebeauty.samantha@gmail.com,1a229e0b90591568,1a22c68908c012a7,website_199_499,paypal_link,sent,PayPal £199 6h check
+2026-11-30T12:28:00Z,Lush Nails Spa Coatbridge,lushnailcoatbridge@gmail.com,1a229c54666fbe8f,1a22c6d042d92d00,website_199_499,paypal_link,sent,PayPal £199 90m cadence stacked
+2026-11-30T12:32:20Z,BE4UTYBYN4T Livingston,natalietait1999@gmail.com,1a2274d117c9edf5,1a22c70eb3031040,website_199_499,paypal_link,sent,PayPal £199 90m cadence stacked
+2026-11-30T12:36:40Z,Hollywood Nails Shawlands,hollywoodnailsshawland@gmail.com,1a2214691d9ea4aa,1a22c74ce31a564f,website_199_499,paypal_link,sent,PayPal £199 90m cadence stacked
+2026-11-30T13:31:00Z,Hollywood Nails Bonnyrigg,hollywoodnailsbonnyrigg@gmail.com,1a227317810df036,1a22ca6a0d4edf74,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T13:35:20Z,AK Cakes n Bakes Caithness,andybunscakes@gmail.com,1a2271611922e312,1a22caa88bfba557,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T13:39:40Z,Petes Cafe Lerwick,petescafelerwick@gmail.com,1a226fad2d408425,1a22cae89c2bb5f6,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T14:01:00Z,Diamond Nails Arbroath,diamondarbroath@gmail.com,1a226dfc6ce7e63f,1a22cc1d7e17ba89,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T14:05:20Z,Montrose Nails Spa,montrosenailspa@gmail.com,1a226c4471bce67f,1a22cc5c6c67fa6c,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T14:09:40Z,ColinsCuts Barber Banchory,colinsbrown94@gmail.com,1a2268d2078f521a,1a22cc9ade899e4e,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T15:01:20Z,Slicing and Icing Maybole,slicingandicing1@gmail.com,1a22656c8413e974,1a22cf93ac77e1ba,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T15:05:40Z,The Knowes Eatery Kelso,theknoweseateryandcoffeehouse@gmail.com,1a22671af8bcb586,1a22cfd24d21b73d,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T15:10:00Z,The Barber Shop Banff,thebarbershopbanff@gmail.com,1a2266db6851b40b,1a22d010d668def4,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T16:01:00Z,Inverurie Nails Spa,inverurie.nails8@gmail.com,1a226a49bae290d3,1a22d2feb8ee1919,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T16:05:20Z,Luxury Nails Spa Dalkeith,thienluc0207@gmail.com,1a22749328e3bbe0,1a22d33d2737f09d,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T16:09:40Z,Johnstons Bakery Thurso,johnstonsbakery@gmail.com,1a22712385bc0b49,1a22d37ec9258f71,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T16:31:00Z,Colour Nail Bar Bishopbriggs,colournailbarbishopbriggs@gmail.com,1a22ab837815f6fe,1a22d4b28cb608da,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T16:35:20Z,Jolie Nail Spa Inverurie,jolienail2025@gmail.com,1a22a811a8103e75,1a22d4f12968effa,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T16:39:40Z,MaySa Nails Spa Dundee,bestnailsspa0512@gmail.com,1a22a4a473359c64,1a22d52fcce2846b,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T18:01:00Z,Three Little Bakers Inverness,thethreelittlebakers@gmail.com,1a22a13cc1be1f41,1a22d9da815ce83b,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T18:05:20Z,Mearns Barbers Newton Mearns,newtonmearns7@gmail.com,1a229dccee60ec68,1a22da1edc69ec0d,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T18:09:40Z,Arbroath Nails Spa,baoquocn95@gmail.com,1a226db94ce1d2ee,1a22da5d1aa46516,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T18:14:29Z,Cakes by Sandra Fort William,customcakesbysandra@gmail.com,1a226a8ccc9bff91,1a22daa5ddd9a996,website_199_499,paypal_link,sent,PayPal £199 90m cadence stacked
+2026-11-30T18:19:06Z,The Garden Girl Edinburgh,edinburghgardengirl@gmail.com,1a226962509e9f69,1a22dae96c8c681c,website_199_499,paypal_link,sent,PayPal £199 90m cadence stacked
+2026-11-30T18:23:21Z,His Grooming Ayrshire,hisgroominguk@gmail.com,1a226cea68c0eecc,1a22db27af2a6d2b,website_199_499,paypal_link,sent,PayPal £199 90m cadence stacked
+2026-11-30T18:28:50Z,USA Nails Johnstone,usanails60@gmail.com,1a22ae655b860011,1a22db78047aa069,website_199_499,paypal_link,sent,PayPal £199 6h check
+2026-11-30T18:33:09Z,Beauty-Ness Dingwall,beautynessenquiries@gmail.com,1a22ac6127482aec,1a22dbb752e34c9f,website_199_499,paypal_link,sent,PayPal £199 6h check
+2026-11-30T18:37:26Z,LUX Nails Spa Kirkintilloch,luxnailsglasgow@gmail.com,1a22aa1b080ba428,1a22dbf60471c907,website_199_499,paypal_link,sent,PayPal £199 6h check
+2026-11-30T19:30:39Z,Pampered Nails Spa Melrose,pamperednails471@gmail.com,1a22a4556d370cab,1a22df01956f768b,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T19:34:56Z,LUX Nail Spa Perth,luxnailsperth@gmail.com,1a22a2563652b64a,1a22df403ee54717,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T19:39:13Z,LUX Nails Spa Gourock,luxnailspa25@gmail.com,1a229e567381756a,1a22df7f0517598c,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T20:01:08Z,SD Plumbing Heating Edinburgh,mjanderson0310@gmail.com,1a229c183e50f781,1a22e0c031b0b612,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T20:05:24Z,Royal Nails Dalkeith,royalnails6@gmail.com,1a2276e167d7df80,1a22e0fe91409c58,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T20:09:40Z,Electroglow Edinburgh,electroglowelectrics@gmail.com,1a22731ef4433e50,1a22e13d3e7e0cd1,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T21:01:37Z,Cristal Clear Cleaning Edinburgh,cristalclear.edinburgh@gmail.com,1a22689064b961c0,1a22e4361037825e,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T21:06:08Z,Lux Nails Spa Carluke,luxnail2025@gmail.com,1a2205c963673726,1a22e4785ff68583,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T21:10:44Z,Ruby Nail Bar Motherwell,rubynaismotherwell@gmail.com,1a2205c92a7388c9,1a22e4bba212d49b,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T22:01:54Z,New York Nail Spa Motherwell,newyorknailspamotherwell@gmail.com,1a2205c8e06b1e0f,1a22e7a90140f1f8,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T22:06:12Z,Saranail Bar Paisley,sarabavaghar19@gmail.com,1a2205c8c1b63722,1a22e7e8261c9058,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T22:10:36Z,Beauty Nails By Paula Renfrew,krzemeczka@gmail.com,1a2205c884e2edb3,1a22e828a8989639,website_199_499,paypal_link,sent,PayPal £199 2h watch
+2026-11-30T22:30:24Z,L R Nail Bar Paisley,laurenangelaramsay@gmail.com,1a2205c85969c65c,1a22e94aab6ef600,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T22:34:39Z,Linzis Barber Aberdeen,Linzisbarbers@gmail.com,1a2203f2c45875d4,1a22e988e47175ef,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-11-30T22:38:55Z,Gentlemen's Barber Banchory,thegentlemansbarberbanchory@gmail.com,1a2203f25988a90e,1a22e9c7735d5ab3,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-12-01T00:01:04Z,Hair by Michelle Cathcart,michtrigg@gmail.com,1a2203f1d8eb9fef,1a22ee7abd6882ec,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-12-01T00:05:21Z,Chill Beauty Blairgowrie,apawlewicz2@gmail.com,1a2203f170c8e6f9,1a22eeb9883607d8,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-12-01T00:09:38Z,Venice Cafe Troon,thevenicetroon@gmail.com,1a2203f0e5e789eb,1a22eef85995e0d4,website_199_499,paypal_link,sent,PayPal £199 90m cadence
+2026-12-01T00:22:45Z,Dalgety Bay Nail Studio,anna.tapanainen90@gmail.com,1a2203f0826865a9,1a22ef39f451d3fa,£199 deposit / £499 total,PayPal + YES,sent,6h-check close
+2026-12-01T00:22:45Z,Sunny Nail Kirkcaldy,hopnguyen201102@gmail.com,1a2203f00efc31ba,1a22ef785366adba,£199 deposit / £499 total,PayPal + YES,sent,6h-check close
+2026-12-01T00:22:45Z,USA Nails Kirkcaldy,usanailskirkcady@gmail.com,1a2203ef85eb6127,1a22efb6b575cf8d,£199 deposit / £499 total,PayPal + YES,sent,6h-check close
+2026-12-01T00:36:20Z,Lochaber Cafe Fort William,lochabercafe@gmail.com,1a2202eb6cfa980f,1a22f0021ebb3020,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T00:36:20Z,Rothesay Brandanes Barber,rothesaybrandanesbarber@gmail.com,1a2202eaf84519eb,1a22f04008df01ce,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T00:36:20Z,Cici Salon Gorgie,cicidossantos1@gmail.com,1a2202e6d1a8da3d,1a22f07e5e12f92d,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T01:39:43Z,Sabai Coffee House,sabaicoffeehouse@gmail.com,1a22eebf963294b3,1a22f3a25a384944,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T01:39:43Z,Greens Coffee House Irvine,greenscoffeehouseirvine@gmail.com,1a22ee80eb0f509f,1a22f3e07155e79c,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T01:39:43Z,9 Brothers Painting,kiymetliahmet@gmail.com,1a22eebaa51bc398,1a22f41ebbbf469c,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T02:12:03Z,Crookston Decorators,crookstondecorators@gmail.com,1a22ee779d498c82,1a22f5799573926b,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T02:12:03Z,Roman Cut Barber Tollcross,Romancut782@gmail.com,1a2202e667812e81,1a22f5b8f3ea2f51,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T02:12:03Z,Justformen Barbershop Hamilton,justformen83@gmail.com,1a2202e5e1522d71,1a22f5f78bc7deb1,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T03:11:26Z,Legendary Barber Peterhead,alperenbarbersltd@gmail.com,1a2202e577e7f895,1a22f8d94d140332,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T03:11:26Z,The Cave Barber Aberdeen,thecavebarber@gmail.com,1a21fabba0c0b6e3,1a22f918a9762bc2,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T03:11:26Z,The Cave Barbers Peterhead,thecavepeterhead@gmail.com,1a2202e50b03c3cd,1a22f95b6f0f4458,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T04:09:17Z,Leven Nails & Spa,levennailsspa@gmail.com,1a2202e4bbbcb872,1a22fc324a5f3065,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T04:09:17Z,Brow & Nails Bar Springburn,duyet0979702420@gmail.com,1a2202e42dc55b65,1a22fc700b67b126,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T04:09:17Z,Luxury Nails & Spa Anniesland,luxurynailsspa0224@gmail.com,1a2202e3a7bab4b3,1a22fcadf52773eb,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T04:39:08Z,Musselburgh Nails & Spa,kyduyen07122018@gmail.com,1a22021ca36047c7,1a22fde6fbc10324,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T04:39:08Z,Heaven Nails & Spa Musselburgh,heavennailsmusselburgh@gmail.com,1a22021c42cdd7d0,1a22fe24e2f28242,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T04:39:08Z,Fire & Rye Bakery Stirling,Fireandrye.Bakery@gmail.com,1a22021bcaa45d73,1a22fe6340e4180a,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T06:09:19Z,Vera Artisan Bakery Stirling,veraartisanbakery@gmail.com,1a22021b7afacbb6,1a23030f1a782155,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T06:09:19Z,Samurai's Barber Shop Dunfermline,samuelgarciarivero91@gmail.com,1a22021afbba7e95,1a23034d5b4b6f2d,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T06:09:19Z,Homegrown Barber Shop Glenboig,rishsepi@gmail.com,1a22021aad26ff81,1a23038b8620a5cf,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T06:22:52Z,Casa Salon & Academy Wishaw,Casasalonacademy@gmail.com,1a22021a0e19a82a,1a2303d551a66023,£199 deposit / £499 total,PayPal + YES,sent,6h-check close
+2026-12-01T06:22:52Z,Neat Barbershop Kirkintilloch,neatglasgowbarber@gmail.com,1a220219b3a4c6c0,1a230413fab7a705,£199 deposit / £499 total,PayPal + YES,sent,6h-check close
+2026-12-01T06:22:52Z,Cruive Cafe & Bar Dunoon,cruivedunoon@gmail.com,1a22004668b714d5,1a230452a7ed5d61,£199 deposit / £499 total,PayPal + YES,sent,6h-check close
+2026-12-01T06:35:59Z,Oh Crumbs Bakeaway Fort William,ohcrumbsbakeaway@gmail.com,1a220045e3901291,1a230495fc706a94,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T06:35:59Z,The Birch Dumbarton,thebirchdumbarton@gmail.com,1a220045944b472e,1a2304d457e81cbe,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T06:35:59Z,The Chief's Heid Barber Forfar,reikihazey@gmail.com,1a220045370e1084,1a230512eb8a6c76,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T07:39:12Z,Nico Hair Salon Dundee,nicohairsalon@gmail.com,1a220044afa99db2,1a230834b3e6fa5d,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T07:39:12Z,Beehive Shop and Cafe Selkirk,kayweathered@gmail.com,1a22004430a37f08,1a230872c9fa74bd,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T07:39:12Z,ST Barber Peebles,karmandali2002@gmail.com,1a220043de90405b,1a2308b114d48238,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T08:09:13Z,The Woodlands Cafe Duns,thewoodlandscafe.asb@gmail.com,1a220043776e099f,1a2309ebe9f4b95a,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T08:09:13Z,Pulse Barber Room Glasgow,pulsebarbers@gmail.com,1a220042ecaf8ee2,1a230a2a6bfac5d8,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T08:09:13Z,Word of Mouth Cafe Morningside,jimmyrama75@gmail.com,1a220042a8946d37,1a230a688d25512a,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T09:00:53Z,Damfine Barbers Stirling,Damfinebarbers@gmail.com,1a21fe6f446fa6cd,1a230d5e39dc2bfc,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T09:05:06Z,Cailness Cottage Cafe,cailness.cottage@gmail.com,1a21fe6f038c817b,1a230d9c146a8248,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T09:09:40Z,The Western Barber Perth,thewesternbarber@gmail.com,1a21fe6eae2980b3,1a230dde436c8887,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T10:01:27Z,SD Barbering Stonehouse,scott.dillon173@gmail.com,1a21f6f0b1516c31,1a2310d59edba243,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T10:05:41Z,Toni Marlow Barber Shop Stonehouse,toni.marlow.tm@gmail.com,1a21f6f07c6ba397,1a2311138706e98a,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T10:09:55Z,Tomorrow Is Another Day Montrose,tomorrowisanotherdaycoffee@gmail.com,1a21f6f01b05355f,1a2311518f46ef1e,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T10:30:31Z,The Coffee House Montrose,thecoffeeshouseltd@gmail.com,1a21f6efc9d145d1,1a23127f50e3ea7b,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T10:34:45Z,LuLu Nail and Beauty Whitburn,lulusarmadale@gmail.com,1a21f6ed366d9d74,1a2312bd03deeba3,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T10:38:58Z,Kingsman Barbers Bathgate,kingsmanbarbersbathgate@gmail.com,1a21f6ecdfabdb98,1a2312fb15710e3a,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T12:00:40Z,McIntee Barbering Kelso,Mcinteebarbering@gmail.com,1a21f6ec8b421989,1a2317a7cf3d09cd,£199 deposit / £499 total,PayPal + YES,sent,6h-check close
+2026-12-01T12:04:54Z,The Highland Haven Thurso,thehighlandhaven@gmail.com,1a21f6ec52f21dac,1a2317e5b7bf8665,£199 deposit / £499 total,PayPal + YES,sent,6h-check close
+2026-12-01T12:09:07Z,Danis Cuts Wick,daniscuts@gmail.com,1a21f6ebf18cfe3c,1a23182389002131,£199 deposit / £499 total,PayPal + YES,sent,6h-check close
+2026-12-01T12:13:26Z,Eclipz Barber Shop Dingwall,eclipzdingwall@gmail.com,1a21f6ea792b53bd,1a231862c74bfdaf,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T12:17:42Z,Cafe Scozzese Cumbernauld,cafescozzese@gmail.com,1a21f52aea420892,1a2318a13f653ae5,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T12:21:56Z,Edinburgh Close Cut Barber,closebarbers@gmail.com,1a21f52aadc6fad7,1a2318df23b307b3,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T12:26:15Z,Unique To You Corstorphine,info.unique2you@gmail.com,1a21f52a56025d73,1a23191e8ea6ab80,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T12:30:31Z,The Village Cafe Corstorphine,thevillagecafecorstorphine@gmail.com,1a21f529ff464a16,1a23195d08b27a9c,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T12:34:46Z,GTs Cafe Skye,gtsskye25@gmail.com,1a21f529af019911,1a23199b37046265,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T13:30:42Z,The Royal Cafe Stranraer,theroyalcafe78@gmail.com,1a21f527bf6795dc,1a231ccebed93a25,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T13:34:57Z,Cuts and Shaves with Joanne Stornoway,maciverjoanne1@gmail.com,1a21f5269042369d,1a231d0ccc95718b,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T13:39:12Z,Cafe Cabana Stornoway,cafecabanasty@gmail.com,1a21f52632d9ecbb,1a231d4b2abc0c6d,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T14:00:51Z,Peerie Shop Cafe Lerwick,peerieshop@gmail.com,1a21f525f79b487a,1a231e8846e4aeef,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T14:06:25Z,The Peedie Salon Kirkwall,thepeediesalon@gmail.com,1a21f5258a6226ef,1a231ed9c62be83a,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T14:10:40Z,Quarter Cake Cafe Annan,qccannan@gmail.com,1a21f525695f8239,1a231f17e5b9bcc9,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T15:00:51Z,Jadmie Plumbing and Heating,Jadmie2@gmail.com,1a21f366389bd7bc,1a2321f71a475c5a,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T15:05:05Z,Prestige Plumbing Scotland,info.prestigeplumbing@gmail.com,1a21f365d14b86c0,1a23223521f1b5e4,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T15:09:20Z,Coffee Belleview Elgin,koch.lydi@gmail.com,1a21f363d263b281,1a2322736e1722a4,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T16:00:54Z,The Snug Alves,thesnugalves@gmail.com,1a21f3627f04616e,1a232566f85ce6b2,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T16:05:08Z,Gilmerton Barber Edinburgh,gilmertonbarber@gmail.com,1a21f3620ddd76ee,1a2325a4d4ff6b8a,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T16:09:22Z,Zayn The Barber Stonehaven,zaynthebarber98@gmail.com,1a21f361c480ec69,1a2325e2e287d656,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T16:30:44Z,Urban Cutz Aberdeen,urbancutzltd@gmail.com,1a21f36176154a94,1a23271bcd6055b0,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T16:34:58Z,El Clasico Barber Shop Aberdeen,anakashopaberdeen@gmail.com,1a21f361376308ec,1a232759d1111032,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T16:39:12Z,Hair By Gregor Inverness,hairbygregor@gmail.com,1a21f35f4a909f78,1a232797fe89526a,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T18:01:08Z,Uddin Cuts Inverness,uddin.cuts@gmail.com,1a21f35f045d4d72,1a232c47ec56265a,£199 deposit / £499 total,PayPal + YES,sent,6h-check close
+2026-12-01T18:05:23Z,The Rendezvous Cafe Inverness,rendezvouscafe6@gmail.com,1a21f35ece41be41,1a232c8670fc4589,£199 deposit / £499 total,PayPal + YES,sent,6h-check close
+2026-12-01T18:09:38Z,Freak Boutique Glasgow,freakboutiqueglasgow@gmail.com,1a21f19e5d49052b,1a232cc485ab60b2,£199 deposit / £499 total,PayPal + YES,sent,6h-check close
+2026-12-01T18:13:52Z,MY SPACE Barber Shettleston,bs.obajtek@gmail.com,1a21f19dca4015d2,1a232d0295498256,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T18:18:10Z,Bridge Cafe Oban,bridgecafeoban@gmail.com,1a21f19bea2db557,1a232d418105c0f2,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T18:22:28Z,Isle of Lismore Cafe,isleoflismorecafe@gmail.com,1a21f19ba4b25ed9,1a232d80ab96b568,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T18:26:57Z,Little Bay Cafe Oban,roberttmckay@gmail.com,1a21f19b51ac7fee,1a232dc227811178,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T18:31:17Z,The Gordon Family Barber Shop,thegfbarbershop@gmail.com,1a21f199f7ae58a6,1a232e01a6691d27,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T18:35:36Z,Cafe Casablanca Maryhill,cafecasablanca21@gmail.com,1a21f19999e4029e,1a232e40f7c3e1dd,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T19:30:35Z,Barber Ryan Fort William,98barbering@gmail.com,1a21f1992ed5bf93,1a2331665f5e50fb,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T19:34:54Z,CoCo Beauty Fort William,chloeangelina.cocobeauty@gmail.com,1a21f198f7f6c566,1a2331a5a06c5542,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T19:39:13Z,Grounded Cafe Irvine,Grounded.at.pg@gmail.com,1a21efd501e4c3bd,1a2331e4be5e6a93,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T20:00:49Z,Billy's Cafe Shotts,billywilliamsbarton@gmail.com,1a21efd4d3505da5,1a23332154c96093,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T20:05:10Z,Blond Noir Bellshill,blondnoirscotland@gmail.com,1a21efd47753af80,1a2333610eb8010d,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T20:09:29Z,Cool Cut Barbershop Bellshill,cool.cut023@gmail.com,1a21efd382955ddf,1a2333a03cfcd7ef,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T21:00:50Z,The Beauty Gem Irvine,gemmacalvin1@gmail.com,1a21efd3257bb467,1a2336907c6da259,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T21:05:09Z,Cafe Rhu Helensburgh,caferhumarina@gmail.com,1a21efd2c05ad8e4,1a2336cfa2274630,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T21:09:28Z,Salon 17 Largs,s17largs@gmail.com,1a21efd282b823a0,1a23370edf51f607,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T22:01:06Z,C K Hair Helensburgh,ckhairx@gmail.com,1a21efd233e69d17,1a233a03323d339b,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T22:05:25Z,Danny's Barber Prestwick,danonthetee@gmail.com,1a21efd0f31389df,1a233a42763c87df,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T22:09:44Z,Sandra's Cafe Alexandria,reillysandra422@gmail.com,1a21efd0d7dc63e3,1a233a81abf4dc89,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-01T22:30:49Z,Unique Cuts Ayr,unique.cuts.140@gmail.com,1a21ee1038c783a4,1a233bb6768b2fbc,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T22:35:07Z,Kaz Barber Kilmarnock,kazbarberki@gmail.com,1a21ee0ff5eb2d70,1a233bf59340b79c,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-01T22:39:26Z,The Lookout Troon,thelookouttroon@gmail.com,1a21ee0f82de977e,1a233c348d5a0cbd,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-02T22:00:39Z,Marti Howard Barbering Kilmarnock,martihoward16@gmail.com,1a21ee0f44d07064,1a238c6256a8c321,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-02T22:05:00Z,Bankie Beauty Clydebank,bankiebeauty@gmail.com,1a21ee0e0087463a,1a238ca1f9422c33,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-02T22:09:21Z,Barber Barber Clydebank,srwaagha2001@gmail.com,1a21ee0df2f112f6,1a238ce1eaa3eee6,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-02T22:30:41Z,Barber at the Cross Bearsden,zoefburns79@gmail.com,1a21ee0da04bbf49,1a238e1a5ff4753a,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-02T22:34:59Z,Sportsman's Barber Shop Clydebank,sportsmanbarbershop621@gmail.com,1a21ee0d5c3d1328,1a238e594ffef8e2,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-02T22:39:18Z,Fresh Fade Barber Shop Bearsden,freshfadescot@gmail.com,1a21ee0d0435d64f,1a238e9894654058,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-03T00:00:34Z,Bishopbriggs Barber Shop,bishopbriggsbarbershop04@gmail.com,1a21ee0c09a997e1,1a23933f0d1a2de1,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-03T00:04:53Z,BRBR Greenock,brbrkev@gmail.com,1a21ee0bc2b8fbce,1a23937e46553a53,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-03T00:09:12Z,Barber & Groom Gourock,barberandgroom@gmail.com,1a21ee0b89de8ead,1a2393bd4e81e1fd,£199 deposit / £499 total,PayPal + YES,sent,90m cadence close
+2026-12-03T00:13:40Z,Salon Ivy Port Glasgow,salon.ivy68@gmail.com,1a21ee0b36cc37f1,1a2393fedbfd5257,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-03T00:18:18Z,Eclipse Hair Design Port Glasgow,eclipsehairdesign2020@gmail.com,1a21ee0af8685651,1a239442d3c50ad7,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-03T00:22:37Z,Cara Ferguson Hair Design Paisley,carafergusonhair@gmail.com,1a21ec4bc58e8872,1a239481d3acb2fb,£199 deposit / £499 total,PayPal + YES,sent,2h-watch close
+2026-12-03T00:27:20Z,Roasters Paisley,roasterspaisley@gmail.com,1a21ec4b6d18a128,1a2394c45c7760bb,£199 deposit / £499 total,PayPal + YES,sent,6h-check close
+2026-12-03T00:31:35Z,GABI Barber Paisley,findbarbershop@gmail.com,1a21ec4b3bc02132,1a239503ff44dc4f,£199 deposit / £499 total,PayPal + YES,sent,6h-check close
+2026-12-03T00:35:50Z,MECOs Cafe Rutherglen,mecoscafe@gmail.com,1a21ec4a3aef0efb,1a239544ac74ed71,£199 deposit / £499 total,PayPal + YES,sent,6h-check close
+2026-12-03T01:30:48Z,Restyled Salon East Kilbride,restyledsalon@gmail.com,1a21ec49e0aab567,1a2398688afcd9b9,£199 deposit / £499 total,PayPal + YES,sent,90m mid-pause (logged on resume)
+2026-12-03T01:35:06Z,Carabella Hair Salon East Kilbride,carabellaek@gmail.com,1a21ec49888c377f,1a2398a78f1e1aca,£199 deposit / £499 total,PayPal + YES,sent,90m mid-pause (logged on resume)
+2026-12-03T06:38:17Z,Steeltown Barber Company East Kilbride,steeltownbarberco@gmail.com,1a21ec4914f25c45,1a23a9fd99147e55,£199 deposit / £499 total,PayPal + YES,sent,3-day trial resume close
+2026-12-03T06:42:32Z,Fade Cut Barbers Rutherglen,fadecutbarbers229@gmail.com,1a21ec495dbad148,1a23aa3d0f993998,£199 deposit / £499 total,PayPal + YES,sent,3-day trial resume close
+2026-12-03T07:30:41Z,The Buzzin Barbers Rutherglen,thebuzzinbarbers@gmail.com,1a21ec4845b7c59a,1a23acfe4efbbfb6,£199 deposit / £499 total,PayPal + YES,sent,90m conversion close
+2026-12-03T07:34:56Z,Kerry Blossom Hair Salon Hamilton,kerryconnollyhair@gmail.com,1a21ec47fb0dda73,1a23ad3d8c2d1d92,£199 deposit / £499 total,PayPal + YES,sent,90m conversion close
+2026-12-03T08:01:14Z,Solea Salon Motherwell,soleasalon.scotland@gmail.com,1a21ec47a22fd0a6,1a23aebe1b91e669,£199 deposit / £499 total,PayPal + YES,sent,2h-watch conversion close
+2026-12-03T08:05:29Z,Rumours Salon Airdrie,rumourssalon19@gmail.com,1a21ec4747c16f67,1a23aefd5fe3689b,£199 deposit / £499 total,PayPal + YES,sent,2h-watch conversion close
+2026-12-03T09:01:24Z,Belters Barbers Airdrie,beltersbarbers@gmail.com,1a21ec471b9a92ce,1a23b22eef2588ce,£199 deposit / £499 total,PayPal + YES,sent,90m conversion close
+2026-12-03T09:05:39Z,Dimension Barber Company Coatbridge,dimensionbarbercompany@gmail.com,1a21f8d477679a59,1a23b26e9a72c75a,£199 deposit / £499 total,PayPal + YES,sent,90m conversion close
+2026-12-03T10:01:02Z,Cambuslang Nails and Spa,mu543580@gmail.com,1a23900b694d57da,1a23b59890a5d982,£199 deposit / £499 total,PayPal + YES,sent,2h-watch conversion close
+2026-12-03T10:05:17Z,Nail Envy EK,nailenvyek@gmail.com,1a2396ebe8097c4b,1a23b5d7fec5174e,£199 deposit / £499 total,PayPal + YES,sent,2h-watch conversion close
+2026-12-03T10:30:54Z,Beautiful Nails Clydebank,im.your.1702@gmail.com,1a23937ddc926e2f,1a23b74e083f0404,£199 deposit / £499 total,PayPal + YES,sent,90m conversion close
+2026-12-03T10:35:09Z,Turtley Tasty Bakery,turtleytastybakery@gmail.com,1a238ca1a1aacef1,1a23b78d69cc7081,£199 deposit / £499 total,PayPal + YES,sent,90m conversion close
+2026-12-03T12:11:00Z,Rebel Rose Nail Artist,rebelrosenails@gmail.com,1a23986294bef9b8,1a23bd07d9009ca7,£199 deposit / £499 total,PayPal + YES,sent,2h-watch conversion close
+2026-12-03T12:15:15Z,Royal Nails East Kilbride,royalnailseastkilbride@gmail.com,1a2396ae308083a0,1a23bd47b2c2b20d,£199 deposit / £499 total,PayPal + YES,sent,2h-watch conversion close
+2026-12-03T12:19:57Z,Cherry Nail Box Broxburn,cherrynailbox@gmail.com,1a23933fbb9fff8f,1a23bd8ba8a41beb,£199 deposit / £499 total,PayPal + YES,sent,90m stacked conversion close
+2026-12-03T12:24:12Z,Hana Nail Spa Uddingston,nailspabeautyhana@gmail.com,1a238fcdd2b1630b,1a23bdcb33c7f1c1,£199 deposit / £499 total,PayPal + YES,sent,90m stacked conversion close
+2026-12-03T12:28:56Z,Stef's Barbers Forfar,stefwilliamsbarber@gmail.com,1a2394f5383ee359,1a23be115c5e599e,£199 deposit / £499 total,PayPal + YES,sent,6h-check conversion close
+2026-12-03T12:33:16Z,Single Malt Baking,singlemaltbakery@gmail.com,1a23918543542da8,1a23be50ea0fc071,£199 deposit / £499 total,PayPal + YES,sent,6h-check conversion close
+2026-12-03T13:30:35Z,USA Nails Johnstone,usanails60@gmail.com,1a238e15480adca5,1a23c19666d256bd,£199 deposit / £499 total,PayPal + YES,sent,90m conversion close
+2026-12-03T13:34:48Z,Beauty-Ness Dingwall,beautynessenquiries@gmail.com,1a238c624bf96b37,1a23c1d5a789d02d,£199 deposit / £499 total,PayPal + YES,sent,90m conversion close
+2026-12-03T14:00:40Z,House of Cake Livingston,houseofcake.scotland@gmail.com,1a23ab427b447e43,1a23c34f1c618056,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-03T14:04:52Z,Hollywood Nails Stirling,thanhdinh7980@gmail.com,1a23a9f469001a30,1a23c38e64f58ad1,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-03T15:00:45Z,Summer Nails Dunfermline,thenailsex@gmail.com,1a23ad0169d64079,1a23c6be9e598b59,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-03T15:04:58Z,The Nail Room by Caitlin,caitlinnkuli@gmail.com,1a23aeb6f8d54580,1a23c6fe04602afd,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-03T16:00:40Z,Dorothy Mullery Nails Dunfermline,dorothymullery@gmail.com,1a23ab8f053e066b,1a23ca2d6b3e383a,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-03T16:04:53Z,Floral Nail Spa Falkirk,floralnailsfalkirk@gmail.com,1a23aa423d35190f,1a23ca6cbe883b75,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-03T16:30:45Z,Flamingo Nails Spa Airdrie,flamingonailspa68@gmail.com,1a2395337c39a134,1a23cbe5469e124f,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-03T16:34:54Z,Nails For You Falkirk,nailsforyoufalkirk@gmail.com,1a2398a0e5182555,1a23cc246a702796,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-03T18:00:40Z,Hollywood Nails Broxburn,hollywoodnailsinbroxburn@gmail.com,1a2391c59eefbaf8,1a23d10a7b6ef378,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-03T18:04:52Z,Luxury Nails Spa Barrhead,luxurybarrhead89@gmail.com,1a238e546d36f80d,1a23d149ba267acd,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-03T18:09:30Z,O'Délice Inverness,o.delicefrenchpatisserie@gmail.com,1a23ad4eb29a99bb,1a23d18e51024a3a,£199 deposit / £499 total,PayPal + YES short,sent,90m stacked short conversion close
+2026-12-03T18:13:51Z,Helmi's Bakery Rothesay,helmisbakery@gmail.com,1a2340e474c7a4a2,1a23d1cd52077fca,£199 deposit / £499 total,PayPal + YES short,sent,90m stacked short conversion close
+2026-12-03T18:18:44Z,Absolute Beauty Polmont,gillianclark35@gmail.com,1a21e8b53b9c7bdc,1a23d214f9b87b83,£199 deposit / £499 total,PayPal + YES short,sent,6h-check short conversion close
+2026-12-03T18:23:01Z,Kennedy Cuts Barber Bannockburn,kennedycuts2012@gmail.com,1a21ea7ccc058402,1a23d2541715f415,£199 deposit / £499 total,PayPal + YES short,sent,6h-check short conversion close
+2026-12-03T19:30:44Z,Dynamix Salon Carluke,dynamixhairandbeauty@gmail.com,1a21ea8500b95f28,1a23d6342c6bf3e2,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-03T19:35:03Z,The Hidden Gem Salon Bonnybridge,thehiddengemsalon@gmail.com,1a21e8b42c1164ba,1a23d6737fde3ce4,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-03T20:00:49Z,Lilly Lu Hair & Beauty Biggar,lillylusalon@gmail.com,1a21ea85622ecbf6,1a23d7eccc8d7142,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-03T20:05:10Z,Man Cave Barbershop Callander,mr.gj.esson@gmail.com,1a21ea81c3aad602,1a23d82c730aa6af,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-03T21:00:28Z,Paula at Belle's Barbers Bonnybridge,hairbypaularennie@gmail.com,1a21e8b5a3898e06,1a23db5684e8d840,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-03T21:04:48Z,Belles Barbers Bonnybridge,bellesbarbers1@gmail.com,1a21e8b3c3618b67,1a23db96886f9f44,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-03T22:00:34Z,Ben Ledi Coffee Co,benledicoffee2@gmail.com,1a21ea7e281507ca,1a23dec6ee8b328a,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-03T22:04:54Z,Hair at JJs Callander,janclay52@gmail.com,1a21ea7dd62d9f1a,1a23df06a14bc6da,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-03T22:30:36Z,Istanbul Turkish Barber Dunblane,rode85rr@gmail.com,1a21e8b908df3928,1a23e07ecc06fbfe,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-03T22:34:54Z,Choices Deli Dunblane,choicesdeli@gmail.com,1a21e8ba331857d6,1a23e0bde65456ae,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-04T00:01:02Z,Atrium Cafe Callander,atriumcallander@gmail.com,1a21ea7d49742a67,1a23e5ab65b96e9c,£199 deposit / £499 total,PayPal + YES short,sent,6h-check short conversion close
+2026-12-04T00:05:20Z,The Tin Can Cafe Dunblane,bakeddunblane@gmail.com,1a21e8b8d122369f,1a23e5eabdaf6752,£199 deposit / £499 total,PayPal + YES short,sent,6h-check short conversion close
+2026-12-04T00:09:45Z,Beech Tree Cafe Dunblane,thebeechtreecafe@gmail.com,1a21e8b84371d1b2,1a23e62b4824f0b9,£199 deposit / £499 total,PayPal + YES short,sent,90m stacked short conversion close
+2026-12-04T00:14:20Z,LJWilson Barber Co Crieff,l.j.wilsonbarberco@gmail.com,1a21e8b7eadee79a,1a23e66ee6ae05c0,£199 deposit / £499 total,PayPal + YES short,sent,90m stacked short conversion close
+2026-12-04T00:18:44Z,Neroli Beauty Salon Dunblane,nerolibeautysalon00@gmail.com,1a21e8b79009608d,1a23e6aec69fb882,£199 deposit / £499 total,PayPal + YES short,sent,2h stacked short conversion close
+2026-12-04T00:23:05Z,Aroma Cafe Biggar,aromabiggar@gmail.com,1a21ea848e561bbf,1a23e6ee9936dd51,£199 deposit / £499 total,PayPal + YES short,sent,2h stacked short conversion close
+2026-12-04T01:30:33Z,Arcadia Music Cafe Biggar,arcadiamusiccafe@gmail.com,1a21ea8416623db2,1a23eacad8c43084,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-04T01:34:53Z,Coco's Beauty Salon Dundee,dawnk6416@gmail.com,1a21ea8339d0d20f,1a23eb0a460d38fb,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-04T02:01:51Z,Raf's Barber Dundee,rafsbarber@gmail.com,1a21ea82c085f86a,1a23ec9547222d6d,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-04T02:06:11Z,Cheryl The Barber Anstruther,cherylthebarber1@gmail.com,1a21ea824290d36a,1a23ecd4cdba8ce0,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-04T03:00:55Z,cafewynd@gmail.com,Cafe Wynd Dunfermline,1a23eff69ff2be46,short-paypal-close,fb-warm-90m-cadence
+2026-12-04T03:05:20Z,guysandolls2022@gmail.com,RagDolls Guy Dolls Dunfermline,1a23f036fba4e0d9,short-paypal-close,fb-warm-90m-cadence
+2026-12-04T04:00:34Z,Baykutz Barbers,baykutzbarbers@gmail.com,1a21e52853333c13,1a23f360488ab000,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-04T04:04:52Z,Cafe Fresh Dunfermline,reekiescatering@gmail.com,1a21e35e9259d784,1a23f39f68999fde,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-04T04:30:31Z,KOSTA GAS Bathgate,kostagasheating@gmail.com,1a21e3614c811ccb,1a23f5170667a59b,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-04T04:34:50Z,Pagan Plumbers Linlithgow,colinpagan@gmail.com,1a21e360c3dd1be9,1a23f5562b772eb4,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-04T06:00:32Z,FadeZ Barbers Bonnyrigg,fadezbarbersbonnyrigg@gmail.com,1a21da0f7d0279de,1a23fa3da9d0e1f6,£199 deposit / £499 total,PayPal + YES short,sent,6h-check short conversion close
+2026-12-04T06:04:52Z,Sams Barber Shop Bonnyrigg,samfleming29@gmail.com,1a21d9fa38b4e637,1a23fa7d1f17dda1,£199 deposit / £499 total,PayPal + YES short,sent,6h-check short conversion close
+2026-12-04T06:09:29Z,The Dollhouse Linlithgow,thedollhouselinlithgow@gmail.com,1a21da2359d63bde,1a23fac0ddf254ce,£199 deposit / £499 total,PayPal + YES short,sent,90m stacked short conversion close
+2026-12-04T06:13:53Z,FI Hair Linlithgow,fihairlinlithgow@gmail.com,1a21dc007666b5c7,1a23fb013d375f0b,£199 deposit / £499 total,PayPal + YES short,sent,90m stacked short conversion close
+2026-12-04T06:18:15Z,Opal Salon Falkirk,opalsalonfalkirk@gmail.com,1a21dbfb5a7625b3,1a23fb4154f7f958,£199 deposit / £499 total,PayPal + YES short,sent,2h stacked short conversion close
+2026-12-04T06:22:37Z,ZaZa Turkish Barber Dunfermline,zazasturkishbarber@gmail.com,1a21dbfbbd1536eb,1a23fb8142b5b5d3,£199 deposit / £499 total,PayPal + YES short,sent,2h stacked short conversion close
+2026-12-04T07:30:45Z,Elysian Salon Denny,elysian.salon.denny@gmail.com,1a21e6ebf4388b1c,1a23ff6739acf93f,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-04T07:35:06Z,Elevate Beauty Linlithgow,elevatelinlithgow@gmail.com,1a21da248ed6b3c6,1a23ffa6db311dd9,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-04T08:00:31Z,Roj Barber Bathgate,mahmialan@gmail.com,1a21da24326103cd,1a24011b55cc1623,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-04T08:04:51Z,Livingston Barber and Beauty,hmfic1975@gmail.com,1a21da1683e89077,1a24015ac5b3ddea,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-04T09:00:35Z,Mr Jim Barber Shop Dalkeith,mr.jimbarbershop@gmail.com,1a21da15807286cb,1a24048b3f8215cf,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-04T09:04:55Z,Nosh Cafe Boness,noshboness13@gmail.com,1a21e6eea4b8c4dc,1a2404caaa216b94,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-04T10:00:53Z,Untitled Barber Club Stirling,untitledbarberclub@gmail.com,1a21ddd12dee2e47,1a2407fe922565e5,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-04T10:05:15Z,The Warehouse Salon Boness,thewarehouseboness@gmail.com,1a21dbfe045d24cd,1a24083e66c661e1,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-04T10:30:36Z,V&G Beauty Salon Boness,martakonarska1989@gmail.com,1a21dbfe6023dc31,1a2409b196c38f77,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-04T10:34:56Z,AC Signature Beans Stirling,acbeanscoffeetrailer@gmail.com,1a21ddd1b6f2c6e9,1a2409f127480619,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-04T12:00:42Z,MOCS Alloa,mocsalloa@gmail.com,1a21e6ed21963228,1a240eda11ea20c2,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-04T12:05:03Z,Sorrels Salon Alloa,sorrelsamson@gmail.com,1a21e6efb2a7f1a2,1a240f19646d7887,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-04T12:09:32Z,Luxe Lounge Alloa,luxelounge121@gmail.com,1a21e6edf13d166a,1a240f5aff43cef4,£199 deposit / £499 total,PayPal + YES short,sent,90m stacked short conversion close
+2026-12-04T12:13:51Z,Jenna Young Hair Alloa,jennachristinaa@gmail.com,1a21e6ed90c381aa,1a240f9a54cdee64,£199 deposit / £499 total,PayPal + YES short,sent,90m stacked short conversion close
+2026-12-04T12:18:11Z,Istanbul Hair Salon Kirkcaldy,mahmutgulbal@gmail.com,1a21e18823605d06,1a240fd9dba70118,£199 deposit / £499 total,PayPal + YES short,sent,6h stacked short conversion close
+2026-12-04T12:22:31Z,Boss Cuts Barber Shop Kirkcaldy,cedenobaezc@gmail.com,1a21dbfbeb436846,1a2410194162dad2,£199 deposit / £499 total,PayPal + YES short,sent,6h stacked short conversion close
+2026-12-04T13:30:35Z,Crossgates Barber Cowdenbeath,crossgatesbarber@gmail.com,1a21ddd23b439c01,1a2413fe4c28044a,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-04T13:34:55Z,Sammis Unisex Barbers Cowdenbeath,vixbarber@gmail.com,1a21ddd29e98684d,1a24143db46ea25f,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-04T14:00:35Z,Oura Beauty Glenrothes,ourabeautyltd@gmail.com,1a21e18525fbcb09,1a2415b5b816010c,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-04T14:04:54Z,KM Beauty Therapy Glenrothes,Beautytherapybykm@gmail.com,1a21e185b0474dff,1a2415f4f8a162b8,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-04T15:00:27Z,Moustache Turkish Barber Glenrothes,bulentozer39@gmail.com,1a21e185efa7f4eb,1a241922ab06afbb,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-04T15:04:47Z,Alan Cuts Glenrothes,alandagha55@gmail.com,1a21df9fa483ffd8,1a24196215f49c64,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-04T16:00:28Z,Honeybee nails Alloa,honeybee.nails24@gmail.com,1a21dbfc49b77983,1a241c91ac96d585,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-04T16:04:46Z,LuLus Nail Linlithgow,luluslinlithgow@gmail.com,1a21da25153210bb,1a241cd0d7c27a5c,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-04T16:30:29Z,Chapmans Barbers Livingston,graemechapman081@gmail.com,1a21da1619c08128,1a241e49b9b38996,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-04T16:34:50Z,The Beauty Barn,thebeautybarnbykatie@gmail.com,1a21da23c76d11c2,1a241e89030b96d7,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-04T18:00:44Z,Cake Cafe North Berwick,cakecafenb@gmail.com,1a21dbfaeb03fe27,1a2423739f4f8d4c,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-04T18:05:04Z,The Good Beauty Club Tranent,thegoodbeautyclub@gmail.com,1a21dbfaa4c8828f,1a2423b2e702a26d,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-04T19:30:28Z,Santori Vince Nails Penicuik,santorivince@gmail.com,1a21da33545af3ee,1a2428965fb65b10,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-04T19:34:49Z,Treehouse Cafe Penicuik,treehousecafe.enquiries@gmail.com,1a21da32f75db088,1a2428d5b76f9d29,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-04T20:00:54Z,Mosso Cafe Penicuik,mossocafee@gmail.com,1a21da327808b174,1a242a53c090f8a0,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-04T20:05:13Z,Carnethy Groomers Penicuik,carnethygroomers@gmail.com,1a21da3201dedc04,1a242a92f7431b63,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-04T21:00:51Z,Cut and Tide Dunbar,armutilyas201@gmail.com,1a21da277fb7ebf7,1a242dc20a2f182d,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-04T21:05:10Z,Be You Beauty Haddington,be.you.beautybyhannah@gmail.com,1a21da126c541197,1a242e0149ad6aea,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-04T22:00:40Z,Creation Beauty Musselburgh,creationbeauty@icloud.com,1a21da0b3af5ece2,1a24312e1a0c4278,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-04T22:05:02Z,Beautiful Hermosa Musselburgh,beautifulhermosa2016@gmail.com,1a21da0ac412fec5,1a24316e35bfe97a,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-04T22:30:39Z,Cafe 24 Haddington,cafe24haddington@gmail.com,1a21d9fa8eb6ea9f,1a2432e56933dcb6,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-04T22:35:02Z,That Guy Barber Prestonpans,thatguybarberstudio@gmail.com,1a21d8e9d6dd3029,1a243325a30506e3,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-05T00:01:35Z,SOHO Makeup Edinburgh,sohomakeuphairandbeauty@yahoo.com,1a21d8e86ff4f8d1,1a24381975845b60,£199 deposit / £499 total,PayPal + YES short,sent,midnight heartbeat short conversion close
+2026-12-05T00:05:54Z,Woofers Dog Grooming Prestonpans,emma.woofersdoggrooming@gmail.com,1a21d8e56bde716c,1a24385894c3e4b9,£199 deposit / £499 total,PayPal + YES short,sent,midnight heartbeat short conversion close
+2026-12-05T01:30:39Z,Lady Boss Musselburgh,ladybossacademy24@gmail.com,1a21d71838c5a898,1a243d32009321e4,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-05T01:35:00Z,Pinkie Parlour Musselburgh,pinkieparlour@gmail.com,1a21d7175e2d4350,1a243d71d6e12610,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-05T02:00:39Z,Hairstyles by Oliwia Musselburgh,hairstyles.by.oliwia@gmail.com,1a21d716b97be97a,1a243ee99a7f44ef,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-05T02:04:58Z,Preets Beauty Lounge Portobello,hairmagicbypreet@gmail.com,1a21d54ae7286720,1a243f28c7973c40,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-05T03:01:02Z,Beauty Lounge Lynzi Portobello,thebeautylounge.lynzi@outlook.com,1a21d54a4b187758,1a24425df9eca931,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-05T03:05:21Z,Portobello Nails,portobellobeautysalon15@gmail.com,1a21d4b9bd9117a2,1a24429d31fd34d9,£199 deposit / £499 total,PayPal + YES short,sent,90m short conversion close
+2026-12-05T04:00:47Z,Poppy Cafe Stockbridge,poppycafestockbridge@gmail.com,1a21d4b92a158a87,1a2445c94f442215,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-05T04:05:06Z,Quaid freelance hair Musselburgh,quaid.enquiries@gmail.com,1a21d8e625c52bb4,1a244608b572bb85,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-05T04:30:43Z,The Heating Guy Edinburgh,stevenrcrease@outlook.com,1a21d54a820a1949,1a24477fb09ac6a7,£199 deposit / £499 total,PayPal + YES short,sent,90m cadence short conversion close
+2026-12-05T04:35:06Z,New Era Beauty Port Seton,contact.newerabeauty@gmail.com,1a21e525f9a855c6,1a2447bfedf5ccc2,£199 deposit / £499 total,PayPal + YES short,sent,90m cadence short conversion close
+2026-12-05T06:00:50Z,Twenty 7 Studio Winchburgh,twenty7studioco@gmail.com,1a21e526673c58ec,1a244ca7cd8752d4,£199 deposit / £499 total,PayPal + YES short,sent,90m cadence short conversion close
+2026-12-05T06:05:15Z,Mirror Image Inverkeithing,mibarbershop428@gmail.com,1a21e529ba76272d,1a244ce86cc5dc86,£199 deposit / £499 total,PayPal + YES short,sent,90m cadence short conversion close
+2026-12-05T07:30:35Z,Marky's Barbers Grangemouth,markysbarbers@gmail.com,1a21e6ee54b55127,1a2451ca736be5e5,£199 deposit / £499 total,PayPal + YES short,sent,90m cadence short conversion close
+2026-12-05T07:34:58Z,Salon 10 Dalgety Bay,lesleysalon10@gmail.com,1a21e527eb9336e6,1a24520abfebef5e,£199 deposit / £499 total,PayPal + YES short,sent,90m cadence short conversion close
+2026-12-05T09:00:49Z,Artisan Perth,artisan.perth@gmail.com,1a21e8b36a4d925d,1a2456f438f4fe56,£199 deposit / £499 total,PayPal + YES short,sent,90m cadence short conversion close
+2026-12-05T09:05:14Z,Dec the Barber Perth,decthebarber1996@gmail.com,1a21e8b2c8dde0d1,1a245734da8a2068,£199 deposit / £499 total,PayPal + YES short,sent,90m cadence short conversion close
+2026-12-05T10:00:51Z,International Cafe Perth,internationalcafeperth@gmail.com,1a21e8b31ee9be46,1a245a63a3650e11,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-05T10:07:29Z,Tibbie's Selkirk,tibbiesinselkirk@gmail.com,1a21e6f0fd361921,1a245ac4e98a1348,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-05T12:00:46Z,Abbey Bridge Coffee Jedburgh,abbeybridgecoffee@gmail.com,1a21e6f05cf27df9,1a2461405e66210c,£199 deposit / £499 total,PayPal + YES short,sent,90m cadence short conversion close
+2026-12-05T12:05:10Z,Blendz Barbershop Selkirk,blendz16barbershop@gmail.com,1a21e6efff0d2943,1a246180c88fce7c,£199 deposit / £499 total,PayPal + YES short,sent,90m cadence short conversion close
+2026-12-05T13:30:38Z,Apples for Jam Melrose,afjmelrose@gmail.com,1a21e6f090e9ca10,1a246664bdd85d44,£199 deposit / £499 total,PayPal + YES short,sent,90m cadence short conversion close
+2026-12-05T13:35:02Z,World Class Barbers Galashiels,worldclassbarberss@gmail.com,1a21e52bbc089566,1a2466a50847c2f1,£199 deposit / £499 total,PayPal + YES short,sent,90m cadence short conversion close
+2026-12-05T15:00:47Z,Hairbysoul Galashiels,hairbysoul@gmail.com,1a21e52b44df4b82,1a246b8d16ee41dd,£199 deposit / £499 total,PayPal + YES short,sent,90m cadence short conversion close
+2026-12-05T15:05:12Z,TIJ Barbers Galashiels,theitalianjobbarber@gmail.com,1a21e52b166e2942,1a246bcdcf429482,£199 deposit / £499 total,PayPal + YES short,sent,90m cadence short conversion close
+2026-12-05T16:00:26Z,Courtyard Cafe Kailzie,courtyardcafebookings@gmail.com,1a21e529c91f9567,1a246ef718b62a85,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-05T16:04:54Z,Head2Tailz Dog Grooming,annika.hayden@gmail.com,1a21ddd46b97a74b,1a246f3870c95f0b,£199 deposit / £499 total,PayPal + YES short,sent,2h-watch short conversion close
+2026-12-05T18:03:52Z,Diamond Beauty Bonnyrigg,diamondbeautybonnyrigg@gmail.com,1a22f2baf2ba492c,1a24760721213bc5,£199 deposit / £499 total,PayPal + YES short,sent,6h-check short conversion close
+2026-12-05T18:08:21Z,ASK Beauty Paisley,askbeauty143@gmail.com,1a22a2162c5c0886,1a247648c4d64d1b,£199 deposit / £499 total,PayPal + YES short,sent,6h-check short conversion close
+2026-12-05T19:30:33Z,Nails By Hope Wick,beautybyhope2023@gmail.com,1a22ae24505fb6ea,1a247afcd62a630a,£199 deposit / £499 total,PayPal + YES short,sent,90m cadence short conversion close
+2026-12-05T19:35:02Z,Blush Beauty Bathgate,blushbeautyandnails35@gmail.com,1a2241c68ab4633d,1a247b3e923d6b6c,£199 deposit / £499 total,PayPal + YES short,sent,90m cadence short conversion close
