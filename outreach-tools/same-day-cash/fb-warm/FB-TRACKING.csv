@@ -1,0 +1,283 @@
+timestamp_utc,date_toronto,channel,town,target_name,action,direction,copy_variant,outcome,deposit_gbp,notes,logged_by
+2026-11-28T21:39:54Z,2026-11-28,marketplace,n/a,Facebook Marketplace,session_check,outbound,n/a,blocked_login,0,"Logged-out wall: Email/phone + Password + Log In. Geo default Ashburn VA. Cannot create listing or DM.",fb-warm-worker
+2026-11-28T21:39:54Z,2026-11-28,facebook_groups,Bonnyrigg,Bonnyrigg buy and sell search,session_check,outbound,n/a,blocked_login,0,"groups search URL returned Not Found without auth",fb-warm-worker
+2026-11-28T21:39:54Z,2026-11-28,marketplace,n/a,Create listing,session_check,outbound,n/a,blocked_login,0,"/marketplace/create/ still shows login banner; no seller compose",fb-warm-worker
+2026-11-28T22:15:27Z,2026-11-28,gmail_warm,Glasgow,Gyromania,warm_deposit_close,outbound,yes_reply_cta,sent,0,"Threaded reply £199/£499 YES CTA; msg 1a2242bcbceb6e04",fb-warm-worker
+2026-11-28T22:15:27Z,2026-11-28,gmail_warm,Glasgow,Élan,warm_deposit_close,outbound,yes_reply_cta,sent,0,"Threaded reply; msg 1a2242fd2fb26de8",fb-warm-worker
+2026-11-28T22:15:27Z,2026-11-28,gmail_warm,Edinburgh,Asian Hair Salon,warm_deposit_close,outbound,yes_reply_cta,sent,0,"Threaded reply; msg 1a224334b7c9347c",fb-warm-worker
+2026-11-28T22:15:27Z,2026-11-28,gmail_warm,Edinburgh,meh. coffee,warm_deposit_close,outbound,yes_reply_cta,sent,0,"Threaded reply; msg 1a22436b40843ed9",fb-warm-worker
+2026-11-28T22:15:27Z,2026-11-28,gmail_warm,Bruxelles,Hair Avenue 22,warm_deposit_close,outbound,yes_reply_cta_fr,sent,0,"Threaded FR reply OUI; msg 1a2243a22b8932a0",fb-warm-worker
+2026-11-28T22:15:27Z,2026-11-28,marketplace,n/a,Facebook retry,session_check,outbound,n/a,blocked_login,0,"Still See more on Facebook modal",fb-warm-worker
+2026-11-28T22:15:27Z,2026-11-28,gumtree,Scotland,post ad,session_check,outbound,n/a,blocked_login,0,"Redirected to Gumtree login",fb-warm-worker
+2026-11-28T22:15:27Z,2026-11-28,nextdoor,UK,nextdoor.co.uk,session_check,outbound,n/a,blocked_login,0,"Log in / Sign up only",fb-warm-worker
+2026-11-28T22:15:27Z,2026-11-28,stripe_zapier,n/a,create_payment_link,auth_probe,outbound,n/a,needs_auth,0,"Stripe actions enabled; needs_auth=true cannot create £199 link",fb-warm-worker
+2026-11-28T22:54:58Z,2026-11-28,gmail_warm,multi,8x_paypal_closes,warm_deposit_close,outbound,paypal_199,sent,0,"Batch: Gyromania Elan Aberdeen JH Killner AsianHair NorthernPainters SmartMovers",fb-warm-worker
+2026-11-28T22:54:58Z,2026-11-28,system,n/a,timers,rearm_24_7,outbound,n/a,armed,0,"90m+2h+6h+uk-morning rearmed",fb-warm-worker
+2026-11-28T23:12:48Z,2026-11-28,gmail_warm,multi,6x_paypal_batch2,warm_deposit_close,outbound,paypal_199,sent,0,"meh HairAvenue Hombres PrettyPaws WeeCoffee BareBeauty",fb-warm-worker
+2026-11-28T23:12:48Z,2026-11-28,system,n/a,inbox_sweep,reply_watch,inbound,n/a,none,0,"0 YES 0 deposits",fb-warm-worker
+2026-11-29T00:09:22Z,2026-11-28,gmail_warm,multi,3x_paypal_cadence,warm_deposit_close,outbound,paypal_199,sent,0,"Stockbridge Cascal Bijou",fb-warm-worker
+2026-11-29T00:09:22Z,2026-11-28,facebook,marketplace,login_retry,session_check,outbound,n/a,blocked,0,"Log in to Facebook still required",fb-warm-worker
+2026-11-29T00:09:22Z,2026-11-28,system,n/a,inbox_sweep,reply_watch,inbound,n/a,none,0,"0 YES 0 deposits cadence wake",fb-warm-worker
+2026-11-29T00:14:41Z,2026-11-28,gmail_warm,multi,2x_paypal_6h,warm_deposit_close,outbound,paypal_199,sent,0,"SlyFox HarrisonMotors",fb-warm-worker
+2026-11-29T00:14:41Z,2026-11-28,system,n/a,inbox_sweep,6h_check,inbound,n/a,none,0,"0 YES 0 deposits",fb-warm-worker
+2026-11-29T00:23:40Z,2026-11-28,gmail_warm,multi,2x_paypal_2h,warm_deposit_close,outbound,paypal_199,sent,0,"Claremont LMQ",fb-warm-worker
+2026-11-29T00:23:40Z,2026-11-28,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"0 YES 0 deposits",fb-warm-worker
+2026-11-29T00:29:10Z,2026-11-28,gmail_warm,multi,2x_paypal_rule_update,warm_deposit_close,outbound,paypal_199,sent,0,"ColorDash Bayswater",fb-warm-worker
+2026-11-29T00:29:10Z,2026-11-28,system,n/a,parent_rule,comms_update,outbound,n/a,armed,0,"Parent only YES/deposit/new hard blocker; silent on £0",fb-warm-worker
+2026-11-29T01:39:08Z,2026-11-28,gmail_warm,multi,3x_paypal_cadence,warm_deposit_close,outbound,paypal_199,sent,0,"TrimBin Karizma Crimson8",fb-warm-worker
+2026-11-29T01:39:08Z,2026-11-28,facebook,marketplace,login_retry,session_check,outbound,n/a,blocked,0,"still Log in wall (known)",fb-warm-worker
+2026-11-29T01:39:08Z,2026-11-28,system,n/a,inbox_sweep,cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T02:05:00Z,2026-11-28,gmail_warm,multi,2x_paypal_2h,warm_deposit_close,outbound,paypal_199,sent,0,"Bonheur TwinsBarbershop",fb-warm-worker
+2026-11-29T02:05:00Z,2026-11-28,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T03:09:30Z,2026-11-28,gmail_warm,multi,3x_paypal_cadence,warm_deposit_close,outbound,paypal_199,sent,0,"SpaNails LeithDomestics FraochHouse",fb-warm-worker
+2026-11-29T03:09:30Z,2026-11-28,facebook,marketplace,login_retry,session_check,outbound,n/a,blocked,0,"still Log in wall (known)",fb-warm-worker
+2026-11-29T03:09:30Z,2026-11-28,system,n/a,inbox_sweep,cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T04:06:17Z,2026-11-28,gmail_warm,multi,2x_paypal_2h,warm_deposit_close,outbound,paypal_199,sent,0,"Plus48 LyndaMiller",fb-warm-worker
+2026-11-29T04:06:17Z,2026-11-28,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T04:39:28Z,2026-11-28,gmail_warm,multi,3x_paypal_cadence,warm_deposit_close,outbound,paypal_199,sent,0,"GadgetTech VIPNails MightyBarbers",fb-warm-worker
+2026-11-29T04:39:28Z,2026-11-28,facebook,marketplace,login_retry,session_check,outbound,n/a,blocked,0,"still Log in wall (known)",fb-warm-worker
+2026-11-29T04:39:28Z,2026-11-28,system,n/a,inbox_sweep,cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T06:09:56Z,2026-11-29,gmail_warm,multi,3x_paypal_6h,warm_deposit_close,outbound,paypal_199,sent,0,"Conifers EasternSpices MoreAndCo",fb-warm-worker
+2026-11-29T06:09:56Z,2026-11-29,facebook,marketplace,login_retry,session_check,outbound,n/a,blocked,0,"still Log in wall (known)",fb-warm-worker
+2026-11-29T06:09:56Z,2026-11-29,system,n/a,inbox_sweep,6h_check,inbound,n/a,none,0,"0 YES 0 deposits parent-silent; cool-down still on",fb-warm-worker
+2026-11-29T06:20:21Z,2026-11-29,gmail_warm,multi,2x_paypal_cadence_stack,warm_deposit_close,outbound,paypal_199,sent,0,"CityRoadGarage Kruisweg51",fb-warm-worker
+2026-11-29T06:20:21Z,2026-11-29,system,n/a,inbox_sweep,cadence_stack,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T06:28:34Z,2026-11-29,gmail_warm,multi,2x_paypal_2h_stack,warm_deposit_close,outbound,paypal_199,sent,0,"Eskquire Salon36",fb-warm-worker
+2026-11-29T06:28:34Z,2026-11-29,system,n/a,inbox_sweep,2h_stack,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T07:30:44Z,2026-11-29,gmail_warm,multi,3x_paypal_uk_morning,warm_deposit_close,outbound,paypal_199,sent,0,"HairByCheryl Loons BreakoutCafe cool-down lifted",fb-warm-worker
+2026-11-29T07:30:44Z,2026-11-29,system,n/a,inbox_sweep,uk_morning_cooldown,inbound,n/a,none,0,"0 YES 0 deposits parent-silent; cool-down lifted; no LEADS-QUEUE",fb-warm-worker
+2026-11-29T07:42:00Z,2026-11-29,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"HappyNails QueenNails SkyNails",fb-warm-worker
+2026-11-29T07:42:00Z,2026-11-29,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T08:09:45Z,2026-11-29,gmail_warm,multi,3x_paypal_2h_watch,warm_deposit_close,outbound,paypal_199,sent,0,"AngelNailSpa MorrisPark JJNailSpa",fb-warm-worker
+2026-11-29T08:09:45Z,2026-11-29,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"0 YES 0 deposits parent-silent; timers rearmed",fb-warm-worker
+2026-11-29T09:10:00Z,2026-11-29,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"MasterFade HarbourNails LauraCampbell",fb-warm-worker
+2026-11-29T09:10:00Z,2026-11-29,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T10:10:00Z,2026-11-29,gmail_warm,multi,3x_paypal_2h_watch,warm_deposit_close,outbound,paypal_199,sent,0,"Embellish SideShed NailFactory",fb-warm-worker
+2026-11-29T10:10:00Z,2026-11-29,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T10:40:00Z,2026-11-29,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"ApplesForJam HollywoodWhitburn HomeBakingStA",fb-warm-worker
+2026-11-29T10:40:00Z,2026-11-29,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T12:10:00Z,2026-11-29,gmail_warm,multi,3x_paypal_2h_watch,warm_deposit_close,outbound,paypal_199,sent,0,"BraidsByCathy JXTStudio HomeBakeryPerth",fb-warm-worker
+2026-11-29T12:10:00Z,2026-11-29,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T12:20:00Z,2026-11-29,gmail_warm,multi,3x_paypal_90m_stack,warm_deposit_close,outbound,paypal_199,sent,0,"HollywoodKilmarnock FairyNails SkyNailsKirkcaldy",fb-warm-worker
+2026-11-29T12:20:00Z,2026-11-29,system,n/a,inbox_sweep,90m_stacked,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T12:29:30Z,2026-11-29,gmail_warm,multi,3x_paypal_6h_stack,warm_deposit_close,outbound,paypal_199,sent,0,"QueensBeauty LNails LuxuryPaisley",fb-warm-worker
+2026-11-29T12:29:30Z,2026-11-29,system,n/a,inbox_sweep,6h_stacked,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T13:40:00Z,2026-11-29,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"SkyStenhousemuir AIBeauty RoyalNailsCarnoustie",fb-warm-worker
+2026-11-29T13:40:00Z,2026-11-29,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T14:10:00Z,2026-11-29,gmail_warm,multi,3x_paypal_2h_watch,warm_deposit_close,outbound,paypal_199,sent,0,"MollysClaws WeeCrook ChanceAndTommys",fb-warm-worker
+2026-11-29T14:10:00Z,2026-11-29,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T15:10:30Z,2026-11-29,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"KoKoNails FashionNails IssahBarbering",fb-warm-worker
+2026-11-29T15:10:30Z,2026-11-29,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T16:11:10Z,2026-11-29,gmail_warm,multi,3x_paypal_2h_watch,warm_deposit_close,outbound,paypal_199,sent,0,"USANails NailsBySis FiveStarBathgate",fb-warm-worker
+2026-11-29T16:11:10Z,2026-11-29,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T16:41:10Z,2026-11-29,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"DiamondNails AshNails AyrNails",fb-warm-worker
+2026-11-29T16:41:10Z,2026-11-29,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T18:10:00Z,2026-11-29,gmail_warm,multi,3x_paypal_2h_watch,warm_deposit_close,outbound,paypal_199,sent,0,"FiveStarCumbernauld NailNook ConnectBarber",fb-warm-worker
+2026-11-29T18:10:00Z,2026-11-29,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T18:19:00Z,2026-11-29,gmail_warm,multi,3x_paypal_90m_stack,warm_deposit_close,outbound,paypal_199,sent,0,"JohnstoneNails LuxNails ForestKitchen",fb-warm-worker
+2026-11-29T18:19:00Z,2026-11-29,system,n/a,inbox_sweep,90m_stacked,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T18:31:20Z,2026-11-29,gmail_warm,multi,3x_paypal_6h_stack,warm_deposit_close,outbound,paypal_199,sent,0,"HollywoodHamilton KilmarnockNails SixNine",fb-warm-worker
+2026-11-29T18:31:20Z,2026-11-29,system,n/a,inbox_sweep,6h_stacked,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T19:39:50Z,2026-11-29,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"GreenBite GlasgowGrooming Shawlands",fb-warm-worker
+2026-11-29T19:39:50Z,2026-11-29,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T20:09:50Z,2026-11-29,gmail_warm,multi,3x_paypal_2h,warm_deposit_close,outbound,paypal_199,sent,0,"Marmaris RaysBarber CrownNails",fb-warm-worker
+2026-11-29T20:09:50Z,2026-11-29,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T21:09:50Z,2026-11-29,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"Haddington GlamourGrace LondonNails",fb-warm-worker
+2026-11-29T21:09:50Z,2026-11-29,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T22:09:50Z,2026-11-29,gmail_warm,multi,3x_paypal_2h,warm_deposit_close,outbound,paypal_199,sent,0,"Beautybykara bo.na MagnaCuts",fb-warm-worker
+2026-11-29T22:09:50Z,2026-11-29,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-29T22:39:50Z,2026-11-29,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"SkyLivingston EllieJones ABNails",fb-warm-worker
+2026-11-29T22:39:50Z,2026-11-29,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T00:09:50Z,2026-11-30,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"SkyElgin RoyalTroon RubyMorningside",fb-warm-worker
+2026-11-30T00:09:50Z,2026-11-30,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T00:23:10Z,2026-11-30,gmail_warm,multi,3x_paypal_2h_stack,warm_deposit_close,outbound,paypal_199,sent,0,"Floral Visualize K1Barber",fb-warm-worker
+2026-11-30T00:23:10Z,2026-11-30,system,n/a,inbox_sweep,2h_stacked,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T00:36:40Z,2026-11-30,gmail_warm,multi,3x_paypal_6h_stack,warm_deposit_close,outbound,paypal_199,sent,0,"TickledTrout SconeBarber NailLash",fb-warm-worker
+2026-11-30T00:36:40Z,2026-11-30,system,n/a,inbox_sweep,6h_stacked,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T01:43:50Z,2026-11-30,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"DreamNails KelsoNails NailQueen",fb-warm-worker
+2026-11-30T01:43:50Z,2026-11-30,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T02:09:50Z,2026-11-30,gmail_warm,multi,3x_paypal_2h,warm_deposit_close,outbound,paypal_199,sent,0,"Ardrossan FancyNails KerryBarber",fb-warm-worker
+2026-11-30T02:09:50Z,2026-11-30,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T03:10:50Z,2026-11-30,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"ChezNailz RoyalUddingston SalonCollective",fb-warm-worker
+2026-11-30T03:10:50Z,2026-11-30,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T04:09:50Z,2026-11-30,gmail_warm,multi,3x_paypal_2h,warm_deposit_close,outbound,paypal_199,sent,0,"Elegant Abby Scarra",fb-warm-worker
+2026-11-30T04:09:50Z,2026-11-30,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T04:39:50Z,2026-11-30,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"BeautyUnleashed LilysNail BarberOzzy",fb-warm-worker
+2026-11-30T04:39:50Z,2026-11-30,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T06:11:50Z,2026-11-30,gmail_warm,multi,3x_paypal_6h,warm_deposit_close,outbound,paypal_199,sent,0,"Peterhead NailsByJ Websters",fb-warm-worker
+2026-11-30T06:11:50Z,2026-11-30,system,n/a,inbox_sweep,6h_check,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T06:25:30Z,2026-11-30,gmail_warm,multi,3x_paypal_90m_stack,warm_deposit_close,outbound,paypal_199,sent,0,"AliBarber StirlingNailArt KatieNails",fb-warm-worker
+2026-11-30T06:25:30Z,2026-11-30,system,n/a,inbox_sweep,90m_stacked,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T06:39:10Z,2026-11-30,gmail_warm,multi,3x_paypal_2h_stack,warm_deposit_close,outbound,paypal_199,sent,0,"Callander MassBarber BarberRoad",fb-warm-worker
+2026-11-30T06:39:10Z,2026-11-30,system,n/a,inbox_sweep,2h_stacked,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T07:43:50Z,2026-11-30,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"HausOfSkill TTNails BeGlamorous",fb-warm-worker
+2026-11-30T07:43:50Z,2026-11-30,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T08:09:50Z,2026-11-30,gmail_warm,multi,3x_paypal_2h,warm_deposit_close,outbound,paypal_199,sent,0,"Bathgate NailArt NailsByLen",fb-warm-worker
+2026-11-30T08:09:50Z,2026-11-30,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T09:10:00Z,2026-11-30,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"ZZY USANails LuxePortGlasgow",fb-warm-worker
+2026-11-30T09:10:00Z,2026-11-30,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T10:09:50Z,2026-11-30,gmail_warm,multi,3x_paypal_2h,warm_deposit_close,outbound,paypal_199,sent,0,"GlamByGgi AngelCoatbridge HollywoodKilmarnock",fb-warm-worker
+2026-11-30T10:09:50Z,2026-11-30,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T10:39:50Z,2026-11-30,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"SugarRush MKBeauty HameBakery",fb-warm-worker
+2026-11-30T10:39:50Z,2026-11-30,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T12:09:50Z,2026-11-30,gmail_warm,multi,3x_paypal_2h,warm_deposit_close,outbound,paypal_199,sent,0,"MKNailland Sunflower PoshBarber",fb-warm-worker
+2026-11-30T12:09:50Z,2026-11-30,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"HameBakery NO (stop) 0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T12:23:50Z,2026-11-30,gmail_warm,multi,3x_paypal_6h,warm_deposit_close,outbound,paypal_199,sent,0,"Culloden OliviaPeach BareBeauty",fb-warm-worker
+2026-11-30T12:23:50Z,2026-11-30,system,n/a,inbox_sweep,6h_check,inbound,n/a,none,0,"0 YES 0 deposits HameNO logged parent-silent",fb-warm-worker
+2026-11-30T12:36:50Z,2026-11-30,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"LushCoatbridge BE4UTYBYN4T HollywoodShawlands",fb-warm-worker
+2026-11-30T12:36:50Z,2026-11-30,system,n/a,inbox_sweep,90m_cadence_stacked,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T13:39:50Z,2026-11-30,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"HollywoodBonnyrigg AKCakes PetesCafe",fb-warm-worker
+2026-11-30T13:39:50Z,2026-11-30,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T14:09:50Z,2026-11-30,gmail_warm,multi,3x_paypal_2h,warm_deposit_close,outbound,paypal_199,sent,0,"DiamondArbroath Montrose ColinsCuts",fb-warm-worker
+2026-11-30T14:09:50Z,2026-11-30,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T15:10:10Z,2026-11-30,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"SlicingIcing Knowes BarberBanff",fb-warm-worker
+2026-11-30T15:10:10Z,2026-11-30,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T16:09:50Z,2026-11-30,gmail_warm,multi,3x_paypal_2h,warm_deposit_close,outbound,paypal_199,sent,0,"Inverurie LuxuryDalkeith Johnstons",fb-warm-worker
+2026-11-30T16:09:50Z,2026-11-30,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T16:39:50Z,2026-11-30,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"ColourNail Jolie MaySa",fb-warm-worker
+2026-11-30T16:39:50Z,2026-11-30,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T18:09:50Z,2026-11-30,gmail_warm,multi,3x_paypal_2h,warm_deposit_close,outbound,paypal_199,sent,0,"ThreeLittleBakers Mearns Arbroath",fb-warm-worker
+2026-11-30T18:09:50Z,2026-11-30,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T18:23:30Z,2026-11-30,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"CakesBySandra GardenGirl HisGrooming",fb-warm-worker
+2026-11-30T18:23:30Z,2026-11-30,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T18:37:40Z,2026-11-30,gmail_warm,multi,3x_paypal_6h,warm_deposit_close,outbound,paypal_199,sent,0,"USAJohnstone BeautyNess LUXKirkintilloch",fb-warm-worker
+2026-11-30T18:37:40Z,2026-11-30,system,n/a,inbox_sweep,6h_check,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T19:39:20Z,2026-11-30,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"PamperedMelrose LUXPerth LUXGourock",fb-warm-worker
+2026-11-30T19:39:20Z,2026-11-30,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T20:09:50Z,2026-11-30,gmail_warm,multi,3x_paypal_2h,warm_deposit_close,outbound,paypal_199,sent,0,"SDPlumbing RoyalDalkeith Electroglow",fb-warm-worker
+2026-11-30T20:09:50Z,2026-11-30,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T21:10:50Z,2026-11-30,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"CristalClear LuxCarluke RubyMotherwell",fb-warm-worker
+2026-11-30T21:10:50Z,2026-11-30,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T22:10:45Z,2026-11-30,gmail_warm,multi,3x_paypal_2h,warm_deposit_close,outbound,paypal_199,sent,0,"NYNailMotherwell Saranail BeautyPaula",fb-warm-worker
+2026-11-30T22:10:45Z,2026-11-30,system,n/a,inbox_sweep,2h_reply_watch,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-11-30T22:39:05Z,2026-11-30,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"LRNailBar Linzis GentlemenBanchory",fb-warm-worker
+2026-11-30T22:39:05Z,2026-11-30,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-12-01T00:09:45Z,2026-12-01,gmail_warm,multi,3x_paypal_90m,warm_deposit_close,outbound,paypal_199,sent,0,"MichelleCathcart ChillBeauty VeniceTroon",fb-warm-worker
+2026-12-01T00:09:45Z,2026-12-01,system,n/a,inbox_sweep,90m_cadence,inbound,n/a,none,0,"0 YES 0 deposits parent-silent",fb-warm-worker
+2026-12-01T00:22:45Z,6h-check,inbox sweep + 3 closes (Dalgety Bay, Sunny Nail, USA Kirkcaldy),0 YES / £0,paypal live
+2026-12-01T00:36:20Z,2h-watch,inbox sweep + 3 closes (Lochaber, Rothesay, Cici),0 YES / £0,paypal live
+2026-12-01T01:39:43Z,90m-cadence,inbox sweep + 3 closes (Sabai, Greens, 9 Brothers),0 YES / £0,paypal live
+2026-12-01T02:12:03Z,2h-watch,inbox sweep + 3 closes (Crookston, Roman Cut, Justformen),0 YES / £0,paypal live
+2026-12-01T03:11:26Z,90m-cadence,inbox sweep + 3 closes (Legendary, Cave Aberdeen, Cave Peterhead),0 YES / £0,paypal live
+2026-12-01T04:09:17Z,2h-watch,inbox sweep + 3 closes (Leven, Brow Springburn, Luxury Anniesland),0 YES / £0,paypal live
+2026-12-01T04:39:08Z,90m-cadence,inbox sweep + 3 closes (Musselburgh Nails, Heaven Nails, Fire & Rye),0 YES / £0,paypal live
+2026-12-01T06:09:19Z,90m-cadence,inbox sweep + 3 closes (Vera, Samurai, Homegrown),0 YES / £0,paypal live
+2026-12-01T06:22:52Z,6h-check,inbox sweep + 3 closes (Casa, Neat, Cruive),0 YES / £0,paypal live
+2026-12-01T06:35:59Z,2h-watch,inbox sweep + 3 closes (Oh Crumbs, Birch, Chief's Heid),0 YES / £0,paypal live
+2026-12-01T07:39:12Z,90m-cadence,inbox sweep + 3 closes (Nico, Beehive, ST Barber),0 YES / £0,paypal live
+2026-12-01T08:09:13Z,2h-watch,inbox sweep + 3 closes (Woodlands, Pulse, Word of Mouth),0 YES / £0,paypal live
+2026-12-01T09:09:40Z,90m-cadence,inbox sweep + 3 closes (Damfine, Cailness, Western Barber),0 YES / £0,paypal live
+2026-12-01T10:09:55Z,2h-watch,inbox sweep + 3 closes (SD Barbering, Toni Marlow, Tomorrow Is Another Day),0 YES / £0,paypal live
+2026-12-01T10:38:58Z,90m-cadence,inbox sweep + 3 closes (Coffee House Montrose, LuLu Whitburn, Kingsman Bathgate),0 YES / £0,paypal live
+2026-12-01T12:09:07Z,6h-check,inbox sweep + 3 closes (McIntee, Highland Haven, Dani Cuts),0 YES / £0,paypal live
+2026-12-01T12:21:56Z,2h-watch,inbox sweep + 3 closes (Eclipz, Cafe Scozzese, Close Cut),0 YES / £0,paypal live
+2026-12-01T12:34:46Z,90m-cadence,inbox sweep + 3 closes (Unique To You, Village Cafe, GTs Cafe Skye),0 YES / £0,paypal live
+2026-12-01T13:39:12Z,90m-cadence,inbox sweep + 3 closes (Royal Cafe, Cuts Joanne, Cafe Cabana),0 YES / £0,paypal live
+2026-12-01T14:10:40Z,2h-watch,inbox sweep + 3 closes (Peerie Shop, Peedie Salon, Quarter Cake),0 YES / £0,paypal live
+2026-12-01T15:09:20Z,90m-cadence,inbox sweep + 3 closes (Jadmie, Prestige Plumbing, Coffee Belleview),0 YES / £0,paypal live
+2026-12-01T16:09:22Z,2h-watch,inbox sweep + 3 closes (Snug Alves, Gilmerton Barber, Zayn Stonehaven),0 YES / £0,paypal live
+2026-12-01T16:39:12Z,90m-cadence,inbox sweep + 3 closes (Urban Cutz, El Clasico, Hair By Gregor),0 YES / £0,paypal live
+2026-12-01T18:09:38Z,6h-check,inbox sweep + 3 closes (Uddin Cuts, Rendezvous Cafe, Freak Boutique),0 YES / £0,paypal live
+2026-12-01T18:22:28Z,90m-cadence,inbox sweep + 3 closes (MY SPACE Barber, Bridge Cafe Oban, Isle of Lismore Cafe),0 YES / £0,paypal live
+2026-12-01T18:35:36Z,2h-watch,inbox sweep + 3 closes (Little Bay, Gordon Family Barber, Cafe Casablanca),0 YES / £0,paypal live
+2026-12-01T19:39:13Z,90m-cadence,inbox sweep + 3 closes (Barber Ryan, CoCo Beauty, Grounded Cafe),0 YES / £0,paypal live
+2026-12-01T20:09:29Z,2h-watch,inbox sweep + 3 closes (Billy Cafe, Blond Noir, Cool Cut),0 YES / £0,paypal live
+2026-12-01T21:09:28Z,90m-cadence,inbox sweep + 3 closes (Beauty Gem, Cafe Rhu, Salon 17),0 YES / £0,paypal live
+2026-12-01T22:09:44Z,2h-watch,inbox sweep + 3 closes (CK Hair, Danny Barber, Sandra Cafe),0 YES / £0,paypal live
+2026-12-01T22:39:26Z,90m-cadence,inbox sweep + 3 closes (Unique Cuts, Kaz Barber, Lookout Troon),0 YES / £0,paypal live
+2026-12-02T22:09:21Z,2h-watch,inbox sweep + 3 closes (Marti Howard, Bankie Beauty, Barber Barber),0 YES / £0,paypal live
+2026-12-02T22:39:18Z,90m-cadence,inbox sweep + 3 closes (Barber at Cross, Sportsman, Fresh Fade),0 YES / £0,paypal live
+2026-12-03T00:09:12Z,90m-cadence,inbox sweep + 3 closes (Bishopbriggs, BRBR, Barber Groom),0 YES / £0,paypal live
+2026-12-03T00:22:37Z,2h-watch,inbox sweep + 3 closes (Salon Ivy, Eclipse Hair, Cara Ferguson),0 YES / £0,paypal live
+2026-12-03T00:35:50Z,6h-check,inbox sweep + 3 closes (Roasters, GABI, MECOs),0 YES / £0,paypal live
+2026-12-03T06:42:32Z,3-day-resume,inbox chase + log Restyled/Carabella + 2 closes (Steeltown, Fade Cut),0 YES / £0 / 0 replies,paypal live conversion trial
+2026-12-03T07:34:56Z,90m-cadence,inbox chase + 2 closes (Buzzin, Kerry Blossom),0 YES / £0 / 0 replies,paypal live conversion trial
+2026-12-03T08:05:29Z,2h-watch,inbox chase + 2 closes (Solea, Rumours),0 YES / £0 / 0 replies,paypal live conversion trial
+2026-12-03T09:05:39Z,90m-cadence,inbox chase + 2 closes (Belters, Dimension),0 YES / £0 / 0 replies,paypal live conversion trial
+2026-12-03T10:05:17Z,2h-watch,inbox chase + 2 closes (Cambuslang Nails, Nail Envy EK),0 YES / £0 / 0 replies,paypal live conversion trial
+2026-12-03T10:35:09Z,90m-cadence,inbox chase + 2 closes (Beautiful Nails Clydebank, Turtley Tasty),0 YES / £0 / 0 replies,paypal live conversion trial
+2026-12-03T12:15:15Z,2h-watch,inbox chase + 2 closes (Rebel Rose, Royal Nails EK),0 YES / £0 / 0 replies,paypal live conversion trial
+2026-12-03T12:24:12Z,90m-cadence,stacked wake + 2 closes (Cherry Nail Box, Hana Nail Spa),0 YES / £0 / 0 replies,paypal live conversion trial
+2026-12-03T12:33:16Z,6h-check,inbox chase + 2 closes (Stef's Barbers Forfar, Single Malt Baking),0 YES / £0 / 0 replies,paypal live conversion trial
+2026-12-03T13:34:48Z,90m-cadence,inbox chase + 2 closes (USA Nails Johnstone, Beauty-Ness Dingwall),0 YES / £0 / 0 replies,paypal live conversion trial
+2026-12-03T14:04:52Z,2h-watch,inbox chase + 2 short closes (House of Cake Livingston, Hollywood Nails Stirling),0 YES / £0 / 0 replies,paypal live conversion trial short copy
+2026-12-03T15:04:58Z,90m-cadence,inbox chase + 2 short closes (Summer Nails Dunfermline, Nail Room by Caitlin),0 YES / £0 / 0 replies,paypal live conversion trial short copy
+2026-12-03T16:04:53Z,2h-watch,inbox chase + 2 short closes (Dorothy Mullery, Floral Nail Falkirk),0 YES / £0 / 0 replies,paypal live conversion trial short copy
+2026-12-03T16:34:54Z,90m-cadence,inbox chase + 2 short closes (Flamingo Airdrie, Nails For You Falkirk),0 YES / £0 / 0 replies,paypal live conversion trial short copy
+2026-12-03T18:04:52Z,2h-watch,inbox chase + 2 short closes (Hollywood Broxburn, Luxury Barrhead),0 YES / £0 / 0 replies,paypal live conversion trial short copy
+2026-12-03T18:13:51Z,90m-cadence,stacked wake + 2 short closes (O'Délice Inverness, Helmi's Bakery),0 YES / £0 / 0 replies,paypal live conversion trial short copy
+2026-12-03T18:23:01Z,6h-check,inbox chase + 2 short closes (Absolute Beauty Polmont, Kennedy Cuts Bannockburn),0 YES / £0 / 0 replies,paypal live conversion trial short copy
+2026-12-03T19:35:03Z,90m-cadence,inbox chase + 2 short closes (Dynamix Carluke, Hidden Gem Bonnybridge),0 YES / £0 / 0 replies,paypal live conversion trial short copy
+2026-12-03T20:05:10Z,2h-watch,inbox chase + 2 short closes (Lilly Lu Biggar, Man Cave Callander),0 YES / £0 / 0 replies,paypal live conversion trial short copy
+2026-12-03T21:04:48Z,90m-cadence,inbox chase + 2 short closes (Paula Belle Bonnybridge, Belles Barbers),0 YES / £0 / 0 replies,paypal live conversion trial short copy
+2026-12-03T22:04:54Z,2h-watch,inbox chase + 2 short closes (Ben Ledi Coffee, Hair at JJs Callander),0 YES / £0 / 0 replies,paypal live conversion trial short copy
+2026-12-03T22:34:54Z,90m-cadence,inbox chase + 2 short closes (Istanbul Dunblane, Choices Deli),0 YES / £0 / 0 replies,paypal live conversion trial short copy
+2026-12-04T00:05:20Z,6h-check,inbox chase + 2 short closes (Atrium Callander, Tin Can Dunblane),0 YES / £0 / 0 replies,paypal live conversion trial short copy
+2026-12-04T00:14:20Z,90m-cadence,stacked wake + 2 short closes (Beech Tree Dunblane, LJWilson Crieff),0 YES / £0 / 0 replies,paypal live conversion trial short copy
+2026-12-04T00:23:05Z,2h-watch,stacked wake + 2 short closes (Neroli Dunblane, Aroma Biggar),0 YES / £0 / 0 replies,paypal live conversion trial short copy
+2026-12-04T01:34:53Z,90m-cadence,inbox chase + 2 short closes (Arcadia Biggar, Coco's Beauty Dundee),0 YES / £0 / 0 replies,paypal live conversion trial short copy
+2026-12-04T02:06:11Z,2h-watch,inbox chase + 2 short closes (Raf's Barber Dundee, Cheryl Anstruther),0 YES / £0 / 0 replies,paypal live conversion trial short copy
+2026-12-04T03:05Z,90m-cadence,inbox0,CafeWynd+RagDolls,0YES,0GBP
+2026-12-04T04:05Z,2h-watch,inbox0,Baykutz+CafeFresh,0YES,0GBP
+2026-12-04T04:35Z,90m-cadence,inbox0,KOSTA+Pagan,0YES,0GBP
+2026-12-04T06:05Z,6h-check,inbox0,FadeZ+SamsBonnyrigg,0YES,0GBP
+2026-12-04T06:05Z,6h-check,inbox0,FadeZ+SamsBonnyrigg,0YES,0GBP
+2026-12-04T06:14Z,90m-stacked,inbox0,Dollhouse+FIHair,0YES,0GBP
+2026-12-04T06:23Z,2h-stacked,inbox0,Opal+ZaZa,0YES,0GBP
+2026-12-04T07:35Z,90m-cadence,inbox0,Elysian+Elevate,0YES,0GBP
+2026-12-04T08:05Z,2h-watch,inbox0,Roj+LivingstonBarber,0YES,0GBP
+2026-12-04T09:05Z,90m-cadence,inbox0,MrJim+Nosh,0YES,0GBP
+2026-12-04T10:05Z,2h-watch,inbox0,Untitled+Warehouse,0YES,0GBP
+2026-12-04T10:35Z,90m-cadence,inbox0,VGBeauty+ACBeans,0YES,0GBP
+2026-12-04T12:05Z,2h-watch,inbox0,MOCS+Sorrel,0YES,0GBP
+2026-12-04T12:14Z,90m-stacked,inbox0,Luxe+Jenna,0YES,0GBP
+2026-12-04T12:23Z,6h-stacked,inbox0,Istanbul+BossCuts,0YES,0GBP
+2026-12-04T13:35Z,90m-cadence,inbox0,Crossgates+Sammis,0YES,0GBP
+2026-12-04T14:05Z,2h-watch,inbox0,Oura+KMBeauty,0YES,0GBP
+2026-12-04T15:05Z,90m,inbox0,Moustache+AlanCuts,0YES,0GBP
+2026-12-04T16:05Z,2h-watch,inbox0,Honeybee+LuLus,0YES,0GBP
+2026-12-04T16:35Z,90m,inbox0,Chapmans+BeautyBarn,0YES,0GBP
+2026-12-04T18:05Z,2h-watch,inbox0,CakeCafe+GoodBeauty,0YES,0GBP
+2026-12-04T19:35Z,90m,inbox0,Santori+Treehouse,0YES,0GBP
+2026-12-04T20:05Z,2h-watch,inbox0,Mosso+Carnethy,0YES,0GBP
+2026-12-04T21:05Z,90m,inbox0,CutTide+BeYou,0YES,0GBP,skip Brash Beauty bounce
+2026-12-04T22:05Z,2h-watch,inbox0,Creation+Hermosa,0YES,0GBP
+2026-12-04T22:35Z,90m,inbox0,Cafe24+ThatGuy,0YES,0GBP
+2026-12-05T00:06Z,midnight-heartbeat,inbox0,SOHO+Woofers,0YES,0GBP,rearmed missing wake timers
+2026-12-05T01:35Z,90m,inbox0,LadyBoss+Pinkie,0YES,0GBP
+2026-12-05T02:05Z,2h-watch,inbox0,Oliwia+Preets,0YES,0GBP
+2026-12-05T03:05Z,90m,inbox0,Lynzi+PortobelloNails,0YES,0GBP
+2026-12-05T04:05Z,2h-watch,inbox0,Poppy+Quaid,0YES,0GBP
+2026-12-05T04:35Z,90m-cadence,inbox0,HeatingGuy+NewEra,0YES,0GBP
+2026-12-05T06:05Z,90m-cadence,inbox0,Twenty7+MirrorImage,0YES,0GBP
+2026-12-05T07:35Z,90m-cadence,inbox0,Markys+Salon10,0YES,0GBP
+2026-12-05T09:05Z,90m-cadence,inbox0,Artisan+DecPerth,0YES,0GBP
+2026-12-05T10:07Z,2h-watch,inbox0,IntlCafe+Tibbies,0YES,0GBP
+2026-12-05T10:30Z,90m-cadence,stacked-noop,mins22.8,0YES,0GBP
+2026-12-05T12:05Z,90m-cadence,inbox0,AbbeyBridge+Blendz,0YES,0GBP
+2026-12-05T12:05Z,2h-watch,stacked-noop,mins0.7,0YES,0GBP
+2026-12-05T12:06Z,6h-check,stacked-noop,mins1.2,0YES,0GBP
+2026-12-05T13:35Z,90m-cadence,inbox0,ApplesJam+WorldClass,0YES,0GBP
+2026-12-05T14:00Z,2h-watch,stacked-noop,mins25.4,0YES,0GBP
+2026-12-05T15:05Z,90m-cadence,inbox0,Hairbysoul+TIJ,0YES,0GBP
+2026-12-05T16:05Z,2h-watch,inbox0,Courtyard+Head2Tailz,0YES,0GBP
+2026-12-05T16:30Z,90m-cadence,stacked-noop,mins26.0,0YES,0GBP
+2026-12-05T18:08Z,6h-check,inbox0,DiamondBeauty+ASKBeauty,0YES,0GBP
+2026-12-05T18:09Z,2h-watch,stacked-noop,mins1.0,0YES,0GBP
+2026-12-05T18:10Z,90m-cadence,stacked-noop,mins1.4,0YES,0GBP
+2026-12-05T19:35Z,90m-cadence,inbox0,NailsByHope+BlushBeauty,0YES,0GBP
+2026-12-05T20:01Z,2h-watch,stacked-noop,mins25.6,0YES,0GBP
+2026-12-05T21:05Z,90m-cadence,inbox0,ElegantModanero+LuxNails,0YES,0GBP
+2026-12-05T22:06Z,2h-watch,inbox0,AngelNails+CafeWillow,0YES,0GBP
+2026-12-05T22:30Z,90m-cadence,stacked-noop,mins23.8,0YES,0GBP
+2026-12-06T00:05Z,6h-check,inbox0,DianaBakery+StevenstonNails,0YES,0GBP
+2026-12-06T00:05Z,90m-cadence,stacked-noop,mins0.4,0YES,0GBP
+2026-12-06T00:06Z,2h-watch,stacked-noop,mins0.9,0YES,0GBP
+2026-12-06T01:35Z,90m-cadence,inbox0,LetsNailItEllon+HayleysNailRoom,0YES,0GBP
+2026-12-06T02:00Z,2h-watch,stacked-noop,mins25.4,0YES,0GBP
+2026-12-06T03:05Z,90m-cadence,inbox0,CrieffNail+MYNailsDumfries,0YES,0GBP
+2026-12-06T04:05Z,2h-watch,inbox0,LochnagarCafe+CafeNo44,0YES,0GBP
+2026-12-06T04:30Z,90m-cadence,stacked-noop,mins25.4,0YES,0GBP
+2026-12-06T06:05Z,2h-watch,inbox0,NiamhBakery+EvasBakery,0YES,0GBP
+2026-12-06T06:06Z,6h-check,stacked-noop,mins0.5,0YES,0GBP
+2026-12-06T06:06Z,90m-cadence,stacked-noop,mins0.9,0YES,0GBP
