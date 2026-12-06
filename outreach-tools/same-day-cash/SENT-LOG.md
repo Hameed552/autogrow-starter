@@ -776,3 +776,11 @@ YES 0 · £0 · replies 0. Never Sunnyside.
 
 **UK Sun 6 Dec day count:** 8/15. Queue **27**. Next: Keil Bakes Oban.
 **Trial copy-C batch:** 6/20. YES 0 · £0 · replies 0.
+
+## Sun 6 Dec ~02:00–02:06 UTC — cycle send (copy-C)
+
+| Keil Bakes Oban | keilbakes01@gmail.com | 1a24914f8834758f | SENT (copy-C+PayPal) ~02:00 UTC |
+| Nook Bakery Argyll | nookargyll@gmail.com | 1a24919c3b4bfc32 | SENT (copy-C+PayPal) ~02:06 UTC |
+
+**UK Sun 6 Dec day count:** 10/15. Queue **25**. Next: Nikki's Cafe Stonehaven.
+**Trial copy-C batch:** 8/20. YES 0 · £0 · replies 0.
