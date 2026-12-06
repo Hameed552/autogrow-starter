@@ -279,3 +279,4 @@ timestamp_utc,date_toronto,channel,town,target_name,action,direction,copy_varian
 2026-12-06T04:05Z,2h-watch,inbox0,LochnagarCafe+CafeNo44,0YES,0GBP
 2026-12-06T04:30Z,90m-cadence,stacked-noop,mins25.4,0YES,0GBP
 2026-12-06T06:05Z,2h-watch,inbox0,NiamhBakery+EvasBakery,0YES,0GBP
+2026-12-06T06:06Z,6h-check,stacked-noop,mins0.5,0YES,0GBP
