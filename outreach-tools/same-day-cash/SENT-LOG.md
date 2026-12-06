@@ -768,3 +768,11 @@ YES 0 · £0 · replies 0. Never Sunnyside.
 
 **UK Sun 6 Dec day count:** 6/15. Queue **29**. Next: Beauty and the Nails South Queensferry.
 **Trial copy-C batch:** 4/20. YES 0 · £0 · replies 0.
+
+## Sun 6 Dec ~01:30–01:36 UTC — cycle send (copy-C)
+
+| Beauty and the Nails South Queensferry | beautyandthenails2017@gmail.com | 1a248f9c00d6376b | SENT (copy-C+PayPal) ~01:30 UTC |
+| John Donald Baker Portsoy | johndonaldbakerportsoy@gmail.com | 1a248fe884ac20ad | SENT (copy-C+PayPal) ~01:36 UTC |
+
+**UK Sun 6 Dec day count:** 8/15. Queue **27**. Next: Keil Bakes Oban.
+**Trial copy-C batch:** 6/20. YES 0 · £0 · replies 0.
