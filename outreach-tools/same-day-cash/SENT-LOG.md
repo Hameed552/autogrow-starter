@@ -752,3 +752,11 @@ Variant B ("Locals looking… / website this week?") started — still £199/£4
 **Trial copy-B batch:** **20/20 KILLED** (0 replies) → switch to **copy-C** next cycle.
 **Copy-C (new):** shorter direct close — "[Business] still has no booking page of your own. I can put hours + book-online live this week: £199 deposit · £499 total + PayPal. Reply YES."
 YES 0 · £0 · replies 0. Never Sunnyside.
+
+## Sun 6 Dec ~00:30–00:36 UTC — cycle send (copy-C)
+
+| Julie's Bouqcakes Dundee | juliesbouqcakes@gmail.com | 1a248c2a91cd2c24 | SENT (copy-C+PayPal) ~00:30 UTC |
+| EVOO Cafe Dalgety Bay | evoodalgetybay@gmail.com | 1a248c79991a1827 | SENT (copy-C+PayPal) ~00:36 UTC |
+
+**UK Sun 6 Dec day count:** 4/15. Queue **31**. Next: Nails by Layla Fort William.
+**Trial copy-C batch:** 2/20. YES 0 · £0 · replies 0.
