@@ -796,3 +796,11 @@ YES 0 · £0 · replies 0. Never Sunnyside.
 
 **UK Sun 6 Dec day count:** 12/15. Queue **22**. Next: Cherry Blossom Stornoway.
 **Trial copy-C batch:** 10/20. YES 0 · £0 · replies 0.
+
+## Sun 6 Dec ~03:00–03:06 UTC — cycle send (copy-C)
+
+| Cherry Blossom Stornoway | cherryblossombeautyandnails@gmail.com | 1a2494c2c7558d77 | SENT (copy-C+PayPal) ~03:00 UTC |
+| Fran's Coffee House Irvine | franscoffeehouse@gmail.com | 1a2495107a92fa52 | SENT (copy-C+PayPal) ~03:06 UTC |
+
+**UK Sun 6 Dec day count:** 14/15. Queue **20**. Next: Aurora & Co Newton Stewart.
+**Trial copy-C batch:** 12/20. YES 0 · £0 · replies 0.
