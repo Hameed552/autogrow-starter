@@ -760,3 +760,11 @@ YES 0 · £0 · replies 0. Never Sunnyside.
 
 **UK Sun 6 Dec day count:** 4/15. Queue **31**. Next: Nails by Layla Fort William.
 **Trial copy-C batch:** 2/20. YES 0 · £0 · replies 0.
+
+## Sun 6 Dec ~01:00–01:06 UTC — cycle send (copy-C)
+
+| Nails by Layla Fort William | laylaomac@gmail.com | 1a248ea0050704d1 | SENT (copy-C+PayPal) ~01:13 UTC |
+| Nails On Fleek by Michelle Fort William | michellehervo91@gmail.com | 1a248eecd45789e7 | SENT (copy-C+PayPal) ~01:19 UTC |
+
+**UK Sun 6 Dec day count:** 6/15. Queue **29**. Next: Beauty and the Nails South Queensferry.
+**Trial copy-C batch:** 4/20. YES 0 · £0 · replies 0.
