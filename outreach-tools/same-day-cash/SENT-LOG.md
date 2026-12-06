@@ -804,3 +804,11 @@ YES 0 · £0 · replies 0. Never Sunnyside.
 
 **UK Sun 6 Dec day count:** 14/15. Queue **20**. Next: Aurora & Co Newton Stewart.
 **Trial copy-C batch:** 12/20. YES 0 · £0 · replies 0.
+
+## Sun 6 Dec ~03:30 UTC — day-cap fill (copy-C)
+
+| Aurora & Co Newton Stewart | auroranewtonstewart@gmail.com | 1a24966f76fd6dc8 | SENT (copy-C+PayPal) ~03:30 UTC |
+
+**UK Sun 6 Dec day CAP HIT 15/15** — reply-watch only until Mon 00:00 UTC (trial ends ~06:35 UTC).
+**Queue:** **19**. Next: Zoltan's Bread Newton Stewart.
+**Trial copy-C batch:** 13/20. YES 0 · £0 · replies 0.
