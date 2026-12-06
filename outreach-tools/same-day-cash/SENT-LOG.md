@@ -784,3 +784,15 @@ YES 0 · £0 · replies 0. Never Sunnyside.
 
 **UK Sun 6 Dec day count:** 10/15. Queue **25**. Next: Nikki's Cafe Stonehaven.
 **Trial copy-C batch:** 8/20. YES 0 · £0 · replies 0.
+
+## Sun 6 Dec ~02:30 UTC — skip
+
+| Nikki's Cafe Stonehaven | nikkiscafestonehaven@gmail.com | — | **SKIP** Tripadvisor CLOSED (Coffee Shop And Bistro)
+
+## Sun 6 Dec ~02:30–02:36 UTC — cycle send (copy-C)
+
+| Peedie Nail Shed Kirkwall | thepeedienailshed@gmail.com | 1a2493048e6c06e8 | SENT (copy-C+PayPal) ~02:30 UTC |
+| The Corner Kitchen Lochgilphead | thecornerkitchen26@gmail.com | 1a249352321705dc | SENT (copy-C+PayPal) ~02:36 UTC |
+
+**UK Sun 6 Dec day count:** 12/15. Queue **22**. Next: Cherry Blossom Stornoway.
+**Trial copy-C batch:** 10/20. YES 0 · £0 · replies 0.
