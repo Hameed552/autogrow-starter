@@ -677,3 +677,78 @@ Variant B ("Locals looking… / website this week?") started — still £199/£4
 **UK Fri 4 Dec day CAP HIT 15/15** — reply-watch only until Sat 00:00 UTC.
 **Queue:** ~50. Next: Crieff Nail.
 **Trial copy-B batch:** 3/20. YES 0 · £0 · replies 0.
+
+## Sat 5 Dec ~00:00–00:06 UTC — day reset; resumed sends (copy-B)
+
+| Crieff Nail | crieffnails1003@gmail.com | 1a243810491a0647 | SENT (copy-B+PayPal) ~00:00 UTC |
+| Hayleys Nail Room Kirkwall | hayleysnailroom@gmail.com | 1a24385cfd4293b0 | SENT (copy-B+PayPal) ~00:06 UTC |
+
+**UK Sat 5 Dec day count:** 2/15. Queue **48**. Next: Marts Cafe Lerwick.
+**Trial copy-B batch:** 5/20. YES 0 · £0 · replies 0.
+
+## Sat 5 Dec ~00:30–00:36 UTC — cycle send (copy-B)
+
+| Marts Cafe Lerwick | martscafe.lerwick@gmail.com | 1a2439c431579a7d | SENT (copy-B+PayPal) ~00:30 UTC |
+| Baiba's Bakes Stornoway | baibabakes@gmail.com | 1a243a10b2b11f46 | SENT (copy-B+PayPal) ~00:36 UTC |
+
+**UK Sat 5 Dec day count:** 4/15. Queue **46**. Next: Cafe at No.44 Dollar.
+**Trial copy-B batch:** 7/20. YES 0 · £0 · replies 0.
+
+## Sat 5 Dec ~01:00–01:06 UTC — cycle send (copy-B)
+
+| Cafe at No.44 Dollar | cafe44dollar@gmail.com | 1a243b7557c89c6a | SENT (copy-B+PayPal) ~01:00 UTC |
+| MY Nails Dumfries | beata.jastrzebska88@gmail.com | 1a243bc239ca4992 | SENT (copy-B+PayPal) ~01:06 UTC |
+
+**UK Sat 5 Dec day count:** 6/15. Queue **44**. Next: Lochnagar Cafe Bridge of Weir.
+**Trial copy-B batch:** 9/20. YES 0 · £0 · replies 0.
+
+## Sat 5 Dec ~01:30–01:36 UTC — cycle send (copy-B)
+
+| Lochnagar Cafe Bridge of Weir | lochnagarcafe@gmail.com | 1a243d2fbf36bc00 | SENT (copy-B+PayPal) ~01:30 UTC |
+| Let's Nail it Ellon | barbrabb10@gmail.com | 1a243d7c398f02b2 | SENT (copy-B+PayPal) ~01:36 UTC |
+
+**UK Sat 5 Dec day count:** 8/15. Queue **42**. Next: Bakery at Barclay Drive Fortrose.
+**Trial copy-B batch:** 11/20. YES 0 · £0 · replies 0.
+
+## Sat 5 Dec ~02:00–02:06 UTC — cycle send (copy-B)
+
+| Bakery at Barclay Drive Fortrose | fionacatherinecurrie@gmail.com | 1a243ee7b1515dfb | SENT (copy-B+PayPal) ~02:00 UTC |
+| Summer's Bay Bakery Rothesay | summersbaybakery@gmail.com | 1a243f392709e12b | SENT (copy-B+PayPal) ~02:06 UTC |
+
+**UK Sat 5 Dec day count:** 10/15. Queue **40**. Next: Stevenston Nails & Spa.
+**Trial copy-B batch:** 13/20. YES 0 · £0 · replies 0.
+
+## Sat 5 Dec ~02:30–02:36 UTC — cycle send (copy-B)
+
+| Stevenston Nails & Spa | stevenstonnailsspa@gmail.com | 1a2440a193a8a7a9 | SENT (copy-B+PayPal) ~02:30 UTC |
+| Pretty Lil Bakery St Andrews | prettylilbakery@gmail.com | 1a2440ee1ebb22a5 | SENT (copy-B+PayPal) ~02:36 UTC |
+
+**UK Sat 5 Dec day count:** 12/15. Queue **38**. Next: Ocean Nails Spa Airdrie.
+**Trial copy-B batch:** 15/20. YES 0 · £0 · replies 0.
+
+## Sat 5 Dec ~03:00–03:06 UTC — cycle send (copy-B)
+
+| Ocean Nails Spa Airdrie | ocean.nail21@gmail.com | 1a2442589143a3d2 | SENT (copy-B+PayPal) ~03:00 UTC |
+| Eva's Bakery Livingston | info.evasbakery@gmail.com | 1a2442a514bc228f | SENT (copy-B+PayPal) ~03:06 UTC |
+
+**UK Sat 5 Dec day count:** 14/15. Queue **36**. Next: Niamh's Bakery Dunoon.
+**Trial copy-B batch:** 17/20. YES 0 · £0 · replies 0.
+
+## Sat 5 Dec ~03:30 UTC — bounce hygiene + day-cap fill
+
+| Ocean Nails Spa Airdrie | ocean.nail21@gmail.com | 1a2442589143a3d2 | **HARD BOUNCE** 550 5.1.1 address not found — do not retry |
+| Niamh's Bakery Dunoon | niamhbakery@gmail.com | 1a24440bd2758add | SENT (copy-B+PayPal) ~03:30 UTC |
+
+**UK Sat 5 Dec day CAP HIT 15/15** — reply-watch only until Sun 00:00 UTC.
+**Queue:** **35**. Next: Glitter Nails Spa Paisley.
+**Trial copy-B batch:** 18/20. YES 0 · £0 · replies 0.
+
+## Sun 6 Dec ~00:00–00:06 UTC — day reset; resumed sends (copy-B final)
+
+| Glitter Nails Spa Paisley | glitternailspaisley@gmail.com | 1a248a6fc1f28c95 | SENT (copy-B+PayPal) ~00:00 UTC |
+| Nails by Amz Lanark | amy.x.mcgregor@gmail.com | 1a248abc75b97c82 | SENT (copy-B+PayPal) ~00:06 UTC |
+
+**UK Sun 6 Dec day count:** 2/15. Queue **33**. Next: Julie's Bouqcakes Dundee.
+**Trial copy-B batch:** **20/20 KILLED** (0 replies) → switch to **copy-C** next cycle.
+**Copy-C (new):** shorter direct close — "[Business] still has no booking page of your own. I can put hours + book-online live this week: £199 deposit · £499 total + PayPal. Reply YES."
+YES 0 · £0 · replies 0. Never Sunnyside.
